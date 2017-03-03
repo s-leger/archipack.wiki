@@ -2,13 +2,13 @@ Welcome to the blenderPolygons wiki!
 
 ## What does it do ?
 
-Detect polygons from unordered splines like in architectural 2d drawings within a single click.
+Detect polygons from unordered splines (spaghettis) like in architectural 2d drawings within a single click.
 Fix precision issues filling small gaps between lines encountred when importing. 
 Once detected, you are able to pick polygons with a select tool and extract curves from your selection.
 
 ## Why ?
 
-Cleaning dxf files or redrawing walls in worst cases is often a painfull task. This script does automagically fix most issues encountred in such cases (not well formed lines), and allow you to simply pick needed polygons and get a clean curve of polygons boundarys.
+Cleaning dxf files or redrawing walls in worst cases is often a painfull task. This script does automagically fix most issues encountred in imported cad drawings, eg: not well formed lines, and allow you to simply select needed polygons to get a clean curve of polygons boundarys.
 
 ## How does it do ?
 
@@ -23,8 +23,17 @@ Find it under view3d -> Tools -> Polgons
 
 ## Usage:
 
-Select one or many curves, pick "Detect"
-Use "Select / union" and follow on screen instructions.
+Select one or many curves, choose extend value to fill gaps (ideally 1cm should be sufficient) keep it as lower as possible to prevent filling of unwanted areas.
+
+Push "Detect" and wait a bit while processing.  
+
+Under "Polygon"  
+* Use "Select / union" to pick polygons and follow on screen instructions.  
+* Use "all" to output all detected polygons.
+
+Under "Lines"  
+* Use "Select / union" to pick lines and follow on screen instructions.  
+* Use "all" to output all non-intersecting detected lines.  
 
 ## Report errors and general feedback:
 
