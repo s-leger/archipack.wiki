@@ -14,35 +14,9 @@ Cleaning dxf files or redrawing walls in worst cases is often a painfull task. T
 
 Under the hood, i do write from scratch the cleaning code and intersection detection to handle precision and optimization issuees occuring on medium data sets using a spacial tree (rtree). Polygonization is only a wrapper arround shapely as it is realy powerfull and quick.
 
-## Dependency
-
-In order to work this script depends on 
-- shapely
-- rtree
-
-both available as python wheels.
-
-## Setup under windows:
-
-The most easiest way to install shapely and rtree Python Binding is to use the packages available here [rtree](http://www.lfd.uci.edu/~gohlke/pythonlibs#rtree) [shapely](http://www.lfd.uci.edu/~gohlke/pythonlibs#shapely). Choose the one that match the version of Python bundle with Blender eg: cp35-cp35m versions for blender 2.78.
-
-You need pip to install *.whl package files. The Python installation bundle with Blender do not include pip but include distutils. So it's possible to install pip with a standard console:
-
-blender_install_folder\2.7x\python\bin\python.exe -m ensurepip
-
-And then install the wheel:
-
-blender_install_folder\2.7x\python\bin\python.exe -m pip install xxx-cp35-cm35m-win_amd64.whl
-
-To test the install open Blender Python console and type:
-
-from shapely import geometry
-
-from rtree import index
-
-
 ## Installation:
 
+[Install shapely and rtree](https://github.com/s-leger/blenderPolygons/wiki/Setup-dependency)  
 Setup the plugin as usual
 
 Find it under view3d -> Tools -> Polgons
