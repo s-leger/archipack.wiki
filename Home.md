@@ -40,3 +40,18 @@ from shapely import geometry
 
 from rtree import index
 
+
+## Installation:
+
+Setup the plugin as usual
+
+Find it under view3d -> Tools -> Polgons
+
+## Usage:
+
+Select one or many curves, pick "Detect"
+Use "Select / union" and follow on screen instructions.
+
+## Report errors and general feedback:
+
+Should you find an error or want to report success/issues ? [Issues Tracker](https://github.com/s-leger/blenderPolygons/issues)
