@@ -12,7 +12,7 @@ Cleaning dxf files or redrawing walls in worst cases is often a painfull task. T
 
 ## How does it do ?
 
-Under the hood, i do write from scratch the cleaning code and intersection detection to handle precision and optimization issuees occuring on medium data sets using a spacial tree (rtree). Polygonization is only a wrapper arround shapely as it is realy powerfull and quick.
+Under the hood, i do write from scratch the cleaning code and intersection detection to handle precision and optimization issuees occuring on medium data sets using a spacial tree (adapted pyqtree). Polygonization is only a wrapper arround shapely as it is realy powerfull and quick.
 
 ## Installation:
 
