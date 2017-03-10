@@ -16,7 +16,7 @@ Under the hood, i do write from scratch the cleaning code and intersection detec
 
 ## Installation:
 
-[Install shapely and rtree](https://github.com/s-leger/blenderPolygons/wiki/Setup-dependency)  
+[Install shapely](https://github.com/s-leger/blenderPolygons/wiki/Setup-dependency)  
 Setup the plugin as usual
 
 Find it under view3d -> Tools -> Polgons
