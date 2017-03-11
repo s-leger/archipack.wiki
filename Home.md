@@ -23,7 +23,7 @@ Find it under view3d -> Tools -> Polgons
 
 ## Usage:
 
-# 1 Detection
+### 1 Detection
 
 Select one or many curves, choose extend value to fill gaps (ideally 1cm should be sufficient) keep it as lower as possible to prevent filling of unwanted areas.
 
@@ -31,7 +31,7 @@ Push "Detect" and wait a bit while processing.
 
 ![detect](https://github.com/s-leger/images/blob/master/detect.png)
 
-# 2 Selection
+### 2 Selection
 
 Under "Polygon"  
 * Use "Select / union" to pick polygons and follow on screen instructions.  
@@ -43,7 +43,7 @@ Under "Lines"
 
 ![select](https://github.com/s-leger/images/blob/master/selection.png)
 
-# 3 Result
+### 3 Result
 ![polygons](https://github.com/s-leger/images/blob/master/polys.png)
 
 
