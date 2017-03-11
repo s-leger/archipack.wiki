@@ -1,5 +1,3 @@
-## Usage:
-
 ### 1 Detection
 
 Select one or many curves, choose extend value to fill gaps (ideally 1cm should be sufficient) keep it as lower as possible to prevent filling of unwanted areas.
