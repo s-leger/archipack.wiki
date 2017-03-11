@@ -1,4 +1,4 @@
-Setup shapely python module (see below)
+Setup shapely python module (see below)   
 Setup the plugin as usual
 
 Find it under view3d -> Tools -> Polgons
