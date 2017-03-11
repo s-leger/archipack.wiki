@@ -1,3 +1,8 @@
+Setup shapely python module (see below)
+Setup the plugin as usual
+
+Find it under view3d -> Tools -> Polgons
+
 ## Setup shapely under windows:
 
 The most easiest way to install shapely Python Binding is to use the packages available here:  
