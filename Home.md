@@ -5,7 +5,9 @@ Welcome to the blenderPolygons wiki!
 Detect polygons from unordered splines (spaghettis) like in architectural 2d drawings within a single click.
 Fix precision issues filling small gaps between lines encountred when importing. 
 Once detected, you are able to pick polygons with a select tool and extract curves from your selection.
-
+![detect](https://github.com/s-leger/images/blob/master/detect.png)
+![select](https://github.com/s-leger/images/blob/master/selection.png)
+![polygons](https://github.com/s-leger/images/blob/master/polys.png)
 ## Why ?
 
 Cleaning dxf files or redrawing walls in worst cases is often a painfull task. This script does automagically fix most issues encountred in imported cad drawings, eg: not well formed lines, and allow you to simply select needed polygons to get a clean curve of polygons boundarys.
