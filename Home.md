@@ -6,15 +6,6 @@ Detect polygons from unordered splines (spaghettis) like in architectural 2d dra
 Fix precision issues filling small gaps between lines encountred when importing. 
 Once detected, you are able to pick polygons with a select tool and extract curves from your selection.
 
-1 Detection
-![detect](https://github.com/s-leger/images/blob/master/detect.png)
-
-2 Selection
-![select](https://github.com/s-leger/images/blob/master/selection.png)
-
-3 Result
-![polygons](https://github.com/s-leger/images/blob/master/polys.png)
-
 ## Why ?
 
 Cleaning dxf files or redrawing walls in worst cases is often a painfull task. This script does automagically fix most issues encountred in imported cad drawings, eg: not well formed lines, and allow you to simply select needed polygons to get a clean curve of polygons boundarys.
@@ -32,9 +23,15 @@ Find it under view3d -> Tools -> Polgons
 
 ## Usage:
 
+# 1 Detection
+
 Select one or many curves, choose extend value to fill gaps (ideally 1cm should be sufficient) keep it as lower as possible to prevent filling of unwanted areas.
 
 Push "Detect" and wait a bit while processing.  
+
+![detect](https://github.com/s-leger/images/blob/master/detect.png)
+
+# 2 Selection
 
 Under "Polygon"  
 * Use "Select / union" to pick polygons and follow on screen instructions.  
@@ -43,6 +40,12 @@ Under "Polygon"
 Under "Lines"  
 * Use "Select / union" to pick lines and follow on screen instructions.  
 * Use "all" to output all non-intersecting detected lines.  
+
+![select](https://github.com/s-leger/images/blob/master/selection.png)
+
+# 3 Result
+![polygons](https://github.com/s-leger/images/blob/master/polys.png)
+
 
 ## Report errors and general feedback:
 
