@@ -7,7 +7,7 @@ A "best fit rectangle" code, computing location and sizes to create objects of t
 
 - Create doors and windows maybe based on achitectural tools window generator, but in a more "architectural point of view" (eg: size should be the hole size and not the object boundary, as architects do)
 
-- Handle materials
+- ~~Handle materials and uvs~~
 
 - Handle automagic booleans
 
