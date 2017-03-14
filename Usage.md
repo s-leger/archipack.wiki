@@ -1,6 +1,7 @@
 ### 1 Detection
 
-Select one or many curves, choose extend value to fill gaps (ideally 1cm should be sufficient) keep it as lower as possible to prevent filling of unwanted areas.
+Select one or many curves, choose extend value to fill gaps (ideally 1cm should be sufficient) keep it as lower as possible to prevent filling of unwanted areas.   
+Use bezier resolution to set number of subdivisions of your curves on input. This tool only works with linear segments. 
 
 Push "Detect" and wait a bit while processing.  
 
@@ -9,12 +10,18 @@ Push "Detect" and wait a bit while processing.
 ### 2 Selection
 
 Under "Polygon"  
-* Use "Select / union" to pick polygons and follow on screen instructions.  
+* Use "Select / union / wall / best fit rectangle" to pick polygons and follow on screen instructions.  
 * Use "all" to output all detected polygons.
+
+Note:   
+union is the way to make boolean from splines, where you select the part you want to keep.
 
 Under "Lines"  
 * Use "Select / union" to pick lines and follow on screen instructions.  
 * Use "all" to output all non-intersecting detected lines.  
+
+Under "Points"
+* Use select to pick points, select and then use F to output convex_hull (like drawn on screen) or alt+F to output a best fitted rectangle.
 
 ![select](https://github.com/s-leger/images/blob/master/selection.png)
 
