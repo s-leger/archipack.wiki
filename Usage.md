@@ -3,6 +3,12 @@
 Find available set of objects under tools>Create>Archipack (under regular primitives) 
 Automatic boolean is available under tools>tools>Archipack
 
+Each object does have a "manipulate" to allow on screen change of main object size.
+When copying window or door frame either with ALT+D or SHIFT+D, you end up with only the frame.
+Simply push the refresh button to re-create child objects (door or window panels and handles)
+On linked objects youll find "unlink" button to make it independant of other instances.
+You'll also find a "delete" button to completely remove the object including childs panels, handles and holes.
+
 ### Doors
 
 - Parametric panel allow multiple shapes and ilimited number of parts.
@@ -24,6 +30,7 @@ Automatic boolean is available under tools>tools>Archipack
 - Each segment may have up to 32 height changes
 - Support straight and curved walls
 - Any angle between segments
+- Once doors and windows hole done with automatic boolean, wall manipulation will take care of moving them according your changes.
 
 ![wall](https://github.com/s-leger/images/blob/master/wall.png)
 
