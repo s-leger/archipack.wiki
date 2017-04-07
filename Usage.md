@@ -1,12 +1,12 @@
 ## Archipack objects
 
-Find available set of objects under tools>Create>Archipack (under regular primitives) 
+Find available set of objects under tools>Create>Archipack (under regular primitives)   
 Automatic boolean is available under tools>tools>Archipack
 
-Each object does have a "manipulate" to allow on screen change of main object size.
+Each object (excluding stair) does have a "manipulate mode" to allow on screen change of main object size.  
 When copying window or door frame either with ALT+D or SHIFT+D, you end up with only the frame.
-Simply push the refresh button to re-create child objects (door or window panels and handles)
-On linked objects youll find "unlink" button to make it independant of other instances.
+Simply push the refresh button to re-create child objects (door or window panels and handles)  
+On linked objects youll find "unlink" button to make it independant of other instances.  
 You'll also find a "delete" button to completely remove the object including childs panels, handles and holes.
 
 ### Doors
@@ -25,12 +25,19 @@ You'll also find a "delete" button to completely remove the object including chi
 
 ![windows](https://github.com/s-leger/images/blob/master/windows.png)
 
+### Automatic booleans
+
+Put your windows and doors over your walls, select the wall, then press either interactive or strong.  
+Interactive shoud work great, and allow the holes to follow your objects while moving or editing parameters.  
+Sometimes, stacking boolean modifiers will fail, this is where strong mode becomes handly.
+
+
 ### Walls (beta)
 
 - Each segment may have up to 32 height changes
 - Support straight and curved walls
 - Any angle between segments
-- Once doors and windows hole done with automatic boolean, wall manipulation will take care of moving them according your changes.
+- Wall manipulation will take care of moving surrounding doors and windows according your changes.
 
 ![wall](https://github.com/s-leger/images/blob/master/wall.png)
 
@@ -44,11 +51,6 @@ You'll also find a "delete" button to completely remove the object including chi
 
 ![stairs](https://github.com/s-leger/images/blob/master/stairs.png)
 
-### Automatic booleans
-
-Put your windows and doors over your walls, select the wall, then press either interactive or strong.
-Interactive shoud work great, and allow the holes to follow your objects while moving or editing parameters.
-Sometimes, stacking boolean modifiers will fail, this is where strong mode becomes handly.
 
 
 ## 2d polygons
