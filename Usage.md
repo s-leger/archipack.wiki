@@ -33,6 +33,7 @@ Automatic boolean is available under tools>tools>Archipack
 - Parts including Straight stair, Curved stair, Dual curved stair, Flat part, Curved flat part, and Dual curved flat parts.
 - Each sides of curved parts may be straight or round.
 - Shapes Open, Closed and full height.
+- Include presets for I stairs L stairs U stairs and O stairs and full user defined ones.
 
 ![stairs](https://github.com/s-leger/images/blob/master/stairs.png)
 
