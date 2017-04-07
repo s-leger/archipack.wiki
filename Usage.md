@@ -5,16 +5,43 @@ Automatic boolean is available under tools>tools>Archipack
 
 ### Doors
 
+- Parametric panel allow multiple shapes and ilimited number of parts.
+
+![doors](https://github.com/s-leger/images/blob/master/doors.png)
+
 ### Windows
+
+- Allow up to 32 columns of windows
+- Unlimited rows of windows
+- Shapes including rectangle, top round, top elliptic, top with an angle, full circle
+- Rail and flat window
+- Each window is a separate object so you are able to open them the way you like.
+
+![windows](https://github.com/s-leger/images/blob/master/windows.png)
 
 ### Walls (beta)
 
+- Each segment may have up to 32 height changes
+- Support straight and curved walls
+- Any angle between segments
+
+![wall](https://github.com/s-leger/images/blob/master/wall.png)
+
 ### Stairs (alpha)
 
+- Support any number of parts
+- Parts including Straight stair, Curved stair, Dual curved stair, Flat part, Curved flat part, and Dual curved flat parts.
+- Each sides of curved parts may be straight or round.
+- Shapes Open, Closed and full height.
+
+![stairs](https://github.com/s-leger/images/blob/master/stairs.png)
+
 ### Automatic booleans
+
 Put your windows and doors over your walls, select the wall, then press either interactive or strong.
 Interactive shoud work great, and allow the holes to follow your objects while moving or editing parameters.
 Sometimes, stacking boolean modifiers will fail, this is where strong mode becomes handly.
+
 
 ## 2d polygons
 
