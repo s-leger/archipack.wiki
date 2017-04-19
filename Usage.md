@@ -3,7 +3,7 @@
 Find available set of objects under tools>Create>Archipack (under regular primitives)   
 Automatic boolean is available under tools>tools>Archipack
 
-Each object (excluding stair) does have a "manipulate mode" to allow on screen change of main object size.  
+Each object (including stair) does have a "manipulate mode" to allow on screen change of main object size.  
 When copying window or door frame either with ALT+D or SHIFT+D, you end up with only the frame.
 Simply push the refresh button to re-create child objects (door or window panels and handles)  
 On linked objects youll find "unlink" button to make it independant of other instances.  
@@ -41,13 +41,15 @@ Sometimes, stacking boolean modifiers will fail, this is where strong mode becom
 
 ![wall](https://github.com/s-leger/images/blob/master/wall.png)
 
-### Stairs (alpha)
+### Stairs (alpha2)
 
 - Support any number of parts
-- Parts including Straight stair, Curved stair, Dual curved stair, Flat part, Curved flat part, and Dual curved flat parts.
+- Parts including Straight stair, Curved stair, Dual curved stair, Landing, Curved landing, and Dual curved landing, where Dual parts allow curves from 90 to 180° with 2 corners.
 - Each sides of curved parts may be straight or round.
 - Shapes Open, Closed and full height.
 - Include presets for I stairs L stairs U stairs and O stairs and full user defined ones.
+- Basic balluster with posts, handrails, panels
+- Basic strings
 
 ![stairs](https://github.com/s-leger/images/blob/master/stairs.png)
 
@@ -69,9 +71,11 @@ Push "Detect" and wait a bit while processing.
 Under "Polygon"  
 * Use "Select / union / wall / best fit rectangle" to pick polygons and follow on screen instructions.  
 * Use "all" to output all detected polygons.
+* use "Wall" to create a wall from selected polygons.
+* use "Door or window" and select corners points of the window/door location on drafting, then press F and keeping left mouse pressed, orient opening side of your window/door release to create your object, you may repeat select and F.  press ESC to exit create mode.
 
 Note:   
-union is the way to make boolean from splines, where you select the part you want to keep.
+union is a way to make boolean from splines, where you select the part you want to keep.
 
 Under "Lines"  
 * Use "Select / union" to pick lines and follow on screen instructions.  
