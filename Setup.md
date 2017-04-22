@@ -19,15 +19,18 @@ So it's possible to install pip with a standard console:
 And then install the wheel (where xxx is the location of the file on your disk drive):  
 `blender_install_folder\2.7x\python\bin\python.exe -m pip install xxx/Shapely-1.5.17-cp35-cp35m-win_amd64.whl`
 
-To test the install open Blender Python console and type:
+To test the installation open Blender Python console and type:
 
 `from shapely import geometry`
 
 
 ## Setup shapely under ubuntu 
 
-Under ubuntu (tested with 16.04) Blender 2.77-2.78 should use the python 3.5 built on the system.
+Under ubuntu (tested under 16.10) Blender 2.77-2.78 should use the python 3.5 built on the system.
+
 - ensure you have pip for python 3.x   
 ```sudo apt-get install python3-pip```  
 - setup shapely  
-```/usr/lib/python3.5 -m pip install shapely```
+```/usr/lib/python3.5 -m pip install shapely```  
+- To test the installation open Blender Python console and type  
+```from shapely import geometry```
