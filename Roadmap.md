@@ -2,7 +2,7 @@
 
 - Improve opengl on-screen manipulators
 
-- Improve balluster for Stairs
+- ~~Improve balluster for Stairs~~
 
 - Parametric balluster object
 
