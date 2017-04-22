@@ -41,15 +41,15 @@ Sometimes, stacking boolean modifiers will fail, this is where strong mode becom
 
 ![wall](https://github.com/s-leger/images/blob/master/wall.png)
 
-### Stairs (alpha2)
+### Stairs (beta1)
 
 - Support any number of parts
 - Parts including Straight stair, Curved stair, Dual curved stair, Landing, Curved landing, and Dual curved landing, where Dual parts allow curves from 90 to 180° with 2 corners.
 - Each sides of curved parts may be straight or round.
 - Shapes Open, Closed and full height.
 - Include presets for I stairs L stairs U stairs and O stairs and full user defined ones.
-- Basic balluster with posts, handrails, panels
-- Basic strings
+- Balluster with posts, ballusters, handrails, panels, rails
+- Strings
 
 ![stairs](https://github.com/s-leger/images/blob/master/stairs.png)
 
