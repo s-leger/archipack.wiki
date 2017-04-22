@@ -59,7 +59,7 @@ Sometimes, stacking boolean modifiers will fail, this is where strong mode becom
 
 ### 1 Detection
 
-Select one or many curves, choose extend value to fill gaps (ideally 1cm should be sufficient) keep it as lower as possible to prevent filling of unwanted areas.   
+Select one or many **curves**, choose extend value to fill gaps (ideally 1cm should be sufficient) keep it as lower as possible to prevent filling of unwanted areas.   
 Use bezier resolution to set number of subdivisions of your curves on input. This tool only works with linear segments. 
 
 Push "Detect" and wait a bit while processing.  
@@ -71,8 +71,8 @@ Push "Detect" and wait a bit while processing.
 Under "Polygon"  
 * Use "Select / union / wall / best fit rectangle" to pick polygons and follow on screen instructions.  
 * Use "all" to output all detected polygons.
-* use "Wall" to create a wall from selected polygons.
-* use "Door or window" and select corners points of the window/door location on drafting, then hit "F" and keeping left mouse pressed, orient opening side of your window/door release to create your object, you may repeat select and F.  press ESC or right click to exit create mode.
+* use "Wall" to create a wall from selected polygons. Wall detect inside and outside, setup materials ids and uvs. 
+* use "Door or window" and select corners points of the window/door location on drafting, then hit "F" and press and keep left mouse pressed, orient opening side of your window/door release to create your object, you may repeat select and F.  press ESC or right click to exit create mode.
 
 Note:   
 union is a way to make boolean from splines, where you select the part you want to keep.
