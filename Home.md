@@ -29,12 +29,13 @@ Automatic boolean is under tools>tools>Archipack
 
 ![wall](https://github.com/s-leger/images/blob/master/wall.png)
 
-### Stairs (alpha)
+### Stairs (beta1)
 
 - Support any number of parts
 - Parts including Straight stair, Curved stair, Dual curved stair, Flat part, Curved flat part, and Dual curved flat parts.
 - Each sides of curved parts may be straight or round.
 - Shapes Open, Closed and full height.
+- Ballusters
 
 ![stairs](https://github.com/s-leger/images/blob/master/stairs.png)
 
