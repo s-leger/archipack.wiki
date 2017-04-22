@@ -68,7 +68,7 @@ Push "Detect" and wait a bit while processing.
 
 ### 2 Selection
 
-Under "Polygon"  
+**Under "Polygon" ** 
 * Use "Select / union / wall / best fit rectangle" to pick polygons and follow on screen instructions.  
 * Use "all" to output all detected polygons.
 * use "Wall" to create a wall from selected polygons. Wall detect inside and outside, setup materials ids and uvs. 
@@ -77,16 +77,16 @@ Under "Polygon"
 Note:   
 union is a way to make boolean from splines, where you select the part you want to keep.
 
-Under "Lines"  
+**Under "Lines"  **
 * Use "Select / union" to pick lines and follow on screen instructions.  
 * Use "all" to output all non-intersecting detected lines.  
 
-Under "Points"
+**Under "Points"**
 * Use select to pick points, select and then use F to output convex_hull (like drawn on screen) or alt+F to output a best fitted rectangle.
 
-This tool is intended to make it possible to fill walls gaps where there are doors and windows.
-So use it soon, fill all your gaps, reselect your walls and the curves filling the gaps, and re-detect.
-Auto boolean will recreate the right holes for doors and windows on your walls.
+> This tool is intended to make it possible to fill walls gaps where there are doors and windows.
+> So use it soon, fill all your gaps, reselect your walls and the curves filling the gaps, and re-detect.
+> Auto boolean will recreate the right holes for doors and windows on your walls.
 
 ![select](https://github.com/s-leger/images/blob/master/selection.png)
 
