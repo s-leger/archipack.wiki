@@ -22,3 +22,12 @@ And then install the wheel (where xxx is the location of the file on your disk d
 To test the install open Blender Python console and type:
 
 `from shapely import geometry`
+
+
+## Setup shapely under ubuntu 
+
+Under ubuntu (tested with 16.04) Blender 2.77-2.78 should use the python 3.5 built on the system.
+- ensure you have pip for python 3.x   
+```sudo apt-get install python3-pip```  
+- setup shapely  
+```/usr/lib/python3.5 -m pip install shapely```
