@@ -1,10 +1,16 @@
 ## Todo
 
-- Improve opengl on-screen manipulators
+- ~~Improve opengl on-screen manipulators~~
 
-- ~~Improve balluster for Stairs~~
+- ~~Improve fences for Stairs~~
 
-- Parametric balluster object
+- Parametric fences object
+
+- Walls heights manipulators
+
+- Non linear shapes for Stair strings (following steps along z axis)
+
+- Stair user defined posts, balluster (object based) and handrail, strings profile (curve based)
 
 - Unify pick tools output behaviour (points use keyboard F and alt+F) the other ones output on exit.
 
