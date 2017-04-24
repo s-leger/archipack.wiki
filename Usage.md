@@ -3,7 +3,7 @@
 Find available set of objects under tools>Create>Archipack (under regular primitives)   
 Automatic boolean is available under tools>tools>Archipack
 
-Each object (including stair) does have a "manipulate mode" to allow on screen change of main object size.  
+Each object (including stair) does have a "manipulate mode" to allow on screen change of main object size. Press ALT while manipulating to snap values (angles to 1 degree, sizes to 10 cm)   
 When copying window or door frame either with ALT+D or SHIFT+D, you end up with only the frame.
 Simply push the refresh button to re-create child objects (door or window panels and handles)  
 On linked objects youll find "unlink" button to make it independant of other instances.  
