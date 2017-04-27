@@ -31,6 +31,6 @@ Under ubuntu (tested under 16.10) Blender 2.77-2.78 should use the python 3.5 bu
 - ensure you have pip for python 3.x   
 ```sudo apt-get install python3-pip```  
 - setup shapely  
-```/usr/lib/python3.5 -m pip install shapely```  
+```sudo /usr/lib/python3.5/python3.5 -m pip install shapely```  
 - To test the installation open Blender Python console and type  
 ```from shapely import geometry```
