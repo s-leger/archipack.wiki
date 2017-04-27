@@ -50,6 +50,14 @@ Sometimes, stacking boolean modifiers will fail, this is where strong mode becom
 - Include presets for I stairs L stairs U stairs and O stairs and full user defined ones.
 - Balluster with posts, ballusters, handrails, panels, rails
 - Strings
+- User defined posts and subs
+
+User defined posts   
+Use "Top", "Bottom", and "Slope" vertex groups to make the stair aware of the way you want to modify your posts.
+- Slope the vertices follow handrail slope.
+- Top follow handrail
+- Bottom may be either over steps or linear 
+
 
 ![stairs](https://github.com/s-leger/images/blob/master/stairs.png)
 
