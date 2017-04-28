@@ -34,3 +34,11 @@ Under ubuntu (tested under 16.10) Blender 2.77-2.78 should use the python 3.5 bu
 ```sudo /usr/lib/python3.5/python3.5 -m pip install shapely```  
 - To test the installation open Blender Python console and type  
 ```from shapely import geometry```
+
+
+Should you not find python under this path on your system, then open Blender's python console and type:
+
+```import sys```  
+```sys.path```  
+
+Blender should report many path it does use. Find the one ending with /python3.5
