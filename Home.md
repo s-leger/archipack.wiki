@@ -72,4 +72,6 @@ Under the hood, i do write from scratch the cleaning code and intersection detec
 
 ## Report errors and general feedback:
 
+[Blender artist forum tread](https://blenderartists.org/forum/showthread.php?417856-Addon-Archipack)
+
 Should you find an error or want to report success/issues ? [Issues Tracker](https://github.com/s-leger/blenderPolygons/issues)
