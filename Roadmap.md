@@ -6,11 +6,13 @@
 
 - Parametric fences object
 
+- Parametric kitchen cabinets
+
 - Walls heights manipulators
 
 - Non linear shapes for Stair strings (following steps along z axis)
 
-- Stair user defined posts, balluster (object based) and handrail, strings profile (curve based)
+- Stair ~~user defined posts, balluster (object based) and handrail~~, strings profile (curve based)
 
 - Unify pick tools output behaviour (points use keyboard F and alt+F) the other ones output on exit.
 
