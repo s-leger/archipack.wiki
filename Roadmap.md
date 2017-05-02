@@ -2,7 +2,7 @@
 
 - ~~Improve opengl on-screen manipulators~~
 
-- ~~Improve fences for Stairs~~
+- ~~Improve fences for Stairs~~ still need to implements user defined profile for handrails and strings
 
 - Parametric fences object
 
@@ -27,3 +27,5 @@
 - ~~Handle automagic booleans~~
 
 - Creating roof from axis/boundary lines
+
+- Extended documentation for freezed features
