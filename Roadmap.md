@@ -10,6 +10,8 @@
 
 - Walls heights manipulators
 
+- Stronger wall mesh generator : allow height and width changes across segments, while making top/bottom faces more consistant (always planar)
+
 - Non linear shapes for Stair strings (following steps along z axis)
 
 - Stair ~~user defined posts, balluster (object based) and handrail~~, strings profile (curve based)
