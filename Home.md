@@ -1,5 +1,7 @@
 Welcome to the blenderPolygons wiki!
 
+Archipack is now part of addons-contrib so you'll find it in nightly builds of Blender and in the next release.
+
 ## Archipack video preview
 [![Preview](https://img.youtube.com/vi/OdXweTrZ6VY/0.jpg)](https://www.youtube.com/watch?v=OdXweTrZ6VY)
 
