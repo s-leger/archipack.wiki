@@ -8,6 +8,7 @@ Archipack is now part of addons-contrib so you'll find it in nightly builds of B
 ## 2d Polygons detection video preview
 [![Preview](https://img.youtube.com/vi/ZGOf5TPecBQ/0.jpg)](https://www.youtube.com/watch?v=ZGOf5TPecBQ)
 
+[![Preview](https://img.youtube.com/vi/m_QPmuff5Vs/0.jpg)](https://www.youtube.com/watch?v=m_QPmuff5Vs)
 
 ## Archipack objects
 
