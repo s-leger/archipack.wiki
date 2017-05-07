@@ -15,13 +15,19 @@ Archipack is now part of addons-contrib so you'll find it in nightly builds of B
 Find available set of objects under tools>Create>Archipack (under regular primitives) 
 Automatic boolean is under tools>tools>Archipack
 
-### Doors
+### Fences (beta 1)
+
+- Parametric fence
+- manipulable or from spline
+
+
+### Doors (stable)
 
 - Parametric panel allow multiple shapes and ilimited number of parts.
 
 ![doors](https://github.com/s-leger/images/blob/master/doors.png)
 
-### Windows
+### Windows (stable)
 
 - Allow up to 32 columns of windows
 - Unlimited rows of windows
@@ -31,15 +37,17 @@ Automatic boolean is under tools>tools>Archipack
 
 ![windows](https://github.com/s-leger/images/blob/master/windows.png)
 
-### Walls (beta)
+### Walls (beta 2)
 
 - Each segment may have up to 32 height changes
 - Support straight and curved walls
 - Any angle between segments
+- Draw wall with snap (as soon as np_station update)
+- Snap manipulator (as soon as np_station update)
 
 ![wall](https://github.com/s-leger/images/blob/master/wall.png)
 
-### Stairs (beta1)
+### Stairs (stable)
 
 - Support any number of parts
 - Parts including Straight stair, Curved stair, Dual curved stair, Flat part, Curved flat part, and Dual curved flat parts.
