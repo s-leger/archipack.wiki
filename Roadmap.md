@@ -4,7 +4,7 @@
 
 - ~~Improve fences for Stairs~~ still need to implements user defined profile for handrails and strings
 
-- Parametric fences object
+- ~~Parametric fences object~~
 
 - Parametric kitchen cabinets
 
@@ -14,7 +14,7 @@
 
 - Non linear shapes for Stair strings (following steps along z axis)
 
-- Stair ~~user defined posts, balluster (object based) and handrail~~, strings profile (curve based)
+- Stair ~~user defined posts, balluster (object based)~~ and handrail, strings profile (curve based)
 
 - Unify pick tools output behaviour (points use keyboard F and alt+F) the other ones output on exit.
 
