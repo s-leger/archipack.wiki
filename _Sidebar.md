@@ -1,4 +1,4 @@
-### Archipack
+### [Archipack](/s-leger/blenderPolygons/wiki)
 
 * [Window](/s-leger/blenderPolygons/wiki/Archipack-Window)
 * [Door](/s-leger/blenderPolygons/wiki/Archipack-Door)
@@ -10,6 +10,6 @@
 * [2d to 3d](/s-leger/blenderPolygons/wiki/2d-to-3d) 
 * [Duplicating objects and Preset system](/s-leger/blenderPolygons/wiki/Notes-on-duplicating-and-presets)
 
-### Setup 
+### [Setup](/s-leger/blenderPolygons/wiki/Setup) 
 
 * [setup shapely, **required only for 2d to 3d**](/s-leger/blenderPolygons/wiki/Setup)
