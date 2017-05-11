@@ -5,13 +5,13 @@ Archipack is now part of addons-contrib so you'll find it in nightly builds of B
 ## Archipack video preview
 [![Preview](https://img.youtube.com/vi/OdXweTrZ6VY/0.jpg)](https://www.youtube.com/watch?v=OdXweTrZ6VY)
 
-## 2d Polygons detection video preview
+## 2d to 3d video preview
 
 ### What does it do ?
 
-Detect polygons from unordered splines (spaghettis) like in architectural 2d drawings within a single click.
+Detect polygons from unordered splines (spaghettis) like in architectural 2d blueprints within a single click.
 Fix precision issues filling small gaps between lines encountred when importing. 
-Once detected, you are able to pick polygons with a select tool and extract curves from your selection.
+Once detected, you are able to pick polygons with a select tool and build walls, doors, windows, curves or closed polygons right from your selection.
 
 [![Preview](https://img.youtube.com/vi/ZGOf5TPecBQ/0.jpg)](https://www.youtube.com/watch?v=ZGOf5TPecBQ)
 
