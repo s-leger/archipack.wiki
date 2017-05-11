@@ -14,8 +14,8 @@
 
 - Non linear shapes for Stair strings (following steps along z axis)
 
-- Stair ~~user defined posts, balluster (object based)~~ and handrail, strings profile (curve based)
-
+- Rework fence to support offset, unser defined post and sub rotation, user defined flexible objects between subs (scaling according available space and with boundary alignement instead of center) 
+ 
 - Unify pick tools output behaviour (points use keyboard F and alt+F) the other ones output on exit.
 
 - ~~Create doors and windows maybe based on achitectural tools window generator, but in a more "architectural point of view" (eg: size should be the hole size and not the object boundary, as architects do)~~
