@@ -13,3 +13,8 @@
 ### [Setup](/s-leger/blenderPolygons/wiki/Setup) 
 
 * [setup shapely, **required only for 2d to 3d**](/s-leger/blenderPolygons/wiki/Setup)
+
+### Extending Archipack
+
+* [Bulk updates](/s-leger/blenderPolygons/wiki/Programming) 
+* [Roadmap - Todo list](/s-leger/blenderPolygons/wiki/Roadmap) 
