@@ -6,7 +6,7 @@
 * [Wall](/s-leger/blenderPolygons/wiki/Archipack-Wall)
 * [Fence](/s-leger/blenderPolygons/wiki/Archipack-Fence)
 * [Reference point](/s-leger/blenderPolygons/wiki/Archipack-Reference-point)
-* [Auto-Boolean](/s-leger/blenderPolygons/Archipack-Automatic-Boolean)
+* [Auto-Boolean](/s-leger/blenderPolygons/wiki/Archipack-Automatic-Boolean)
 
 ### 2d to 3d 
 
