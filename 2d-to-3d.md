@@ -1,3 +1,10 @@
+# Important note about 2d to 3d
+
+While not required for other parts of archipack, parts of polygon detection is done through shapely, witch is an external python module. So you'll have to set it up by your own.
+
+[setup shapely, **required only for 2d to 3d**](/s-leger/blenderPolygons/wiki/Setup)
+
+
 # User guide
 
 Find Archipack 2d on the left panel of 3d view, under Tools->Arhcipack 2d  
