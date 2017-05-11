@@ -15,6 +15,12 @@
 
 ![stairs](https://github.com/s-leger/images/blob/master/stairs.png)
 
+
+## User guide
+
+Find stair on the left panel of 3d view, Create->Archipack under regular primitives
+
+
 ## Planned features (to do list for future release)
 
 - None so far, but who know ?
