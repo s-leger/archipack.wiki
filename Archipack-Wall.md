@@ -1,4 +1,4 @@
-## Walls Features (beta 2)
+## Wall Features (beta 2)
 
 - Each segment may have up to 32 height changes
 - Support straight and curved walls
