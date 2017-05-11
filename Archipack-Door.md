@@ -1,4 +1,4 @@
-## Doors features (stable)
+## Door features (stable)
 
 - Allow up to 2 columns
 - Parametric panel allow multiple shapes and ilimited number of parts.
@@ -7,6 +7,11 @@
 - Automatic holes for booleans
 
 ![doors](https://github.com/s-leger/images/blob/master/doors.png)
+
+
+## User guide
+
+Find door on the left panel of 3d view, Create->Archipack under regular primitives
 
 
 ## Planned features (to do list for future release)
