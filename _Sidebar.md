@@ -11,4 +11,4 @@
 
 ### Setup 
 
-* [setup shapely, **required only for 2d to 3d**](/s-leger/blenderPolygons/wiki/2d-to-3d)
+* [setup shapely, **required only for 2d to 3d**](/s-leger/blenderPolygons/wiki/Setup)
