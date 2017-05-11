@@ -5,8 +5,8 @@
 - Any angle between segments
 - Draw wall with snap
 - Flexible snap manipulator (dosen't support curved walls segments)
-- Once auto-boolean done, surrounding doors and windows follow any wall change
-- Auto-align and resize surrounding doors and windows 
+- Once auto-boolean done, wall manipulators take care of moving surrounding doors and windows according your changes
+- Auto-align and resize surrounding doors and windows according wall depth
 - Manipulators for easy on screen edition
 
 ![wall](https://github.com/s-leger/images/blob/master/wall.png)
