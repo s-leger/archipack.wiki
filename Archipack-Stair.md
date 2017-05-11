@@ -1,0 +1,17 @@
+## Stairs features (stable)
+
+- Support up to 512 number of parts
+- Basic stair shape presets for I, L, O, U, and user defined stairs
+- Parts including Straight stair, Curved stair, Dual curved stair, Landing, Curved landing, and Dual curved landing. (dual means with 2 corners)
+- Each sides of curved parts may be straight or rounded
+- Step shapes Open, Closed and full height
+- Step nose straight or with slope
+- Handrails
+- Balluster glass like panels
+- Strings
+- up to 32 Rails
+- Posts and subs including user defined ones
+- Preset system to share styles across projects
+
+![stairs](https://github.com/s-leger/images/blob/master/stairs.png)
+
