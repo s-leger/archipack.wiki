@@ -1,4 +1,4 @@
-While not required for Archipack to work, if you want to use the 2d polygons detection feature, you'll have to setup shapely.
+While not required for Archipack to work, if you want to use the 2d to 3d feature, you'll have to setup shapely.
 
 Setup shapely python module (see below)   
 Setup the plugin as usual
