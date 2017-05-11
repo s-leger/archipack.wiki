@@ -11,6 +11,12 @@
 
 ![wall](https://github.com/s-leger/images/blob/master/wall.png)
 
+
+## User guide
+
+Find wall on the left panel of 3d view, Create->Archipack under regular primitives  
+You may either create a wall and edit on screen or use "Draw a wall" create tool.
+
 ## Planned features (to do list for future release)
 
 - Full support for curved wall segments drag & drop editing with snap
