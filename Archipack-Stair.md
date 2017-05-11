@@ -15,3 +15,6 @@
 
 ![stairs](https://github.com/s-leger/images/blob/master/stairs.png)
 
+## Planned features (to do list for future release)
+
+- None so far, but who know ?
