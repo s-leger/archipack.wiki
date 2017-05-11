@@ -7,13 +7,4 @@
 * [Fence](/s-leger/blenderPolygons/wiki/Archipack-Fence)
 * [Reference point](/s-leger/blenderPolygons/wiki/Archipack-Reference-point)
 * [Auto-Boolean](/s-leger/blenderPolygons/wiki/Archipack-Automatic-Boolean)
-
-### 2d to 3d 
-
-* Detection
-* Polygons
-* Lines
-* Points
-* Walls
-* Windows
-* Doors
+* [2d to 3d](/s-leger/blenderPolygons/wiki/2d-to-3d) 
