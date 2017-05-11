@@ -1,6 +1,6 @@
 # User guide
 
-Find Archipack 2d on the left panel of 3d view, under Tools->Arhcipack 2d
+Find Archipack 2d on the left panel of 3d view, under Tools->Arhcipack 2d  
 **The tool panel will not show unless you select one or many curves**
 
 ## 1 Detection
