@@ -5,6 +5,14 @@
 - Any angle between segments
 - Draw wall with snap
 - Flexible snap manipulator (dosen't support curved walls segments)
+- Once auto-boolean done, surrounding doors and windows follow any wall change
+- Auto-align and resize surrounding doors and windows 
+- Manipulators for easy on screen edition
 
 ![wall](https://github.com/s-leger/images/blob/master/wall.png)
 
+## Planned features (to do list for future release)
+
+- Full support for curved wall segments drag & drop editing with snap
+- Height as per segment
+- Width as per segment
