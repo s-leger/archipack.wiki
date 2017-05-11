@@ -12,6 +12,10 @@
 
 ![windows](https://github.com/s-leger/images/blob/master/windows.png)
 
+## User guide
+
+Find window on the left panel of 3d view, Create->Archipack under regular primitives
+
 
 ## Planned features (to do list for future release)
 
