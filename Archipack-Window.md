@@ -8,6 +8,7 @@
 - Fixed and moving frames
 - Handles
 - Automatic holes for booleans
+- Preset system to share styles across projects
 
 ![windows](https://github.com/s-leger/images/blob/master/windows.png)
 
