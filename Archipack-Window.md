@@ -1,1 +1,20 @@
-# Archipack Window
+## Windows features (stable)
+
+- Allow up to 32 columns of windows
+- Unlimited rows of windows
+- Shapes including rectangle, top round, top elliptic, top with an angle, full circle
+- Rail and flat window
+- Each window is a separate object so you are able to open them the way you like.
+- Fixed and moving frames
+- Handles
+- Automatic holes for booleans
+
+![windows](https://github.com/s-leger/images/blob/master/windows.png)
+
+
+## Planned features (to do list for future release)
+
+- Triangular top shape (pentagon)
+- Tiers-point aka ogive (made from 2 arcs) top shapes
+- Handle variations
+- Profiles variations including different level of detail
