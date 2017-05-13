@@ -29,3 +29,5 @@
 - Creating roof from axis/boundary lines
 
 - Extended documentation for freezed features
+
+- Incorporate columns, curtains.. from Archimesh to make more complete feature set (prevent re-create wheels and save lot of coding time)
