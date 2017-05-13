@@ -32,4 +32,4 @@
 
 - Incorporate columns, curtains.. from Archimesh to make more complete feature set (prevent re-create wheels and save lot of coding time)
 
-- Renderging ability for manipulators
+- Renderging ability for manipulators, (take inspiration into MesureIt, maybe as post_render callback)
