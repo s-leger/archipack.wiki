@@ -27,6 +27,7 @@ in modal method use manipulable_modal(context, event)
 
 While not required for simple manipulations, you may override manipulable_setup() 
 in your object data propertygroup to handle manipulator setup.  
-Use manipulable datablock and a "setup" function to create manipulator hanlder.  
+Use manipulable datablock .setup(object, datablock) method to create manipulator hanlder.  
 Manipulators handlers do hold references to base object, datablock to modify, take care of drawing
 gl handles on screen, and handle mouse and keyboard inputs.
+
