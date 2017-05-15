@@ -2,7 +2,7 @@
 
 - Investigate further on interoperability via ifcOpenShell, see [ifcOpenShell tread](https://sourceforge.net/p/ifcopenshell/discussion/1782718/thread/58db289b/?limit=25)
 
-- Find pure python shapely alternative maybe [pyeuclid](https://github.com/ezag/pyeuclid) could be candidate
+- Find pure python shapely alternative to polygonize
 
 - ~~Improve opengl on-screen manipulators~~
 
