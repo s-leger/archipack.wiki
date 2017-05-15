@@ -4,7 +4,7 @@ In order to make objects manipulable, there are some requirements.
 * The object mesh or scale or location (something) must update on parameter change.
 * We need a place to store manipulator data (type, and openGl 3d points location, name of property we should manipulate)
 * On manipulate start, draw gl feedback using 3d points location.
-* When manipulate update object's manipulated data.
+* When manipulate update object's manipulated data, and 3d gl points location so manipulator update on screen.
 
 
 ### Manipulator data structure
