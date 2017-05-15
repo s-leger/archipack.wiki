@@ -15,12 +15,18 @@ In order to make objects manipulable, there are some requirements.
 
 ### Implementation
 
-Add manipulable datablock either at object creation time, or update on mesh building.
+Your main object parameter's holder PropertyGroup must inherit from Manipulable.
+Add manipulable datablocks either at object creation time via create Operator, or update on mesh building.
 
 Ensure gl Points in manipulable data do update on parameter change, either via an update function right on parameter,
 or into manipulable_manipulate() callback.
+ 
+When manipulation modal start,
+in invoke method use manipulable_invoke(context, event)
+in modal method use manipulable_modal(context, event)
 
-When manipulation modal start, use manipulable datablock and a "setup" function to create
-manipulator hanlder, holding references to base object, datablock to modify, taking care of drawing
-gl handles on screen, handling mouse and keyboard inputs.
-
+While not required for simple manipulations, you may override manipulable_setup() 
+in your object data propertygroup to handle manipulator setup.
+Use manipulable datablock and a "setup" function to create manipulator hanlder.
+Manipulators handlers do hold references to base object, datablock to modify, take care of drawing
+gl handles on screen, and handle mouse and keyboard inputs.
