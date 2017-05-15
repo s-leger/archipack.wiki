@@ -2,6 +2,8 @@
 
 - Investigate further on interoperability via ifcOpenShell, see [ifcOpenShell tread](https://sourceforge.net/p/ifcopenshell/discussion/1782718/thread/58db289b/?limit=25)
 
+- Find pure python shapely alternative maybe [pyeuclid](https://github.com/ezag/pyeuclid) could be candidate
+
 - ~~Improve opengl on-screen manipulators~~
 
 - ~~Improve fences for Stairs~~ still need to implements user defined profile for handrails and strings
