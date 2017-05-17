@@ -9,6 +9,7 @@
 * [Auto-Boolean](/s-leger/blenderPolygons/wiki/Archipack-Automatic-Boolean)
 * [2d to 3d](/s-leger/blenderPolygons/wiki/2d-to-3d) 
 * [Duplicating objects and Preset system](/s-leger/blenderPolygons/wiki/Notes-on-duplicating-and-presets)
+* [Materials](/s-leger/blenderPolygons/wiki/Materials)
 
 ### [Setup](/s-leger/blenderPolygons/wiki/Setup) 
 
