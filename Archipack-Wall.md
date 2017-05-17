@@ -19,6 +19,6 @@ You may either create a wall and edit on screen or use "Draw a wall" create tool
 
 ## Planned features (to do list for future release)
 
-- Full support for curved wall segments drag & drop editing with snap
+- ~~Full support for curved wall segments drag & drop editing with snap~~
 - Height as per segment
 - Width as per segment
