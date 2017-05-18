@@ -21,3 +21,4 @@
 * [Roadmap - Todo list](/s-leger/blenderPolygons/wiki/Roadmap) 
 * [Manipulable ?](/s-leger/blenderPolygons/wiki/Manipulable-%3F)
 * [Preset system](/s-leger/blenderPolygons/wiki/Preset-system)
+* [Travis](/s-leger/blenderPolygons/wiki/Travis-testing-(WIP))
