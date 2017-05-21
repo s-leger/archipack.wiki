@@ -1,0 +1,38 @@
+Feedback panel provide easy to use on-screen panel for shortcuts.
+Using such class as wrapper around gl functions is intended to allow easy update when gl Api change.
+
+In order to use in your addon, you may copy archipack_gl.py  
+Gl provide some classes to draw either 2d or 3d (coords in pixels or world)  
+* lines 
+* arc 
+* text 
+* handles (tri and square) 
+* editable text
+* cursor fence (like with B shorcut) 
+* cursor area (like when dragging with B shorcut)
+* FeedbackPanel
+
+
+```python
+from .archipack_gl import FeedbackPanel
+
+# in modal invoke
+self.feedback = FeedbackPanel(title="You addon name")
+# !!! panel must be enabled 
+self.feedback.enable()
+# and may be disabled
+self.feedback.disable()
+
+
+# you may setup instructions right on invoke or
+# in modal modal you are able to change instructions on the fly
+self.feedback.instructions('Hints about usage', [
+('SHORTCUT', 'Hint about shortcut'),
+...
+])
+
+# in draw handler
+self.feedback.draw(context)
+
+
+```
