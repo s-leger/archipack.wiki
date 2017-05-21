@@ -30,4 +30,4 @@ Under the hood, i do write from scratch the cleaning code and intersection detec
 
 [General feedback on Blender artist forum tread](https://blenderartists.org/forum/showthread.php?417856-Addon-Archipack)
 
-Should you find an error or want to report success/issues ? [Report errors on Issues Tracker](https://github.com/s-leger/blenderPolygons/issues)
+Should you find an error or want to report success/issues ? [Report errors on Issues Tracker](https://github.com/s-leger/archipack/issues)
