@@ -1,8 +1,8 @@
-Feedback panel provide easy to use on-screen panel for shortcuts.  
-Use a wrapper around opengl to allow easy update when gl Api change.
-
-In order to use in your addon, you may copy archipack_gl.py  
-Gl provide some classes to draw either 2d or 3d (coords in pixels or world)  
+Feedback panel provide easy to use on-screen instructions for hints and shortcuts.  
+   
+In order to use in your addon, you may copy archipack_gl.py
+ 
+archipack_gl provide some classes to draw either 2d or 3d (coords in pixels or world)  
 * lines 
 * arc 
 * text 
@@ -12,6 +12,8 @@ Gl provide some classes to draw either 2d or 3d (coords in pixels or world)
 * cursor area (like when dragging with B shorcut)
 * FeedbackPanel
 
+Note : FeedbackPanel interface will remain stable, while other parts currently need some cleanup and are likely to change. Use it as wrapper around opengl to allow easy update when gl Api change - benefit from archpack's updates.
+  
 
 ```python
 from .archipack_gl import FeedbackPanel
@@ -41,7 +43,7 @@ self.feedback.instructions(context, 'Title', 'Hints about usage', [
 ...
 ])
 
-# in draw handler
+# in draw_callback handler
 self.feedback.draw(context)
 
 
