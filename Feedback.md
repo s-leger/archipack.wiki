@@ -26,8 +26,8 @@ self.feedback.disable()
 
 # you may setup instructions right on invoke or
 # in modal modal you are able to change instructions on the fly
-self.feedback.instructions('Hints about usage', [
-('SHORTCUT', 'Hint about shortcut'),
+self.feedback.instructions(context, 'Title', 'Hints about usage', [
+('SHORTCUT', 'Hints about shortcut'),
 ...
 ])
 
