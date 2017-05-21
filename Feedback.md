@@ -1,5 +1,5 @@
-Feedback panel provide easy to use on-screen panel for shortcuts.
-Using such class as wrapper around gl functions is intended to allow easy update when gl Api change.
+Feedback panel provide easy to use on-screen panel for shortcuts.  
+Use a wrapper around opengl to allow easy update when gl Api change.
 
 In order to use in your addon, you may copy archipack_gl.py  
 Gl provide some classes to draw either 2d or 3d (coords in pixels or world)  
