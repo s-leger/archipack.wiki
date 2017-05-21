@@ -16,8 +16,18 @@ Gl provide some classes to draw either 2d or 3d (coords in pixels or world)
 ```python
 from .archipack_gl import FeedbackPanel
 
-# in modal invoke
-self.feedback = FeedbackPanel(title="You addon name")
+# modal invoke sample
+   self.feedback = FeedbackPanel()
+   self.feedback.instructions(context, "Draw a wall", "Click & Drag to start", [
+                ('CTRL', 'Snap'),
+                ('MMBTN', 'Constraint to axis'),
+                ('X Y', 'Constraint to axis'),
+                ('RIGHTCLICK or ESC', 'exit without change')
+                ])
+   self.feedback.enable()
+   args = (self, context)
+   self._handle = bpy.types.SpaceView3D.draw_handler_add(self.draw_callback, args, 'WINDOW', 'POST_PIXEL')
+
 # !!! panel must be enabled 
 self.feedback.enable()
 # and may be disabled
@@ -25,7 +35,7 @@ self.feedback.disable()
 
 
 # you may setup instructions right on invoke or
-# in modal modal you are able to change instructions on the fly
+# in modal you are able to change instructions on the fly
 self.feedback.instructions(context, 'Title', 'Hints about usage', [
 ('SHORTCUT', 'Hints about shortcut'),
 ...
