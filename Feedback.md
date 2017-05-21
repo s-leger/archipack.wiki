@@ -18,7 +18,7 @@ Note : FeedbackPanel interface will remain stable, while other parts currently n
 ```python
 from .archipack_gl import FeedbackPanel
 
-# modal invoke sample
+# modal Operator invoke sample
    self.feedback = FeedbackPanel(title="Archipack")
    self.feedback.instructions(context, "Draw a wall", "Click & Drag to start", [
                 ('CTRL', 'Snap'),
@@ -37,14 +37,14 @@ self.feedback.disable()
 
 
 # you may setup instructions right on invoke or
-# in modal you are able to change instructions on the fly
+# in Operator modal you are able to change instructions on the fly
 self.feedback.instructions(context, 'Title', 'Hints about usage', [
 ('SHORTCUT', 'Hints about shortcut'),
 ...
 ])
 
-# in draw_callback handler
-self.feedback.draw(context)
-
+# draw_callback handler sample (defined as Operator method)
+def draw_callback(self, _self, context):
+    self.feedback.draw(context)
 
 ```
