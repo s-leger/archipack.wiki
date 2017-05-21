@@ -17,7 +17,7 @@ Gl provide some classes to draw either 2d or 3d (coords in pixels or world)
 from .archipack_gl import FeedbackPanel
 
 # modal invoke sample
-   self.feedback = FeedbackPanel()
+   self.feedback = FeedbackPanel(title="Archipack")
    self.feedback.instructions(context, "Draw a wall", "Click & Drag to start", [
                 ('CTRL', 'Snap'),
                 ('MMBTN', 'Constraint to axis'),
