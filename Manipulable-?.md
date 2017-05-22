@@ -144,6 +144,7 @@ Add manipulable datablocks either at object creation time via create Operator, o
         s.prop1_name = "n_parts"
         s.type_key = 'COUNTER'
         s = d.manipulators.add()
+        s.type_key = 'SIZE'
         s.prop1_name = "z"
         s.normal = (0, 1, 0)
         context.scene.objects.link(o)
