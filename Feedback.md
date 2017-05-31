@@ -1,5 +1,7 @@
 Feedback panel provide easy to use on-screen instructions for hints and shortcuts.  
-   
+
+![Feedback panel sample](https://github.com/s-leger/images/blob/master/feedbackPanel.jpg)
+
 In order to use in your addon, you may copy archipack_gl.py
  
 archipack_gl provide some classes to draw either 2d or 3d (coords in pixels or world)  
