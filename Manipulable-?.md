@@ -74,14 +74,6 @@ class Manipulable():
             description="store 3d points to draw gl manipulators"
             )
 
-    def manipulable_modal(self, context, event):
-        """
-            call in operator modal()
-            should not be overriden
-            as it provide all needed
-            functionnality out of the box
-        """
-
      def manipulable_invoke(self, context):
         """
             call this in operator invoke()
@@ -94,7 +86,8 @@ class Manipulable():
         self.manip_stack = []
         self.manipulable_setup(context)
         self.manipulate_mode = True
-        return True
+        # dont forget to call base class _invoke
+        self._manipulable_invoke(context)
 
      def manipulable_setup(self, context):
         """
@@ -161,9 +154,8 @@ or into manipulable_manipulate() callback.
     m.set_pts(p0, p1, p2, normal)
 ```
 
-Manipulation modal Operator:  
+Manipulation Operator:  
 in invoke method use manipulable_invoke(context, event)  
-in modal method use manipulable_modal(context, event)  
 
 ```python
 class ARCHIPACK_OT_wall2_manipulate(Operator):
@@ -176,22 +168,11 @@ class ARCHIPACK_OT_wall2_manipulate(Operator):
     def poll(self, context):
         return ARCHIPACK_PT_wall2.filter(context.active_object)
 
-    def modal(self, context, event):
-        return self.d.manipulable_modal(context, event)
-
     def invoke(self, context, event):
-        if context.space_data.type == 'VIEW_3D':
-            o = context.active_object
-            self.d = o.data.archipack_wall2[0]
-            if self.d.manipulable_invoke(context):
-                context.window_manager.modal_handler_add(self)
-                return {'RUNNING_MODAL'}
-            else:
-                return {'FINISHED'}
-        else:
-            self.report({'WARNING'}, "Active space must be a View3d")
-            return {'CANCELLED'}
-
+        o = context.active_object
+        o.data.archipack_wall2[0].manipulable_invoke(context):
+        return {'FINISHED'}
+        
 ```
 
 While not required for simple manipulations, you may override manipulable_setup() 
