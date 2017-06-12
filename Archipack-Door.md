@@ -1,5 +1,6 @@
 ## Door features (stable)
 
+- Draw a door tool to slap doors over walls
 - Allow up to 2 columns
 - Parametric panel allow multiple shapes and ilimited number of parts.
 - Each door is a separate object so you are able to open them the way you like.
