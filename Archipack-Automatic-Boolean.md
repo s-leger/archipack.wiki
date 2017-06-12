@@ -15,5 +15,5 @@ There is 3 modes
 ### Solver mode:
 
 * "BMESH" by default, as it is fast and working for most of cases.  
-* On wall with many holes, using "CARVE" in solver mode may help with failing booleans. This mode also handle holes overlapping.
+* On wall with many holes or overlapping holes, using "CARVE" in solver mode may help with failing booleans.
 
