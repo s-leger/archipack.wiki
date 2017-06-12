@@ -1,6 +1,6 @@
 ## Slab features
 
-- Create balcony
+- Create balcony with fence
 - Preserve shape while changing segments type / deleting / adding segments
 - Slab from Wall (ceiling or floor)
 - Slab from curve
