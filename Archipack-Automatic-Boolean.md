@@ -1,9 +1,19 @@
 ## User manual
 
+Using "draw Window or draw Door" automatically create holes for you.
+
+
 Find Archipack Automatic boolean on the left part of 3d view, under tools>tools>Archipack
+Slap your windows and doors over your walls, select the wall, then press AtutomaticBoolean.  
 
+### Mode:
+There is 3 modes 
+* Hybrid should be strongest one, while being interactive (moving / editing parameters of object update the holes according)
+* Interactive is the less strong mode
+* Robust mode does attach all holes into one object and make a single boolean. Holes are then no more interactive.
 
-Slap your windows and doors over your walls, select the wall, then press either interactive or Robust.  
-Interactive shoud work great, and allow the holes to follow your objects while moving or editing parameters.  
-  
-Sometimes, stacking boolean modifiers will fail, this is where Robust mode becomes handly.
+### Solver mode:
+
+* "BMESH" by default, as it is fast and working for most of cases.  
+* On wall with many holes, using "CARVE" in solver mode may help with failing booleans. This mode also handle holes overlapping.
+
