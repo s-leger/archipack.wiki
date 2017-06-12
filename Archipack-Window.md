@@ -1,5 +1,6 @@
 ## Windows features (stable)
 
+- Draw a window tool to slap windows over walls
 - Allow up to 32 columns of windows
 - Unlimited rows of windows
 - Shapes including rectangle, top round, top elliptic, top with an angle, full circle
