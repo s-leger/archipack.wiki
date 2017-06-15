@@ -5,12 +5,146 @@ In order to make objects manipulable, there are some requirements.
 * We need a place to store manipulator data (type, and openGl 3d points location, name of property we should manipulate)
 * On manipulate start, draw gl feedback using 3d points location.
 * When manipulating occur, update object's manipulated data and 3d gl points location so manipulator update on screen.
+  
+#   
+  
+### Implementation, the easy way for simple objects
 
+Typical setup on objects with one single main PropertyGroup.  
+
+* The PropertyGroup name must be prefixed with archipack_
+* The PropertyGroup must inherit from **Manipulable**.  
+* You **MUST** implement setup_manipulators and call it from update.
+* You **MUST** update the manipulators location of gl points. 
+
+```python
+
+def update(self, context):
+   self.update(context)
+
+class archipack_your_object(Manipulable, PropertyGroup):
+     
+     width = FloatProperty(update=update)
+     n_parts = IntProperty(update=update)
+     z = FloatProperty(update=update)
+
+     # Implement setup_manipulators method
+     def setup_manipulators(self):
+
+        if len(self.manipulators) > 0:
+            return
+
+        # Sample 1 : add a size manipulator        
+        s = self.manipulators.add()
+        # manipulator type
+        s.type_key = 'SIZE'
+        # define property name we manipulate
+        s.prop1_name = "width"
+        
+        # Sample 2 : add a counter manipulator
+        s = self.manipulators.add()
+        s.prop1_name = "n_parts"
+        s.type_key = 'COUNTER'
+        
+        # Sample 3 : add size manipulator draw on xz plane 
+        s = self.manipulators.add()
+        s.type_key = 'SIZE'
+        s.prop1_name = "z"
+        # draw this one over xz plane 
+        s.normal = (0, 1, 0)
+
+
+     def update(self, context):
+        
+        active, selected, o = self.find_in_selection(context)
+        if o is None or not self.auto_update:
+            return
+
+        # you MUST call setup_manipulators
+        self.setup_manipulators()
+
+        .. update your mesh
+        
+        # Update manipulators location in object local space
+        x = 0.5 * self.width
+        # width
+        self.manipulators[0].set_pts([(-x, 0, 0), (x, 0, 0), (1, 0, 0)])
+        # counter
+        self.manipulators[1].set_pts([(-x, 0, 0), (-x, 0.5, 0), (1, 0, 0)])
+        # z
+        self.manipulators[2].set_pts([(-x, 0, 0), (-x, 0, self.z), (-1, 0, 0)])
+    
+```
+  
+  
+### Updating manipulator location
+```python
+self.manipulators[x].set_pts([p0, p1, p2], normal=Vector((0, 0, 1)))
+```
+
+#### For size type manipulators:
+* p0 and p1 are start and end location of manipulator vector 3d in object local space
+* p2 is a vector used to scale/direction manipulator by default use Vector((1, 0, 0)) to place on the right side at 1 unit 
+* normal is optionnal allow to set a plane to draw manipulator default to plane xy with Vector((0, 0, 1)) 
+
+#### For arc / radius type manipulators:
+* p0 is center vector 3d in object local space
+* p1 and p2 are vector 3d arc start and arc end points relative to center
+* normal is optionnal allow to set a plane to draw manipulator default to plane xy with Vector((0, 0, 1)) 
+
+  
+#   
+  
+
+### Manipulation Operator:  
+in invoke method use manipulable_invoke(context, event)  
+
+```python
+class ARCHIPACK_OT_your_object_manipulate(Operator):
+    bl_idname = "archipack.your_object_manipulate"
+    bl_label = "Manipulate"
+    bl_description = "Manipulate"
+    bl_options = {'REGISTER', 'UNDO'}
+
+    @classmethod
+    def poll(self, context):
+        return archipack_your_object.filter(context.active_object)
+
+    def invoke(self, context, event):
+        d = archipack_your_object.datablock(context.active_object)
+        d.manipulable_invoke(context)
+        return {'FINISHED'}
+        
+```
+  
+#   
+  
+
+### Available manipulators (type_key)
+
+* SIZE : Modify a size by one side.
+* DUMB_SIZE : Display a size, not editable
+* SIZE_LOC : Modify a size by any side, for objects with pivot at center, preserving other side moving object according.
+* SNAP_SIZE_LOC : Modify a size by any side, snap aware one for objects with pivot at center, preserving other side moving object according.
+* ANGLE : Modify an angle
+* DUMB_ANGLE : Display an angle, not editable
+* ARC_ANGLE_RADIUS : Modify angle and radius, specify angle property name in .prop1_name and radius in .prop2_name
+* COUNTER : Modify an integer, step by step when clicking on arrows.
+* DELTA_LOC : Modify location of an object, use prop1_name to setup axis in ['x', 'y', 'z']
+* DUMB_STRING : Draw a string, use prop1_name as string to draw.
+* WALL_SNAP : Draggable snap point, prop1_name is a part identifier, prop2_name is z property to draw placeholder, manipulate parts based objects (currently wall, fences, slab)
+
+
+  
+#   
+  
 
 ### Manipulator data structure
 
-* manipulator datablock to store manipulator data.
+* archipack_manipulator PropertyGroup to store each manipulator properties.
+* Manipulable to add manipulation ability on a PropertyGroup
 * Manipulator instance taking care of screen gl drawing, mouse and keyboard events, updating data according changes.
+
 
 ```python
 
@@ -51,47 +185,6 @@ class archipack_manipulator(PropertyGroup):
 
 ```
 
-
-
-### Implementation
-
-Your main object parameter's holder PropertyGroup must inherit from Manipulable.  
-You MUST implement setup_manipulators and call it from update.
-
-```python
-class your_parametric_object(Manipulable, PropertyGroup):
-     ...
-
-     # Implement setup_manipulators method
-     def setup_manipulators(self):
-        if len(self.manipulators) > 0:
-            return
-        # add a size manipulator        
-        s = self.manipulators.add()
-        s.type_key = 'SIZE'
-        # define property name we manipulate
-        s.prop1_name = "width"
-        # add a counter manipulator
-        s = self.manipulators.add()
-        s.prop1_name = "n_parts"
-        s.type_key = 'COUNTER'
-        # ... 
-        s = self.manipulators.add()
-        s.type_key = 'SIZE'
-        s.prop1_name = "z"
-        # draw this one over xz plane 
-        s.normal = (0, 1, 0)
-
-     def update(self, context):
-        
-        active, selected, o = self.find_in_selection(context)
-        if o is None or not self.auto_update:
-            return
-        # you MUST call setup
-        self.setup_manipulators()
-
-         .. setup manipulators gl points (see below)
-```
 
 ```python
 class Manipulable():
@@ -156,49 +249,6 @@ class Manipulable():
 ```
 
 
-## Ensure gl Points in manipulable data do update on parameter change, via update function in PropertyGroup.
-
-### self.manipulators[x].set_pts([p0, p1, p2], normal=Vector((0, 0, 1)))
-
-#### For size type manipulators:
-* p0 and p1 are start and end location of manipulator vector 3d in object local space
-* p2 is a vector used to scale/direction manipulator by default use Vector((1, 0, 0)) to place on the right side at 1 unit 
-* normal is optionnal allow to set a plane to draw manipulator default to plane xy with Vector((0, 0, 1)) 
-
-#### For arc type manipulators:
-* p0 is center vector 3d in object local space
-* p1 and p2 are vector 3d arc start and arc end points relative to center
-* normal is optionnal allow to set a plane to draw manipulator default to plane xy with Vector((0, 0, 1)) 
-
-```python
-def update(self, context):
-    ...
-    x, y = 0.5 * self.x, 0.5 * self.y
-    self.manipulators[0].set_pts([(-x, -y, 0), (x, -y, 0), (1, 0, 0)])
-    self.manipulators[1].set_pts([(-x, -y, 0), (-x, y, 0), (-1, 0, 0)])
-    
-```
-
-### Manipulation Operator:  
-in invoke method use manipulable_invoke(context, event)  
-
-```python
-class ARCHIPACK_OT_wall2_manipulate(Operator):
-    bl_idname = "archipack.wall2_manipulate"
-    bl_label = "Manipulate"
-    bl_description = "Manipulate"
-    bl_options = {'REGISTER', 'UNDO'}
-
-    @classmethod
-    def poll(self, context):
-        return archipack_wall2.filter(context.active_object)
-
-    def invoke(self, context, event):
-        d = archipack_wall2.datablock(context.active_object)
-        d.manipulable_invoke(context)
-        return {'FINISHED'}
-        
-```
 
 While not required for simple manipulations, you may override manipulable_setup() 
 in your object data propertygroup to handle manipulator setup.  
