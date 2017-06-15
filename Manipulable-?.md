@@ -56,12 +56,40 @@ class archipack_manipulator(PropertyGroup):
 ### Implementation
 
 Your main object parameter's holder PropertyGroup must inherit from Manipulable.
+You MUST implement setup_manipulators.
 
 ```python
 class your_parametric_object(Manipulable, PropertyGroup):
      ...
 
+     # Implement setup_manipulators method
+     def setup_manipulators(self):
+        if len(self.manipulators) > 0:
+            return
+        # add a size manipulator        
+        s = self.manipulators.add()
+        s.type_key = 'SIZE'
+        # define property name we manipulate
+        s.prop1_name = "width"
+        # add a counter manipulator
+        s = self.manipulators.add()
+        s.prop1_name = "n_parts"
+        s.type_key = 'COUNTER'
+        # ... 
+        s = self.manipulators.add()
+        s.type_key = 'SIZE'
+        s.prop1_name = "z"
+        # draw this one over xz plane 
+        s.normal = (0, 1, 0)
+
      def update(self, context):
+        
+        active, selected, o = self.find_in_selection(context)
+        if o is None or not self.auto_update:
+            return
+        # you MUST call setup
+        self.setup_manipulators()
+
          .. setup manipulators gl points (see below)
 ```
 
@@ -101,6 +129,7 @@ class Manipulable():
         """
         self.manipulable_disable(context)
         o = context.active_object
+        self.setup_manipulators()
         for m in self.manipulators:
             # m.setup create Manipulator instance
             self.manip_stack.append(m.setup(context, o, self))
@@ -128,27 +157,12 @@ class Manipulable():
 
 
 
-## Add manipulable datablocks either at object creation time via create Operator, or update on mesh building.  
+## Add manipulable datablocks at object creation time via create Operator.  
 
 ```python
         m = bpy.data.meshes.new("Wall")
         o = bpy.data.objects.new("Wall", m)
-        d = m.archipack_wall2.add()
-        # add a size manipulator        
-        s = d.manipulators.add()
-        s.type_key = 'SIZE'
-        # define property name we manipulate
-        s.prop1_name = "width"
-        # add a counter manipulator
-        s = d.manipulators.add()
-        s.prop1_name = "n_parts"
-        s.type_key = 'COUNTER'
-        # ... 
-        s = d.manipulators.add()
-        s.type_key = 'SIZE'
-        s.prop1_name = "z"
-        # draw this one over xz plane 
-        s.normal = (0, 1, 0)
+        
         context.scene.objects.link(o)
         
 ```
