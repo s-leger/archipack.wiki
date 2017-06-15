@@ -20,7 +20,6 @@ class ARCHIPACK_OT_fence_preset_menu(PresetMenuOperator, Operator):
     preset_subdir = "archipack_fence"
     
 
-
 class ARCHIPACK_OT_fence_preset(ArchipackPreset, Operator):
     """Add a Fence Styles"""
     bl_idname = "archipack.fence_preset"
@@ -44,7 +43,7 @@ Then in object panel define operators:
         
 ```
 
-Prest menu Operator may use a "preset operator" option:
+Preset menu Operator may use a "preset_operator" option:
 the "preset operator" must take filename as input and handle loading preset from this filename.
 Any Operator may Inherits from ArchipackCreateTool wich handle filename input and add a load_preset method.
 
