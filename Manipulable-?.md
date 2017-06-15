@@ -55,8 +55,8 @@ class archipack_manipulator(PropertyGroup):
 
 ### Implementation
 
-Your main object parameter's holder PropertyGroup must inherit from Manipulable.
-You MUST implement setup_manipulators.
+Your main object parameter's holder PropertyGroup must inherit from Manipulable.  
+You MUST implement setup_manipulators and call it from update.
 
 ```python
 class your_parametric_object(Manipulable, PropertyGroup):
@@ -155,17 +155,6 @@ class Manipulable():
         return
 ```
 
-
-
-## Add manipulable datablocks at object creation time via create Operator.  
-
-```python
-        m = bpy.data.meshes.new("Wall")
-        o = bpy.data.objects.new("Wall", m)
-        
-        context.scene.objects.link(o)
-        
-```
 
 ## Ensure gl Points in manipulable data do update on parameter change, via update function in PropertyGroup.
 
