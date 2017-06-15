@@ -158,11 +158,11 @@ class Manipulable():
 
 ## Ensure gl Points in manipulable data do update on parameter change, via update function in PropertyGroup.
 
-### self.manipulators[x].set_pts(p0, p1, p2, normal=Vector((0, 0, 1)))
+### self.manipulators[x].set_pts([p0, p1, p2], normal=Vector((0, 0, 1)))
 
 #### For size type manipulators:
 * p0 and p1 are start and end location of manipulator vector 3d in object local space
-* p2 is a vector used to scale/direction manipulator by default use Vector((0, 1, 0))
+* p2 is a vector used to scale/direction manipulator by default use Vector((1, 0, 0)) to place on the right side at 1 unit 
 * normal is optionnal allow to set a plane to draw manipulator default to plane xy with Vector((0, 0, 1)) 
 
 #### For arc type manipulators:
@@ -172,10 +172,10 @@ class Manipulable():
 
 ```python
 def update(self, context):
-    o = context.active_object
-    d = o.data.archipack_wall[0]
-    m = d.manipulators[0]
-    m.set_pts(p0, p1, p2, normal)
+    ...
+    x, y = 0.5 * self.x, 0.5 * self.y
+    self.manipulators[0].set_pts([(-x, -y, 0), (x, -y, 0), (1, 0, 0)])
+    self.manipulators[1].set_pts([(-x, -y, 0), (-x, y, 0), (-1, 0, 0)])
     
 ```
 
