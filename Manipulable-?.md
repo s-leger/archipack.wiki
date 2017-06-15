@@ -60,6 +60,9 @@ Your main object parameter's holder PropertyGroup must inherit from Manipulable.
 ```python
 class your_parametric_object(Manipulable, PropertyGroup):
      ...
+
+     def update(self, context):
+         .. setup manipulators gl points (see below)
 ```
 
 ```python
@@ -93,6 +96,7 @@ class Manipulable():
         """
             Implement the setup part as per parent object basis
             This is default implementation for simple objects
+            with manipulators linked to base object properties
             May override when needed
         """
         self.manipulable_disable(context)
@@ -124,37 +128,55 @@ class Manipulable():
 
 
 
-Add manipulable datablocks either at object creation time via create Operator, or update on mesh building.  
+## Add manipulable datablocks either at object creation time via create Operator, or update on mesh building.  
 
 ```python
         m = bpy.data.meshes.new("Wall")
         o = bpy.data.objects.new("Wall", m)
         d = m.archipack_wall2.add()
+        # add a size manipulator        
         s = d.manipulators.add()
         s.type_key = 'SIZE'
+        # define property name we manipulate
         s.prop1_name = "width"
+        # add a counter manipulator
         s = d.manipulators.add()
         s.prop1_name = "n_parts"
         s.type_key = 'COUNTER'
+        # ... 
         s = d.manipulators.add()
         s.type_key = 'SIZE'
         s.prop1_name = "z"
+        # draw this one over xz plane 
         s.normal = (0, 1, 0)
         context.scene.objects.link(o)
         
 ```
 
-Ensure gl Points in manipulable data do update on parameter change, either via an update function right on parameter,
-or into manipulable_manipulate() callback.  
+## Ensure gl Points in manipulable data do update on parameter change, via update function in PropertyGroup.
+
+### self.manipulators[x].set_pts(p0, p1, p2, normal=Vector((0, 0, 1)))
+
+#### For size type manipulators:
+* p0 and p1 are start and end location of manipulator vector 3d in object local space
+* p2 is a vector used to scale/direction manipulator by default use Vector((0, 1, 0))
+* normal is optionnal allow to set a plane to draw manipulator default to plane xy with Vector((0, 0, 1)) 
+
+#### For arc type manipulators:
+* p0 is center vector 3d in object local space
+* p1 and p2 are vector 3d arc start and arc end points relative to center
+* normal is optionnal allow to set a plane to draw manipulator default to plane xy with Vector((0, 0, 1)) 
 
 ```python
+def update(self, context):
     o = context.active_object
     d = o.data.archipack_wall[0]
     m = d.manipulators[0]
     m.set_pts(p0, p1, p2, normal)
+    
 ```
 
-Manipulation Operator:  
+### Manipulation Operator:  
 in invoke method use manipulable_invoke(context, event)  
 
 ```python
@@ -166,11 +188,11 @@ class ARCHIPACK_OT_wall2_manipulate(Operator):
 
     @classmethod
     def poll(self, context):
-        return ARCHIPACK_PT_wall2.filter(context.active_object)
+        return archipack_wall2.filter(context.active_object)
 
     def invoke(self, context, event):
-        o = context.active_object
-        o.data.archipack_wall2[0].manipulable_invoke(context):
+        d = archipack_wall2.datablock(context.active_object)
+        d.manipulable_invoke(context)
         return {'FINISHED'}
         
 ```
