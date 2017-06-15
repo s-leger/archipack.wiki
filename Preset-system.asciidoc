@@ -43,3 +43,35 @@ Then in object panel define operators:
         row.operator("archipack.fence_preset", text="", icon='ZOOMOUT').remove_active = True
         
 ```
+
+Prest menu Operator may use a "preset operator" option:
+the "preset operator" must take filename as input and handle loading preset from this filename.
+Any Operator may Inherits from ArchipackCreateTool wich handle filename input and add a load_preset method.
+
+```python
+        row.operator("archipack.fence_preset_menu",
+                    text="Fence",
+                    icon_value=icons["fence"].icon_id
+                    ).preset_operator = "archipack.fence"
+
+
+
+class ARCHIPACK_OT_fence(ArchipackCreateTool, Operator):
+    bl_idname = "archipack.fence"
+    bl_label = "Fence"
+    bl_description = "Fence"
+    bl_category = 'Archipack'
+    bl_options = {'REGISTER', 'UNDO'}
+
+    def create(self, context):
+        m = bpy.data.meshes.new("Fence")
+        o = bpy.data.objects.new("Fence", m)
+        d = m.archipack_fence.add()
+        context.scene.objects.link(o)
+        o.select = True
+        context.scene.objects.active = o
+        self.load_preset(d)
+        ...
+
+
+```
