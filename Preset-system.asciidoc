@@ -1,38 +1,32 @@
 Blender does support advanced presets system out of the box.
 The api take care of serialisation and unserialisation.
 
-In order to make objects "preset aware" we need 1 operator and 1 menu.  
+In order to make objects "preset aware" we need 2 operators.  
 
 The operator must inherit from ArchipackPreset providing some sugar like support for "blacklist" properties 
 you don't want store in presets. 
 
 Also note: HIDDEN and SKIP_SAVE property are ignored by default.
 
+Those operators does take care of rendering thumbs on save.
+
 Fence implementation sample:
 ```python
 
-class ARCHIPACK_MT_fence_preset(Menu):
-    bl_label = "Fence Styles"
-    # Alter this using a unique meanfull name
+class ARCHIPACK_OT_fence_preset_menu(PresetMenuOperator, Operator):
+    bl_idname = "archipack.fence_preset_menu"
+    bl_label = "Fence Presets"
+    # Alter this using the base object's datablock class name (MUST use archipack_ prefix)
     preset_subdir = "archipack_fence"
-    preset_operator = "script.execute_preset"
-    draw = Menu.draw_preset
+    
 
 
 class ARCHIPACK_OT_fence_preset(ArchipackPreset, Operator):
     """Add a Fence Styles"""
     bl_idname = "archipack.fence_preset"
-    bl_label = "Add Fence Style"
-    preset_menu = "ARCHIPACK_MT_fence_preset"
+    bl_label = "Add Fence Preset"
+    preset_menu = "ARCHIPACK_OT_fence_preset_menu"
     
-    # Use the same name as set in menu
-    datablock_name = StringProperty(
-        name="Datablock",
-        default='archipack_fence',
-        maxlen=64,
-        options={'HIDDEN', 'SKIP_SAVE'},
-        )
-
     @property
     def blacklist(self):
         # Blacklist property you want store by name  
@@ -40,11 +34,11 @@ class ARCHIPACK_OT_fence_preset(ArchipackPreset, Operator):
 
 ```
 
-Then in object panel define menu and 2 operators:
+Then in object panel define operators:
 
 ```python
         row = box.row(align=True)
-        row.menu("ARCHIPACK_MT_fence_preset", text=bpy.types.ARCHIPACK_MT_fence_preset.bl_label)
+        row.operator("archipack.fence_preset_menu", text=bpy.types.ARCHIPACK_OT_fence_preset.bl_label)
         row.operator("archipack.fence_preset", text="", icon='ZOOMIN')
         row.operator("archipack.fence_preset", text="", icon='ZOOMOUT').remove_active = True
         
