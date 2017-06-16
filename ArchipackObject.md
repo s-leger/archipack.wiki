@@ -12,11 +12,11 @@ Your base PropertyGroup **MUST** use archipack_ prefix and you **MUST** use the 
 
 Base object PropertyGroup and registration
 ```python
-   class archipack_door(ArchipackObject, Manipulable, PropertyGroup):
-       def update(self, context):
-          ...
+class archipack_door(ArchipackObject, Manipulable, PropertyGroup):
+    def update(self, context):
+        ...
 
-in register:
+# module register:
 def register():
    bpy.utils.register_class(archipack_door)
    Mesh.archipack_door = CollectionProperty(type=archipack_door)
