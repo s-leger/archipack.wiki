@@ -37,8 +37,8 @@ The operator handling preset operation must take "filename" as string input and 
 ```
 
 ## Save / Destroy preset operator
-**MUST** inherit from ArchipackPreset
-This operator does take care of rendering thumbs on save.  
+This operator does take care of rendering thumbs on save. 
+* **MUST** inherit from ArchipackPreset
 * You may add properties you dont want to save in presets in blacklist,
 HIDDEN and SKIP_SAVE property are ignored by default.  
 * preset_menu **MUST** match menu preset operator class name.  
