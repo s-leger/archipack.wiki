@@ -8,6 +8,20 @@ ArchipackObject provide functions to support "copy to selected" and easy access 
 
 ## Implementation
 Your base PropertyGroup **MUST** inherits from ArchipackObject  
+Your base PropertyGroup **MUST** use archipack_ prefix and you **MUST** use the same name for bpy.types.Mesh.property
+
+Base object PropertyGroup and registration
+```python
+   class archipack_door(ArchipackObject, Manipulable, PropertyGroup):
+       def update(self, context):
+          ...
+
+in register:
+def register():
+   bpy.utils.register_class(archipack_door)
+   Mesh.archipack_door = CollectionProperty(type=archipack_door)
+
+```
 
 Sample for Panels 
 ```python
