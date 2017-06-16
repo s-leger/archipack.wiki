@@ -11,7 +11,7 @@ ArchipackObject provide functions to support "copy to selected" and easy access 
 * PropertyGroup **MUST** use archipack_ prefix and you **MUST** use the same name for bpy.types.Mesh.property
 * PropertyGroup **MUST** be registered as bpy.types.Mesh property to handle alt + d
 
-Base object PropertyGroup
+## Base object PropertyGroup
 ```python
 class archipack_door(ArchipackObject, Manipulable, PropertyGroup):
     ...
@@ -31,7 +31,7 @@ class archipack_door(ArchipackObject, Manipulable, PropertyGroup):
 
 ```
 
-Register module
+## Register module
 ```python
 def register():
    bpy.utils.register_class(archipack_door)
@@ -39,7 +39,7 @@ def register():
 
 ```
 
-Sample for Panels 
+## Sample for Panels 
 ```python
 
     @classmethod
@@ -56,7 +56,7 @@ Sample for Panels
 
 ```
 
-Sample of manipulate Operator
+## Sample of manipulate Operator
 ```python
 class ARCHIPACK_OT_door_manipulate(Operator):
     bl_idname = "archipack.door_manipulate"
@@ -75,7 +75,7 @@ class ARCHIPACK_OT_door_manipulate(Operator):
 
 ```
 
-Create Operator, see add propertyGroup to mesh
+## Create Operator, see add propertyGroup to mesh
 ```python
 
 class ARCHIPACK_OT_truss(ArchipackCreateTool, Operator):
