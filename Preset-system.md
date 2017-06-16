@@ -62,10 +62,11 @@ class ARCHIPACK_OT_fence_preset(ArchipackPreset, Operator):
 ## Call from object panel
 
 ```python
-        row = box.row(align=True)
-        row.operator("archipack.fence_preset_menu", text=bpy.types.ARCHIPACK_OT_fence_preset.bl_label)
-        row.operator("archipack.fence_preset", text="", icon='ZOOMIN')
-        row.operator("archipack.fence_preset", text="", icon='ZOOMOUT').remove_active = True
+
+row = box.row(align=True)
+row.operator("archipack.fence_preset_menu", text=bpy.types.ARCHIPACK_OT_fence_preset.bl_label)
+row.operator("archipack.fence_preset", text="", icon='ZOOMIN')
+row.operator("archipack.fence_preset", text="", icon='ZOOMOUT').remove_active = True
         
 ```
 ## Create Operator
