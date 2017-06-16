@@ -20,6 +20,7 @@
 
 * [Bulk updates](/s-leger/archipack/wiki/Programming) 
 * [Roadmap - Todo list](/s-leger/archipack/wiki/Roadmap) 
+* [ArchipackObject](/s-leger/archipack/wiki/ArchipackObject)
 * [Manipulable ?](/s-leger/archipack/wiki/Manipulable-%3F)
 * [Preset system](/s-leger/archipack/wiki/Preset-system)
 * [Feedback Panel](/s-leger/archipack/wiki/Feedback)
