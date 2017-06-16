@@ -1,7 +1,8 @@
-Blender does support advanced presets system out of the box.
-The api take care of serialisation and unserialisation.
 
-## In order to make objects "preset aware" we need 2 operators.  
+## Concept
+Blender does support advanced presets system right out of the box.
+The api take care of serialisation and unserialisation.  
+In order to make objects "preset aware" we need 2 operators.  
 
 * Preset menu Operator 
 * Save / destroy preset Operator
