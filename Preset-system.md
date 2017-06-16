@@ -16,7 +16,7 @@ subdir must match object PropertyGroup name, with archipack_ prefix
 class ARCHIPACK_OT_fence_preset_menu(PresetMenuOperator, Operator):
     bl_idname = "archipack.fence_preset_menu"
     bl_label = "Fence Presets"
-    # Alter this using the base object's datablock class name (MUST use archipack_ prefix)
+    # Alter this using the base PropertyGroup class name (MUST use archipack_ prefix)
     preset_subdir = "archipack_fence"
 
 ```
