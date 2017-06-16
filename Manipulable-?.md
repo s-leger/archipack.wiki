@@ -120,6 +120,7 @@ class ARCHIPACK_OT_your_object_manipulate(Operator):
 #   
   
 ### Create Operator
+**MUST** inherit from ArchipackCreateTool  
 **MUST** call manipulate()  
 manipulate takes care of auto_manipulate so when creating many objects you may set it to false  
 
