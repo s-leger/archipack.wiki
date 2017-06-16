@@ -7,16 +7,32 @@ ArchipackObject provide functions to support "copy to selected" and easy access 
 * find_in_selection(context) : store context and find current instance in selection. return active, selected, object
 
 ## Implementation
-* Your base PropertyGroup **MUST** inherits from ArchipackObject  
-* Your base PropertyGroup **MUST** use archipack_ prefix and you **MUST** use the same name for bpy.types.Mesh.property
+* PropertyGroup **MUST** inherits from ArchipackObject  
+* PropertyGroup **MUST** use archipack_ prefix and you **MUST** use the same name for bpy.types.Mesh.property
+* PropertyGroup **MUST** be registered as bpy.types.Mesh property to handle alt + d
 
-Base object PropertyGroup and registration
+Base object PropertyGroup
 ```python
 class archipack_door(ArchipackObject, Manipulable, PropertyGroup):
+    ...
     def update(self, context):
-        ...
+        
+        active, selected, o = self.find_in_selection(context)
+        
+        if o is None:
+            return
 
-# module register:
+        # update object's mesh (see bmesh_utils as reference)
+        bmed.buildmesh(context, o, self.verts, self.faces)
+        
+        # restore context
+        active.select = True
+        context.scene.objects.active = active
+
+```
+
+Register module
+```python
 def register():
    bpy.utils.register_class(archipack_door)
    Mesh.archipack_door = CollectionProperty(type=archipack_door)
@@ -59,20 +75,44 @@ class ARCHIPACK_OT_door_manipulate(Operator):
 
 ```
 
-Sample of PropertyGroup update()
+Create Operator, see add propertyGroup to mesh
 ```python
-     def update(self, context):
-        
-        active, selected, o = self.find_in_selection(context)
-        
-        if o is None:
-            return
 
-        # update object's mesh (see bmesh_utils as reference)
-        bmed.buildmesh(context, o, self.verts, self.faces)
+class ARCHIPACK_OT_truss(ArchipackCreateTool, Operator):
+    bl_idname = "archipack.truss"
+    bl_label = "Truss"
+    bl_description = "Create Truss"
+    bl_category = 'Archipack'
+    bl_options = {'REGISTER', 'UNDO'}
+
+    def create(self, context):
+        m = bpy.data.meshes.new("Truss")
+        o = bpy.data.objects.new("Truss", m)
         
-        # restore context
-        active.select = True
-        context.scene.objects.active = active
+        # add propertyGroup to mesh
+        d = m.archipack_truss.add()
+        
+        context.scene.objects.link(o)
+        o.select = True
+        context.scene.objects.active = o
+        self.load_preset(d)
+        self.add_material(o)
+        m.auto_smooth_angle = 1.15
+        m.use_auto_smooth = True
+        return o
+
+    def execute(self, context):
+        if context.mode == "OBJECT":
+            bpy.ops.object.select_all(action="DESELECT")
+            o = self.create(context)
+            o.location = bpy.context.scene.cursor_location
+            o.select = True
+            context.scene.objects.active = o
+            self.manipulate()
+            return {'FINISHED'}
+        else:
+            self.report({'WARNING'}, "Archipack: Option only valid in Object mode")
+            return {'CANCELLED'}
+
 
 ```
