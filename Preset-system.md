@@ -1,16 +1,16 @@
 Blender does support advanced presets system out of the box.
 The api take care of serialisation and unserialisation.
 
-In order to make objects "preset aware" we need 2 operators.  
+## In order to make objects "preset aware" we need 2 operators.  
 
-The operator must inherit from ArchipackPreset providing some sugar like support for "blacklist" properties 
-you don't want store in presets. 
+* Preset menu Operator 
+* Save / destroy preset Operator
 
-Also note: HIDDEN and SKIP_SAVE property are ignored by default.
 
-Those operators does take care of rendering thumbs on save.
+## Preset menu Operator  
+**MUST** inherit from PresetMenuOperator  
+subdir must match object PropertyGroup name, with archipack_ prefix
 
-Fence implementation sample:
 ```python
 
 class ARCHIPACK_OT_fence_preset_menu(PresetMenuOperator, Operator):
@@ -18,10 +18,34 @@ class ARCHIPACK_OT_fence_preset_menu(PresetMenuOperator, Operator):
     bl_label = "Fence Presets"
     # Alter this using the base object's datablock class name (MUST use archipack_ prefix)
     preset_subdir = "archipack_fence"
-    
 
+```
+
+__Preset menu Operator may use a "preset_operator" option eg in draw a window / draw a door__
+* preset_operator: string, bl_idname of operator to call after selection, in the form "category.operator".  
+When not specified, default to create operator, using preset_subdir as operator bl_idname, eg: bpy.ops.archipack.fence 
+
+The operator handling preset operation must take "filename" as string input and handle loading of preset, where filename is a python preset absolute filename with path.
+
+```python
+        row.operator("archipack.fence_preset_menu",
+                    text="Fence",
+                    icon_value=icons["fence"].icon_id
+                    ).preset_operator = "archipack.fence"
+
+```
+
+## Save / Destroy preset operator
+**MUST** inherit from ArchipackPreset
+This operator does take care of rendering thumbs on save.  
+You may add properties you dont want to save in presets in blacklist,
+HIDDEN and SKIP_SAVE property are ignored by default.  
+preset_menu must match menu preset operator class name.  
+
+
+```python
 class ARCHIPACK_OT_fence_preset(ArchipackPreset, Operator):
-    """Add a Fence Styles"""
+    """Add a Fence Preset"""
     bl_idname = "archipack.fence_preset"
     bl_label = "Add Fence Preset"
     preset_menu = "ARCHIPACK_OT_fence_preset_menu"
@@ -33,7 +57,7 @@ class ARCHIPACK_OT_fence_preset(ArchipackPreset, Operator):
 
 ```
 
-Then in object panel define operators:
+## Call from object panel
 
 ```python
         row = box.row(align=True)
@@ -42,19 +66,10 @@ Then in object panel define operators:
         row.operator("archipack.fence_preset", text="", icon='ZOOMOUT').remove_active = True
         
 ```
-
-Preset menu Operator may use a "preset_operator" option:
-the "preset operator" must take filename as input and handle loading preset from this filename.
-Any Operator may Inherits from ArchipackCreateTool wich handle filename input and add a load_preset method.
-
+## Create Operator
+**MUST** Inherits from ArchipackCreateTool to handle filename input  
+**MUST** call load_preset method.
 ```python
-        row.operator("archipack.fence_preset_menu",
-                    text="Fence",
-                    icon_value=icons["fence"].icon_id
-                    ).preset_operator = "archipack.fence"
-
-
-
 class ARCHIPACK_OT_fence(ArchipackCreateTool, Operator):
     bl_idname = "archipack.fence"
     bl_label = "Fence"
@@ -71,6 +86,6 @@ class ARCHIPACK_OT_fence(ArchipackCreateTool, Operator):
         context.scene.objects.active = o
         self.load_preset(d)
         ...
-
-
 ```
+
+
