@@ -7,8 +7,8 @@ ArchipackObject provide functions to support "copy to selected" and easy access 
 * find_in_selection(context) : store context and find current instance in selection. return active, selected, object
 
 ## Implementation
-Your base PropertyGroup **MUST** inherits from ArchipackObject  
-Your base PropertyGroup **MUST** use archipack_ prefix and you **MUST** use the same name for bpy.types.Mesh.property
+* Your base PropertyGroup **MUST** inherits from ArchipackObject  
+* Your base PropertyGroup **MUST** use archipack_ prefix and you **MUST** use the same name for bpy.types.Mesh.property
 
 Base object PropertyGroup and registration
 ```python
