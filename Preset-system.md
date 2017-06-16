@@ -9,8 +9,8 @@ In order to make objects "preset aware" we need 2 operators.
 
 
 ## Preset menu Operator  
-**MUST** inherit from PresetMenuOperator  
-subdir must match object PropertyGroup name, with archipack_ prefix
+* **MUST** inherit from PresetMenuOperator  
+* preset_subdir must match object PropertyGroup name, with archipack_ prefix
 
 ```python
 
@@ -39,9 +39,9 @@ The operator handling preset operation must take "filename" as string input and 
 ## Save / Destroy preset operator
 **MUST** inherit from ArchipackPreset
 This operator does take care of rendering thumbs on save.  
-You may add properties you dont want to save in presets in blacklist,
+* You may add properties you dont want to save in presets in blacklist,
 HIDDEN and SKIP_SAVE property are ignored by default.  
-preset_menu must match menu preset operator class name.  
+* preset_menu **MUST** match menu preset operator class name.  
 
 
 ```python
@@ -68,8 +68,8 @@ class ARCHIPACK_OT_fence_preset(ArchipackPreset, Operator):
         
 ```
 ## Create Operator
-**MUST** Inherits from ArchipackCreateTool to handle filename input  
-**MUST** call load_preset method.
+* **MUST** Inherits from ArchipackCreateTool to handle filename input  
+* **MUST** call load_preset method.
 ```python
 class ARCHIPACK_OT_fence(ArchipackCreateTool, Operator):
     bl_idname = "archipack.fence"
