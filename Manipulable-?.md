@@ -119,7 +119,37 @@ class ARCHIPACK_OT_your_object_manipulate(Operator):
   
 #   
   
+### Create Operator
+**MUST** call manipulate()  
+manipulate takes care of auto_manipulate so when creating many objects you may set it to false  
 
+Window (stripped down) sample
+```python
+
+class ARCHIPACK_OT_window(ArchipackCreateTool, Operator):
+    bl_idname = "archipack.window"
+    bl_label = "Window"
+    bl_description = "Window"
+        def execute(self, context):
+        if context.mode == "OBJECT":
+            # ensure context is free from other objects
+            bpy.ops.object.select_all(action="DESELECT")
+            # o is created base object
+            o = self.create(context)
+            o.location = bpy.context.scene.cursor_location
+            # o must be selected and active
+            o.select = True
+            context.scene.objects.active = o
+            self.manipulate()
+            return {'FINISHED'}
+        else:
+            self.report({'WARNING'}, "Archipack: Option only valid in Object mode")
+            return {'CANCELLED'}
+
+```
+  
+#   
+  
 ### Available manipulators (type_key)
 
 * SIZE : Modify a size by one side.
