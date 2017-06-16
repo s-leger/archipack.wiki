@@ -54,10 +54,11 @@ Sample of PropertyGroup update()
         if o is None:
             return
 
-        # update object's mesh
-        bmed.buildmesh(context, o, self.verts, self.faces, matids=self.matids, uvs=self.uvs, weld=True)
+        # update object's mesh (see bmesh_utils as reference)
+        bmed.buildmesh(context, o, self.verts, self.faces)
         
         # restore context
         active.select = True
         context.scene.objects.active = active
+
 ```
