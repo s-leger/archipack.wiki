@@ -2,17 +2,29 @@
 ## Concept
 Blender does support advanced presets system right out of the box.  
 The api take care of serialisation and unserialisation.  
-Archpack does extend this api to provide thumbs and on screen seekable menu.  
-In order to make objects "preset aware" we need 2 operators.  
+Archipack does extend this api to provide thumbs and on screen seekable menu.  
+
+There are two kind of presets
+* Factory stored under /addon/presets/
+* User defined, stored under /user profile/presets/
+Techically they are the same, but factory's one are shipped with addon where user defined one will be stored on user prefs directory.
+
+
+### Requirements
+In order to make objects "preset aware" one need 2 operators.  
 
 * Preset menu Operator 
 * Save / destroy preset Operator
 
 
-## Preset menu Operator  
+
+## Preset menu Operator
+
+### Requirements  
 * **MUST** inherit from PresetMenuOperator  
 * preset_subdir must match object PropertyGroup name, with archipack_ prefix
 
+### Implementation sample 
 ```python
 
 class ARCHIPACK_OT_fence_preset_menu(PresetMenuOperator, Operator):
@@ -29,6 +41,7 @@ When not specified, default to create operator, using preset_subdir as operator 
 
 The operator handling preset operation must take "filename" as string input and handle loading of preset, where filename is a python preset absolute filename with path.
 
+### Implementation sample 
 ```python
         row.operator("archipack.fence_preset_menu",
                     text="Fence",
@@ -38,13 +51,14 @@ The operator handling preset operation must take "filename" as string input and 
 ```
 
 ## Save / Destroy preset operator
-This operator does take care of rendering thumbs on save. 
+This operator does take care of rendering thumbs on save.
+### Requirements 
 * **MUST** inherit from ArchipackPreset
 * You may add properties you dont want to save in presets in blacklist,
 HIDDEN and SKIP_SAVE property are ignored by default.  
 * preset_menu **MUST** match menu preset operator class name.  
 
-
+### Implementation sample 
 ```python
 class ARCHIPACK_OT_fence_preset(ArchipackPreset, Operator):
     """Add a Fence Preset"""
@@ -60,7 +74,7 @@ class ARCHIPACK_OT_fence_preset(ArchipackPreset, Operator):
 ```
 
 ## Call from object panel
-
+### Implementation sample 
 ```python
 
 row = box.row(align=True)
@@ -70,8 +84,10 @@ row.operator("archipack.fence_preset", text="", icon='ZOOMOUT').remove_active = 
         
 ```
 ## Create Operator
+### Requirements 
 * **MUST** Inherits from ArchipackCreateTool to handle filename input  
 * **MUST** call load_preset method.
+### Implementation sample 
 ```python
 class ARCHIPACK_OT_fence(ArchipackCreateTool, Operator):
     bl_idname = "archipack.fence"
