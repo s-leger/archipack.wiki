@@ -56,8 +56,8 @@ class archipack_your_object(Manipulable, PropertyGroup):
 
      def update(self, context):
         
-        active, selected, o = self.find_in_selection(context)
-        if o is None or not self.auto_update:
+        o = self.find_in_selection(context, self.auto_update)
+        if o is None:
             return
 
         # you MUST call setup_manipulators
