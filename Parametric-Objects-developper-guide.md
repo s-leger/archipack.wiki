@@ -335,7 +335,7 @@ Minimal implementation using all features
 class ARCHIPACK_OT_myobject_preset_menu(PresetMenuOperator, Operator):
     bl_idname = "archipack.myobject_preset_menu"
     bl_label = "Myobject preset"
-    preset_subdir = "archipack_stair"
+    preset_subdir = "archipack_myobject"
 
 ```
 ## Preset add/destroy operator
