@@ -29,7 +29,7 @@ def update(self, context):
    self.update(context)
 
 class archipack_myobject(ArchipackObject, Manipulable, PropertyGroup):
-    """ Archpack toolit sample"""
+    """ Archipack toolkit sample"""
     x = FloatProperty(
             name="Width",
             default=2.0, min=0.01,
