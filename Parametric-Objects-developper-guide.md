@@ -216,7 +216,7 @@ class ARCHIPACK_PT_myobject(Panel):
 
 ## Create Tool
 This operator implement creation tool for your object.  
-You may add it in N Panel to allow users to create your objects.  
+You may add it in N Panel and/or shift+A menu to allow users to create your objects.  
 
 ### Requirements
 * **MUST** inherit from ArchipackCreateTool
@@ -224,6 +224,9 @@ You may add it in N Panel to allow users to create your objects.
 * **MUST** call load_preset, passing your class property datablock
 * **MUST** create an object, a mesh and link to scene
 * **MUST** add your PropertyGoup 
+
+### Implementation sample
+Minimal implementation using all features
 
 ```python
 
@@ -273,7 +276,6 @@ class ARCHIPACK_OT_myobject(ArchipackCreateTool, Operator):
         else:
             self.report({'WARNING'}, "Archipack: Option only valid in Object mode")
             return {'CANCELLED'}
-
 
 ```
  
