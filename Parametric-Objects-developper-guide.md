@@ -5,7 +5,7 @@
 
 * [PropertyGroup to store parameters](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#propertygroup)
 * [Panel to display parameters in T panel](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#panel-t-panel-in-ui) 
-* [Operator to create the object](/s-leger/archipack/wiki/Parametric-Objects-developper-guide/_edit#create-tool)
+* [Operator to create the object](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#create-tool)
 * Operator to load presets 
 * Operator to save/destroy presets
 * Operator to enter manipulate mode
