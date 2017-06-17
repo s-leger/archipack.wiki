@@ -25,6 +25,7 @@ from bpy.types import Operator, PropertyGroup, Mesh, Panel
 from bpy.props import (
     FloatProperty, BoolProperty, CollectionProperty
     )
+from mathutils import Vector
 
 # Bmesh made easy
 from .bmesh_utils import BmeshEdit as bmed
