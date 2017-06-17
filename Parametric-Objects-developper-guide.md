@@ -16,10 +16,13 @@ Naming convention:
 use archipack_ prefix, then your meanfull class name  
 
 * **MUST** inherit from ArchipackObject and Manipulable
-* **MUST** implement update() function generating / refreshing mesh and manipulators location
-* **MUST** implement setup_manipulators() function filling manipulators Collection
+* **MUST** implement update() function generating / refreshing mesh and manipulators location, see [Updating manipulator location](/s-leger/archipack/wiki/Manipulable-%3F#updating-manipulator-location)
+* **MUST** implement setup_manipulators() function filling manipulators Collection see [Available manipulators](/s-leger/archipack/wiki/Manipulable-%3F#available-manipulators-type_key)
 * **MUST** have auto_update property to disable mesh updating for bulk updates
 * Properties **SHOULD** call update (use update=update in property definition) 
+
+
+Implementation sample (a box)
 
 ```python
 def update(self, context):
@@ -51,7 +54,8 @@ class archipack_myobject(ArchipackObject, Manipulable, PropertyGroup):
             default=True,
             update=update
             )
-       @property
+    
+    @property
     def verts(self):
         """
             Object vertices coords
