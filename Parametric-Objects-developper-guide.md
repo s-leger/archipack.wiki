@@ -51,6 +51,59 @@ class archipack_myobject(ArchipackObject, Manipulable, PropertyGroup):
             default=True,
             update=update
             )
+       @property
+    def verts(self):
+        """
+            Object vertices coords
+        """
+        x = 0.5 * self.x
+        y = 0.5 * self.y
+        z = self.z
+        return [
+            (-x, y, 0),
+            (-x, -y, 0),
+            (x, -y, 0),
+            (x, y, 0),
+            (-x, y, z),
+            (-x, -y, z),
+            (x, -y, z),
+            (x, y, z)
+        ]
+
+    @property
+    def faces(self):
+        """
+            Object faces vertices index
+        """
+        return [
+            (0, 1, 2, 3),
+            (7, 6, 5, 4),
+            (7, 4, 0, 3),
+            (4, 5, 1, 0),
+            (5, 6, 2, 1),
+            (6, 7, 3, 2)
+        ]
+
+    @property
+    def uvs(self):
+        """
+            Object faces uv coords
+        """
+        return [
+            [(0, 0), (0, 1), (1, 1), (1, 0)],
+            [(0, 0), (0, 1), (1, 1), (1, 0)],
+            [(0, 0), (0, 1), (1, 1), (1, 0)],
+            [(0, 0), (0, 1), (1, 1), (1, 0)],
+            [(0, 0), (0, 1), (1, 1), (1, 0)],
+            [(0, 0), (0, 1), (1, 1), (1, 0)]
+        ]
+
+    @property
+    def matids(self):
+        """
+            Object material indexes for each face
+        """
+        return [0, 0, 0, 0, 0, 0]
 
     def setup_manipulators(self):
         if len(self.manipulators) < 1:
@@ -83,9 +136,14 @@ class archipack_myobject(ArchipackObject, Manipulable, PropertyGroup):
         self.setup_manipulators()
 
         # update your mesh from parameters
+        bmed.buildmesh(context, o, self.verts, self.faces, matids=self.matids, uvs=self.uvs, weld=False)
         
-        # 
-                         
+        # update manipulators location (3d location in object coordsystem)
+        x, y = 0.5 * self.x, 0.5 * self.y
+        self.manipulators[0].set_pts([(-x, -y, 0), (x, -y, 0), (1, 0, 0)])
+        self.manipulators[1].set_pts([(-x, -y, 0), (-x, y, 0), (-1, 0, 0)])
+        self.manipulators[2].set_pts([(x, -y, 0), (x, -y, self.z), (-1, 0, 0)])
+
         # always restore context  
         self.restore_context()
            
