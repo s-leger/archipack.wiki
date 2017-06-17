@@ -227,7 +227,7 @@ This operator implement creation tool for your object.
 You may add it in N Panel and/or shift+A menu to allow users to create your objects.  
 
 ### Naming convention
-Use ARCHIPACK_OT_ prefix and then your object name
+Use ARCHIPACK_OT_ prefix and then your object name  
 bl_idname name is archipack. prefix and then your object name
 
 ### Requirements
@@ -290,17 +290,59 @@ class ARCHIPACK_OT_myobject(ArchipackCreateTool, Operator):
             return {'CANCELLED'}
 
 ```
- 
+## Preset menu operator
+### Naming convention
+Use ARCHIPACK_OT_ prefix and then your object name then _preset_menu
+bl_idname name is archipack. prefix and then your object name then _preset_menu
+
+### Requirements
+### Implementation sample
+Minimal implementation using all features
+```python
+class ARCHIPACK_OT_myobject_preset_menu(PresetMenuOperator, Operator):
+    bl_idname = "archipack.myobject_preset_menu"
+    bl_label = "Myobject preset"
+    preset_subdir = "archipack_stair"
+
+
+class ARCHIPACK_OT_stair_preset(ArchipackPreset, Operator):
+    """Add a Stair Preset"""
+    bl_idname = "archipack.stair_preset"
+    bl_label = "Add Stair Style"
+    preset_menu = "ARCHIPACK_OT_stair_preset_menu"
+
+    @property
+    def blacklist(self):
+        return ['manipulators']
+```
+
 ## Manipuate Operator
 
 ### Naming convention
-Use ARCHIPACK_OT_ prefix and then your object name then _manipulate
+Use ARCHIPACK_OT_ prefix and then your object name then _manipulate  
 bl_idname name is archipack. prefix and then your object name then _manipulate
 
 ### Requirements
-
+* **MUST** poll using your propertyGroup class
+* **MUST** call .manipulable_invoke(context)
 
 ### Implementation sample
 Minimal implementation using all features
 ```python
+
+class ARCHIPACK_OT_myobject_manipulate(Operator):
+    bl_idname = "archipack.myobject_manipulate"
+    bl_label = "Manipulate"
+    bl_description = "Manipulate"
+    bl_options = {'REGISTER', 'UNDO'}
+
+    @classmethod
+    def poll(self, context):
+        return archipack_myobject.filter(context.active_object)
+
+    def invoke(self, context, event):
+        d = archipack_myobject.datablock(context.active_object)
+        d.manipulable_invoke(context)
+        return {'FINISHED'}
+
 ```
