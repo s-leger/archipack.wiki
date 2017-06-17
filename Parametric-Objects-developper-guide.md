@@ -3,8 +3,8 @@
 
 ## Required parts
 
-* PropertyGroup to store parameters
-* Panel to display parameters in T panel 
+* [PropertyGroup to store parameters](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#propertygroup)
+* [Panel to display parameters in T panel](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#panel-t-panel-in-ui) 
 * Operator to create the object
 * Operator to load presets 
 * Operator to save/destroy presets
@@ -160,7 +160,8 @@ class archipack_myobject(ArchipackObject, Manipulable, PropertyGroup):
 
 ### Implementation sample (a box)
 Minimal implementation using all features
-```
+
+```python
 class ARCHIPACK_PT_myobject(Panel):
     bl_idname = "ARCHIPACK_PT_myobject"
     bl_label = "MyObject"
