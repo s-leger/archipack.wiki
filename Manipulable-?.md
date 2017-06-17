@@ -1,6 +1,6 @@
-### Concept
+## Concept
 In order to make objects manipulable, there are some requirements.
-
+### Requirements
 * The object mesh or scale or location (something) must update on parameter change.
 * We need a place to store manipulator data (type, and openGl 3d points location, name of property we should manipulate)
 * On manipulate start, draw gl feedback using 3d points location.
@@ -8,15 +8,17 @@ In order to make objects manipulable, there are some requirements.
   
 #   
   
-### Implementation, the easy way for simple objects
+## Implementation, the easy way for simple objects
 
 Typical setup on objects with one single main PropertyGroup.  
 
+### Requirements
 * The PropertyGroup name must be prefixed with archipack_
 * The PropertyGroup must inherit from **Manipulable**.  
 * You **MUST** implement setup_manipulators and call it from update.
 * You **MUST** update the manipulators location of gl points. 
 
+### Implementation sample
 ```python
 
 def update(self, context):
@@ -78,6 +80,7 @@ class archipack_your_object(Manipulable, PropertyGroup):
   
   
 ### Updating manipulator location
+
 ```python
 self.manipulators[x].set_pts([p0, p1, p2], normal=Vector((0, 0, 1)))
 ```
@@ -96,9 +99,10 @@ self.manipulators[x].set_pts([p0, p1, p2], normal=Vector((0, 0, 1)))
 #   
   
 
-### Manipulation Operator:  
+## Manipulation Operator:  
 in invoke method use manipulable_invoke(context, event)  
 
+### Implementation sample
 ```python
 class ARCHIPACK_OT_your_object_manipulate(Operator):
     bl_idname = "archipack.your_object_manipulate"
@@ -119,12 +123,16 @@ class ARCHIPACK_OT_your_object_manipulate(Operator):
   
 #   
   
-### Create Operator
+## Create Operator
+
+### Requirements
 **MUST** inherit from ArchipackCreateTool  
 **MUST** call manipulate()  
+
 manipulate takes care of auto_manipulate so when creating many objects you may set it to false  
 
-Window (stripped down) sample
+
+### Implementation sample Archipack's Window (stripped down)
 ```python
 
 class ARCHIPACK_OT_window(ArchipackCreateTool, Operator):
@@ -151,7 +159,7 @@ class ARCHIPACK_OT_window(ArchipackCreateTool, Operator):
   
 #   
   
-### Available manipulators (type_key)
+## Available manipulators (type_key)
 
 * SIZE : Modify a size by one side.
 * DUMB_SIZE : Display a size, not editable
@@ -170,13 +178,13 @@ class ARCHIPACK_OT_window(ArchipackCreateTool, Operator):
 #   
   
 
-### Manipulator data structure
+## Manipulator data structure
 
 * archipack_manipulator PropertyGroup to store each manipulator properties.
 * Manipulable to add manipulation ability on a PropertyGroup
 * Manipulator instance taking care of screen gl drawing, mouse and keyboard events, updating data according changes.
 
-
+### archipack_manipulator Implementation
 ```python
 
 class archipack_manipulator(PropertyGroup):  
@@ -216,7 +224,7 @@ class archipack_manipulator(PropertyGroup):
 
 ```
 
-
+### Manipulable implementation (stripped down)
 ```python
 class Manipulable():
     """
