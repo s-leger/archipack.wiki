@@ -1,6 +1,6 @@
 ## Archipack toolkit
-Archipack's toolkit is build from scratch to provide all needed parts to handle parametric objects, as easy to import subclasses, so you may focus on your base object mesh building.
-Here you'll find in depth dev guide with all required parts.
+Archipack's toolkit is build from scratch to provide all needed parts to handle parametric objects, as easy to import subclasses, so you may focus on your base object mesh building.  
+Here you'll find a "quick start" dev guide with all required parts.
 
 
 ## Table of contents
