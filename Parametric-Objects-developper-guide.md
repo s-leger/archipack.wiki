@@ -177,6 +177,7 @@ class ARCHIPACK_PT_myobject(Panel):
     
     @classmethod
     def poll(cls, context):
+        # ensure your object panel only show when active object is the right one 
         return archipack_myobject.filter(context.active_object)
 
     def draw(self, context):
@@ -184,17 +185,25 @@ class ARCHIPACK_PT_myobject(Panel):
         if not archipack_myobject.filter(o):
             return
         layout = self.layout
+
+        # retrieve datablock of your object
+        props = archipack_myobject.datablock(o)
         
         # Manipulate mode operator
         layout.operator('archipack.myobject_manipulate', icon='HAND')
-        props = archipack_myobject.datablock(o)
+
         box = layout.box()
         row = box.row(align=True)
         
         # Presets operators
-        row.operator("archipack.myobject_preset_menu", text=bpy.types.ARCHIPACK_OT_myobject_preset_menu.bl_label)
-        row.operator("archipack.myobject_preset", text="", icon='ZOOMIN')
-        row.operator("archipack.myobject_preset", text="", icon='ZOOMOUT').remove_active = True
+        row.operator("archipack.myobject_preset_menu", 
+                     text=bpy.types.ARCHIPACK_OT_myobject_preset_menu.bl_label)
+        row.operator("archipack.myobject_preset", 
+                      text="", 
+                      icon='ZOOMIN')
+        row.operator("archipack.myobject_preset", 
+                      text="", 
+                      icon='ZOOMOUT').remove_active = True
         
         row = layout.row()
         box = row.box()
@@ -268,3 +277,4 @@ class ARCHIPACK_OT_myobject(ArchipackCreateTool, Operator):
 
 ```
  
+
