@@ -2,21 +2,23 @@ Feedback panel provide easy to use on-screen instructions for hints and shortcut
 
 ![Feedback panel sample](https://github.com/s-leger/images/blob/master/feedbackPanel.jpg)
 
+### Requirements
 In order to use in your addon, you may copy archipack_gl.py
- 
+
+## Archipack gl classes
 archipack_gl provide some classes to draw either 2d or 3d (coords in pixels or world)  
-* lines 
-* arc 
-* text 
-* handles (tri and square) 
-* editable text
-* cursor fence (like with B shorcut) 
-* cursor area (like when dragging with B shorcut)
+* Lines 
+* Arc 
+* Text 
+* Handles (tri and square) 
+* Editable text
+* Cursor fence (like with B shorcut) 
+* Cursor area (like when dragging with B shorcut)
 * FeedbackPanel
 
 Note : FeedbackPanel interface will remain stable, while other parts currently need some cleanup and are likely to change. Use it as wrapper around opengl to allow easy update when gl Api change - benefit from archpack's updates.
   
-
+### Implementation sample
 ```python
 from .archipack_gl import FeedbackPanel
 
