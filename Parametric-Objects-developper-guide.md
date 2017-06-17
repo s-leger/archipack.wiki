@@ -164,6 +164,14 @@ class archipack_myobject(ArchipackObject, Manipulable, PropertyGroup):
 
 ## Panel (T panel in UI)
 
+### Naming convention
+Use ARCHIPACK_PT_ prefix then your object name
+
+### Requirements
+* **MUST** poll using your PropertyGroup class
+* **MUST** call manipulate operator
+* **MUST** call presets operators
+
 ### Implementation sample (a box)
 Minimal implementation using all features
 
@@ -217,6 +225,10 @@ class ARCHIPACK_PT_myobject(Panel):
 ## Create Tool
 This operator implement creation tool for your object.  
 You may add it in N Panel and/or shift+A menu to allow users to create your objects.  
+
+### Naming convention
+Use ARCHIPACK_OT_ prefix and then your object name
+bl_idname name is archipack. prefix and then your object name
 
 ### Requirements
 * **MUST** inherit from ArchipackCreateTool
@@ -279,4 +291,16 @@ class ARCHIPACK_OT_myobject(ArchipackCreateTool, Operator):
 
 ```
  
+## Manipuate Operator
 
+### Naming convention
+Use ARCHIPACK_OT_ prefix and then your object name then _manipulate
+bl_idname name is archipack. prefix and then your object name then _manipulate
+
+### Requirements
+
+
+### Implementation sample
+Minimal implementation using all features
+```python
+```
