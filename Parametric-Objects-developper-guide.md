@@ -12,9 +12,10 @@
 
 ## PropertyGroup
 
-Naming convention:  
+### Naming convention:  
 use archipack_ prefix, then your meanfull class name  
 
+### Requirements
 * **MUST** inherit from ArchipackObject and Manipulable
 * **MUST** implement update() function generating / refreshing mesh and manipulators location, see [Updating manipulator location](/s-leger/archipack/wiki/Manipulable-%3F#updating-manipulator-location)
 * **MUST** implement setup_manipulators() function filling manipulators Collection see [Available manipulators](/s-leger/archipack/wiki/Manipulable-%3F#available-manipulators-type_key)
@@ -22,7 +23,8 @@ use archipack_ prefix, then your meanfull class name
 * Properties **SHOULD** call update (use update=update in property definition) 
 
 
-Implementation sample (a box)
+### Implementation sample (a box)
+Minimal implementation using all features
 
 ```python
 def update(self, context):
@@ -151,4 +153,47 @@ class archipack_myobject(ArchipackObject, Manipulable, PropertyGroup):
         # always restore context  
         self.restore_context()
            
+```
+
+
+## Panel (T panel in UI)
+
+### Implementation sample (a box)
+Minimal implementation using all features
+```
+class ARCHIPACK_PT_myobject(Panel):
+    bl_idname = "ARCHIPACK_PT_myobject"
+    bl_label = "MyObject"
+    bl_space_type = 'VIEW_3D'
+    bl_region_type = 'UI'
+    bl_category = 'ArchiPack'
+    
+    @classmethod
+    def poll(cls, context):
+        return archipack_myobject.filter(context.active_object)
+
+    def draw(self, context):
+        o = context.active_object
+        if not archipack_myobject.filter(o):
+            return
+        layout = self.layout
+        
+        # Manipulate mode operator
+        layout.operator('archipack.myobject_manipulate', icon='HAND')
+        props = archipack_myobject.datablock(o)
+        box = layout.box()
+        row = box.row(align=True)
+        
+        # Presets operators
+        row.operator("archipack.myobject_preset_menu", text=bpy.types.ARCHIPACK_OT_myobject_preset_menu.bl_label)
+        row.operator("archipack.myobject_preset", text="", icon='ZOOMIN')
+        row.operator("archipack.myobject_preset", text="", icon='ZOOMOUT').remove_active = True
+        
+        row = layout.row()
+        box = row.box()
+        box.label(text="Size")
+        box.prop(props, 'x')
+        box.prop(props, 'y')
+        box.prop(props, 'z')
+
 ```
