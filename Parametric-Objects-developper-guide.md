@@ -1,7 +1,7 @@
 ## Archipack toolkit
 Archipack's toolkit is build from scratch to provide all needed parts to handle parametric objects, as easy to import subclasses, so you may focus on your base object mesh building.  
 Here you'll find a "quick start" dev guide with all required parts.  
-[Sample file available here](/s-leger/archipack/blob/preset_menu/archipack_wall2.py)
+[Sample file available here](/s-leger/archipack/blob/preset_menu/archipack_toolkit.py)
 
 ## Table of contents
 * [Imports](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#imports)
