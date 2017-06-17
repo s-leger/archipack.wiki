@@ -2,13 +2,40 @@
 
 
 ## Table of contents
-
+* [Imports](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#imports)
 * [PropertyGroup to store parameters](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#propertygroup)
 * [Panel to display parameters in T panel](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#panel-t-panel-in-ui) 
 * [Operator to create the object](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#create-tool)
 * [Operator to show preset menu](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#preset-menu-operator) 
 * [Operator to save/destroy presets](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#preset-adddestroy-operator) 
 * [Operator to enter manipulate mode](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#manipulate-operator) 
+* [Register/unregister](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#registerunregister) 
+
+## Imports
+### Implementation sample
+Minimal required imports
+
+```python
+import bpy
+from bpy.types import Operator, PropertyGroup, Mesh, Panel
+
+# Minimal required property types 
+from bpy.props import (
+    FloatProperty, BoolProperty, CollectionProperty
+    )
+
+# Bmesh made easy
+from .bmesh_utils import BmeshEdit as bmed
+
+# Manipulable
+from .archipack_manipulator import Manipulable
+
+# Preset system
+from .archipack_preset import ArchipackPreset, PresetMenuOperator
+
+# Base for Propertygroup and create tool Operator
+from .archipack_object import ArchipackCreateTool, ArchipackObject
+```
 
 ## PropertyGroup
 
@@ -357,5 +384,34 @@ class ARCHIPACK_OT_myobject_manipulate(Operator):
         d = archipack_myobject.datablock(context.active_object)
         d.manipulable_invoke(context)
         return {'FINISHED'}
+
+```
+
+## Register/Unregister
+Each archipack object must register / unregister itself  
+### Requirements
+* PropertyGroup **MUST** register/unregister and be added as CollectionProperty of Mesh
+* Panel, create, preset and manipulate Operators **MUST** register/unregister
+### Implementation sample
+Minimal implementation using all features
+```python
+def register():
+    bpy.utils.register_class(archipack_myobject)
+    Mesh.archipack_myobject = CollectionProperty(type=archipack_myobject)
+    bpy.utils.register_class(ARCHIPACK_PT_myobject)
+    bpy.utils.register_class(ARCHIPACK_OT_myobject)
+    bpy.utils.register_class(ARCHIPACK_OT_myobject_preset_menu)
+    bpy.utils.register_class(ARCHIPACK_OT_myobject_preset)
+    bpy.utils.register_class(ARCHIPACK_OT_myobject_manipulate)
+
+
+def unregister():
+    bpy.utils.unregister_class(archipack_myobject)
+    del Mesh.archipack_myobject
+    bpy.utils.unregister_class(ARCHIPACK_PT_myobject)
+    bpy.utils.unregister_class(ARCHIPACK_OT_myobject)
+    bpy.utils.unregister_class(ARCHIPACK_OT_myobject_preset_menu)
+    bpy.utils.unregister_class(ARCHIPACK_OT_myobject_preset)
+    bpy.utils.unregister_class(ARCHIPACK_OT_myobject_manipulate)
 
 ```
