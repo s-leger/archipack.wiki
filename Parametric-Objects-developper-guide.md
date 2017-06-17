@@ -142,7 +142,13 @@ class archipack_myobject(ArchipackObject, Manipulable, PropertyGroup):
         self.setup_manipulators()
 
         # update your mesh from parameters
-        bmed.buildmesh(context, o, self.verts, self.faces, matids=self.matids, uvs=self.uvs, weld=False)
+        bmed.buildmesh(context, 
+                       o, 
+                       self.verts,  
+                       self.faces,  
+                       matids=self.matids,  
+                       uvs=self.uvs,  
+                       weld=False)
         
         # update manipulators location (3d location in object coordsystem)
         x, y = 0.5 * self.x, 0.5 * self.y
@@ -198,3 +204,67 @@ class ARCHIPACK_PT_myobject(Panel):
         box.prop(props, 'z')
 
 ```
+
+## Create Tool
+This operator implement creation tool for your object.  
+You may add it in N Panel to allow users to create your objects.  
+
+### Requirements
+* **MUST** inherit from ArchipackCreateTool
+* bl_idname **MUST** match your object's class name
+* **MUST** call load_preset, passing your class property datablock
+* **MUST** create an object, a mesh and link to scene
+* **MUST** add your PropertyGoup 
+
+```python
+
+class ARCHIPACK_OT_myobject(ArchipackCreateTool, Operator):
+    bl_idname = "archipack.myobject"
+    bl_label = "Myobject"
+    bl_description = "Create Myobject"
+    bl_category = 'Archipack'
+    bl_options = {'REGISTER', 'UNDO'}
+
+    def create(self, context):
+
+        # Create an empty mesh datablock 
+        m = bpy.data.meshes.new("Myobject")
+
+        # Create an object using the mesh datablock 
+        o = bpy.data.objects.new("Myobject", m)
+
+        # Add your properties on mesh datablock  
+        d = m.archipack_myobject.add()
+
+        # Link object into scene
+        context.scene.objects.link(o)
+
+        # select and make active
+        o.select = True
+        context.scene.objects.active = o
+
+        # Load preset into datablock
+        self.load_preset(d)
+        
+        # add a material  
+        self.add_material(o)
+        return o
+
+    def execute(self, context):
+        if context.mode == "OBJECT":
+            bpy.ops.object.select_all(action="DESELECT")
+            o = self.create(context)
+            o.location = bpy.context.scene.cursor_location
+            o.select = True
+            context.scene.objects.active = o
+            
+            # Start manipulate mode   
+            self.manipulate()
+            return {'FINISHED'}
+        else:
+            self.report({'WARNING'}, "Archipack: Option only valid in Object mode")
+            return {'CANCELLED'}
+
+
+```
+ 
