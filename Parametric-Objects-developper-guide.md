@@ -6,9 +6,9 @@
 * [PropertyGroup to store parameters](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#propertygroup)
 * [Panel to display parameters in T panel](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#panel-t-panel-in-ui) 
 * [Operator to create the object](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#create-tool)
-* Operator to load presets 
-* Operator to save/destroy presets
-* Operator to enter manipulate mode
+* [Operator to show preset menu](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#preset-menu-operator) 
+* [Operator to save/destroy presets](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#preset-adddestroy-operator) 
+* [Operator to enter manipulate mode](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#manipulate-operator) 
 
 ## PropertyGroup
 
@@ -292,10 +292,12 @@ class ARCHIPACK_OT_myobject(ArchipackCreateTool, Operator):
 ```
 ## Preset menu operator
 ### Naming convention
-Use ARCHIPACK_OT_ prefix and then your object name then _preset_menu
+Use ARCHIPACK_OT_ prefix and then your object name then _preset_menu  
 bl_idname name is archipack. prefix and then your object name then _preset_menu
 
 ### Requirements
+* **MUST** define preset_subdir using PropertyGroup class name
+
 ### Implementation sample
 Minimal implementation using all features
 ```python
@@ -304,18 +306,29 @@ class ARCHIPACK_OT_myobject_preset_menu(PresetMenuOperator, Operator):
     bl_label = "Myobject preset"
     preset_subdir = "archipack_stair"
 
+```
+## Preset add/destroy operator
+### Naming convention
+Use ARCHIPACK_OT_ prefix and then your object name then _preset  
+bl_idname name is archipack. prefix and then your object name then _preset
 
-class ARCHIPACK_OT_stair_preset(ArchipackPreset, Operator):
-    """Add a Stair Preset"""
-    bl_idname = "archipack.stair_preset"
-    bl_label = "Add Stair Style"
-    preset_menu = "ARCHIPACK_OT_stair_preset_menu"
+### Requirements
+* **MUST** define preset_menu using the class name of preset menu operator
+* **MAY** define blacklist, an array of property names you don't want to save in presets
+
+### Implementation sample
+Minimal implementation using all features
+```python
+class ARCHIPACK_OT_myobject_preset(ArchipackPreset, Operator):
+    """Add a Myobject Preset"""
+    bl_idname = "archipack.myobject_preset"
+    bl_label = "Add Myobject preset"
+    preset_menu = "ARCHIPACK_OT_myobject_preset_menu"
 
     @property
     def blacklist(self):
         return ['manipulators']
 ```
-
 ## Manipuate Operator
 
 ### Naming convention
