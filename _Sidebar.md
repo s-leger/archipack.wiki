@@ -17,7 +17,7 @@
 * [setup shapely, **required only for 2d to 3d**](/s-leger/archipack/wiki/Setup)
 
 ### Extending Archipack
-
+* [Developper guide](/s-leger/archipack/wiki/Parametric-Objects-developper-guide)
 * [Bulk updates](/s-leger/archipack/wiki/Programming) 
 * [Roadmap - Todo list](/s-leger/archipack/wiki/Roadmap) 
 * [ArchipackObject](/s-leger/archipack/wiki/ArchipackObject)
