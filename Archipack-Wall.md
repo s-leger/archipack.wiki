@@ -1,4 +1,5 @@
-## Wall Features (beta 2)
+## Wall Features
+
 
 - Each segment may have up to 32 height changes
 - Support straight and curved walls
@@ -8,6 +9,12 @@
 - Once auto-boolean done, wall manipulators take care of moving surrounding doors and windows according your changes
 - Auto-align and resize surrounding doors and windows according wall depth
 - Manipulators for easy on screen edition
+
+### Important note:
+Archipack provide 2 kinds of walls
+- Wall made with 2d to 3d tool, where only height may be changed, but able to handle complex shapes.
+- Full parametric wall made with add Archipack tools, documented here.
+
 
 ![wall](https://github.com/s-leger/images/blob/master/wall.png)
 
