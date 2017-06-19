@@ -41,6 +41,9 @@ from .archipack_object import ArchipackCreateTool, ArchipackObject
 ```
 
 ## PropertyGroup
+The main propertyGroup is the heart of parametric object, generating mesh on parameter changes using bmesh, and updating "manipulators" location according.  
+Separate properties for vertex, faces, material indexes and uvmaps is not required, made like this as for such simple object it allow to keep code clean.  
+More complex objects may require to build uvs maps knowing vertex location, and such design pattern would not work.
 
 ### Naming convention:  
 use archipack_ prefix, then your meanfull class name  
@@ -194,6 +197,7 @@ class archipack_myobject(ArchipackObject, Manipulable, PropertyGroup):
 
 
 ## Panel (T panel in UI)
+Main ui panel to modify object properties.
 
 ### Naming convention
 Use ARCHIPACK_PT_ prefix then your object name
@@ -322,6 +326,7 @@ class ARCHIPACK_OT_myobject(ArchipackCreateTool, Operator):
 
 ```
 ## Preset menu operator
+Preset system require two operators, this one display graphical preset menu.
 ### Naming convention
 Use ARCHIPACK_OT_ prefix and then your object name then _preset_menu  
 bl_idname name is archipack. prefix and then your object name then _preset_menu
@@ -339,6 +344,7 @@ class ARCHIPACK_OT_myobject_preset_menu(PresetMenuOperator, Operator):
 
 ```
 ## Preset add/destroy operator
+Preset system require two operators, this one allow user to create and destroy presets.
 ### Naming convention
 Use ARCHIPACK_OT_ prefix and then your object name then _preset  
 bl_idname name is archipack. prefix and then your object name then _preset
@@ -361,6 +367,7 @@ class ARCHIPACK_OT_myobject_preset(ArchipackPreset, Operator):
         return ['manipulators']
 ```
 ## Manipuate Operator
+This operator allow user to enter/exit from "manipulate" mode.
 
 ### Naming convention
 Use ARCHIPACK_OT_ prefix and then your object name then _manipulate  
@@ -392,7 +399,8 @@ class ARCHIPACK_OT_myobject_manipulate(Operator):
 ```
 
 ## Register/Unregister
-Each archipack object must register / unregister itself  
+Each archipack object must register / unregister itself
+
 ### Requirements
 * PropertyGroup **MUST** register/unregister and be added as CollectionProperty of Mesh
 * Panel, create, preset and manipulate Operators **MUST** register/unregister
