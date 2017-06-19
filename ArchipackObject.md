@@ -4,7 +4,8 @@ ArchipackObject provide functions to support "copy to selected" and easy access 
 
 * filter(o) : return boolean, ensure object contains your datablock eg : archipack_window.filter(o) may use it in poll
 * datablock(o) : return datablock or None, ensure object contains your datablock eg : d = archipack_window.datablock(o) 
-* find_in_selection(context) : store context and find current instance in selection. return active, selected, object
+* find_in_selection(context, auto_update=True) : store context and find current instance in selection. return object or None. Wont store context and always return None if auto_update is False
+* restore_context(context) : restore context - active + selection
 
 ## Implementation
 * PropertyGroup **MUST** inherits from ArchipackObject  
@@ -17,7 +18,7 @@ class archipack_door(ArchipackObject, Manipulable, PropertyGroup):
     ...
     def update(self, context):
         
-        active, selected, o = self.find_in_selection(context)
+        o = self.find_in_selection(context, self.auto_update)
         
         if o is None:
             return
@@ -26,8 +27,7 @@ class archipack_door(ArchipackObject, Manipulable, PropertyGroup):
         bmed.buildmesh(context, o, self.verts, self.faces)
         
         # restore context
-        active.select = True
-        context.scene.objects.active = active
+        self.resore_context(context)
 
 ```
 
@@ -98,7 +98,6 @@ class ARCHIPACK_OT_truss(ArchipackCreateTool, Operator):
         self.load_preset(d)
         self.add_material(o)
         m.auto_smooth_angle = 1.15
-        m.use_auto_smooth = True
         return o
 
     def execute(self, context):
