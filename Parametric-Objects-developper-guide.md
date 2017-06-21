@@ -12,7 +12,7 @@ Here you'll find a "quick start" dev guide with all required parts.
 * [Operator to save/destroy presets](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#preset-adddestroy-operator) 
 * [Operator to enter manipulate mode](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#manipulate-operator) 
 * [Register/unregister](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#registerunregister)
-* [Modify the \_\_init\_\_.py](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#modifythe__init__.py)
+* [Modify the \_\_init\_\_.py](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#modify-the-__init__py)
 
 ## Imports
 ### Implementation sample
