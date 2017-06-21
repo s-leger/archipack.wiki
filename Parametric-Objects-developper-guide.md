@@ -11,7 +11,8 @@ Here you'll find a "quick start" dev guide with all required parts.
 * [Operator to show preset menu](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#preset-menu-operator) 
 * [Operator to save/destroy presets](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#preset-adddestroy-operator) 
 * [Operator to enter manipulate mode](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#manipulate-operator) 
-* [Register/unregister](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#registerunregister) 
+* [Register/unregister](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#registerunregister)
+* [Modify the \_\_init\_\_.py](/s-leger/archipack/wiki/Parametric-Objects-developper-guide#modifythe__init__.py)
 
 ## Imports
 ### Implementation sample
@@ -426,4 +427,36 @@ def unregister():
     bpy.utils.unregister_class(ARCHIPACK_OT_myobject_preset)
     bpy.utils.unregister_class(ARCHIPACK_OT_myobject_manipulate)
 
+```
+
+## modify the \_\_init\_\_.py
+### imports
+
+```
+    imp.reload(archipack_myobject)
+```
+```
+    from . import archipack_myobject
+```
+
+### class TOOLS_PT_Archipack_Create(Panel) in draw function:
+```
+        col = row.column()
+        subrow = col.row(align=True)
+        subrow.operator("archipack.myobject_preset_menu",
+                    text="myobj",
+                    icon_value=icons["door"].icon_id
+                    ).preset_operator = "archipack.myobject"
+        subrow.operator("archipack.myobject_preset_menu",
+                    text="",
+                    icon='GREASEPENCIL'
+                    ).preset_operator = "archipack.myobject_draw"
+```
+
+### in register and unregister function:
+```
+ archipack_myobject.register()
+```
+```
+ archipack_myobject.unregister()
 ```
