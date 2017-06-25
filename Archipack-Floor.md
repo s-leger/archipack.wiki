@@ -1,8 +1,13 @@
 ## Floor features
 
-- Create tiles and wood based floors
+Create tiles and wood based floors  
 - Tiles include regular, big with one small, big with many small, hexagon
 - Wood include planks, parquet, herringbone, herringbone parquet
+- Alternative materials variations
+- Automatic uvs so no need to unwrap
+- optional Grout
+- optional Bevel
+- optional Randomness for height, length, width, distribution
 
 
 ## User guide
