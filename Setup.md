@@ -38,7 +38,17 @@ Under ubuntu (tested under 16.10) Blender 2.77-2.78 should use the python 3.5 bu
 
 Should you not find python under this path on your system, then open Blender's python console and type:
 
-```import sys```  
-```sys.path```  
-
-Blender should report many path it does use. Find the one ending with /python3.5
+```
+import sys
+sys.path
+['/opt/blender/2.78/scripts/addons_contrib', '/home/serviteur/.config/blender/2.78/scripts/addons', '/opt/blender/2.78/scripts/addons', '/opt/blender/2.78/scripts/startup', '/opt/blender/2.78/scripts/modules', '/opt/blender/2.78/python/lib/python35.zip', '/opt/blender/2.78/python/lib/python3.5', '/opt/blender/2.78/python/lib/python3.5/plat-linux', '/opt/blender/2.78/python/lib/python3.5/lib-dynload', '/opt/blender/2.78/python/lib/python3.5/site-packages', '/opt/blender/2.78/scripts/freestyle/modules', '/opt/blender/2.78/scripts/addons/modules', '/home/serviteur/.config/blender/2.78/scripts/addons/modules']
+```  
+Blender report many path it does use. Find the one ending with /python3.5
+in this sample it is: 
+```
+/opt/blender/2.78/python/lib/python3.5
+```
+So setup shaply with
+```
+sudo /opt/blender/2.78/python/lib/python3.5 -m pip install shapely
+```
