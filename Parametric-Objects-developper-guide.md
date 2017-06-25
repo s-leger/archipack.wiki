@@ -439,7 +439,8 @@ def unregister():
     from . import archipack_myobject
 ```
 
-### class TOOLS_PT_Archipack_Create(Panel) in draw function:
+### Create panel 
+class TOOLS_PT_Archipack_Create(Panel) in draw function:
 ```
         col = row.column()
         subrow = col.row(align=True)
@@ -453,7 +454,16 @@ def unregister():
                     ).preset_operator = "archipack.myobject_draw"
 ```
 
-### in register and unregister function:
+### Shift + a and add mesh menu
+on draw_menu():
+```
+    layout.operator("archipack.door_preset_menu",
+                    text="Door",
+                    icon_value=icons["door"].icon_id
+                    ).preset_operator = "archipack.door"
+```
+
+### register and unregister function:
 ```
  archipack_myobject.register()
 ```
