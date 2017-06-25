@@ -3,11 +3,11 @@
 Using "draw Window or draw Door" automatically create holes for you.
 
 
-Find Archipack Automatic boolean on the left part of 3d view, under tools>tools>Archipack
+Find Archipack Automatic boolean on the left part of 3d view, under tools>tools>Archipack  
 Slap your windows and doors over your walls, select the wall, then press AtutomaticBoolean.  
 
 ### Mode:
-There is 3 modes 
+There are 3 modes 
 * Hybrid should be strongest one, while being interactive (moving / editing parameters of object update the holes according)
 * Interactive is the less strong mode
 * Robust mode does attach all holes into one object and make a single boolean. Holes are then no more interactive.
