@@ -32,8 +32,11 @@ Find wich python does Blender use on your system, in blender open a python conso
 ```
 import sys
 sys.path
-```  
+
+```
+
 Blender report many path it does use.
+
 ```
 ['/opt/blender/2.78/scripts/addons_contrib', '/home/serviteur/.config/blender/2.78/scripts/addons',  
 '/opt/blender/2.78/scripts/addons', '/opt/blender/2.78/scripts/startup', 
@@ -41,7 +44,9 @@ Blender report many path it does use.
 '/opt/blender/2.78/python/lib/python3.5', '/opt/blender/2.78/python/lib/python3.5/plat-linux',  
 ... ]
 
-Find the one ending with /python3.5
+```
+
+Find the one ending with /python3.5   
 in this sample blender use a bundled version and it is: 
 ```
 /opt/blender/2.78/python/lib/python3.5
