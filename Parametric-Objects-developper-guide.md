@@ -439,7 +439,7 @@ def unregister():
     from . import archipack_myobject
 ```
 
-### Create panel 
+### create panel 
 class TOOLS_PT_Archipack_Create(Panel) in draw function:
 ```
         col = row.column()
@@ -454,7 +454,7 @@ class TOOLS_PT_Archipack_Create(Panel) in draw function:
                     ).preset_operator = "archipack.myobject_draw"
 ```
 
-### Shift + a and add mesh menu
+### shift + a and add mesh menu
 on draw_menu():
 ```
     layout.operator("archipack.door_preset_menu",
