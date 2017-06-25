@@ -26,7 +26,7 @@ In order to share parameters between fences on the same curve:
  
 * make target active_object 
 * set .auto_update = False
-* copy mesh .archipack_fence[0] parameters
+* copy object.data.archipack_fence[0] parameters
 * set .user_defined_spline as the index of current spline in curve 
 * and then call .update_path(context)
 
