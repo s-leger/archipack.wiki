@@ -17,5 +17,5 @@ Find fence on the left panel of 3d view, Create->Archipack under regular primiti
 ## Planned Features (for future release)
 
 * Flexible subs and between subs user defined objects 
-* Extended lateral offset support 
+* ~~Extended lateral offset support~~ 
 * Rotation of user defined posts and subs
