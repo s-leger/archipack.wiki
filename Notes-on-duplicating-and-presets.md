@@ -16,6 +16,5 @@ You'll also find a **delete** button taking care of deleting all parts of compou
 
 ## Sharing Styles between projects
 
-Objects supporting this feature have a Style drop down list to allow saving and reloading user defined styles (presets).
-Styles take care of not changing size of objects, only style parameters are stored.
+Objects supporting this feature have a Preset button to allow saving and reloading user defined presets.
 
