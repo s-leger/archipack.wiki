@@ -19,3 +19,14 @@ Find fence on the left panel of 3d view, Create->Archipack under regular primiti
 * Flexible subs and between subs user defined objects 
 * ~~Extended lateral offset support~~ 
 * Rotation of user defined posts and subs
+
+
+## Dev note
+In order to share parameters between fences on the same curve:  
+ 
+* make target active_object 
+* set .auto_update = False
+* copy mesh .archipack_fence[0] parameters
+* set .user_defined_spline as the index of current spline in curve 
+* and then call .update_path(context)
+
