@@ -1,4 +1,4 @@
-## Fences features (beta 2)
+## Fences features
 
 * Powerfull linear array like system
 * Handrail
