@@ -49,7 +49,7 @@ Blender report many path it does use.
 ```
 
 Find the one ending with /python3.5   
-in this sample blender use a bundled version and it is: 
+in this sample blender use a bundled version and it is:   
 ```/opt/blender/2.78/python/lib/python3.5```
 
 [Setup pip with blender  bundled python](https://blender.stackexchange.com/questions/56011/how-to-use-pip-with-blenders-bundled-python)
