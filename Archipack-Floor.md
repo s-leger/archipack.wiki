@@ -8,7 +8,7 @@ Create tiles and wood based floors
 - optional Grout
 - optional Bevel
 - optional Randomness for height, length, width, distribution
-
+- Preset system to share styles across projects
 
 ## User guide
 
