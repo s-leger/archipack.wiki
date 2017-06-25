@@ -1,14 +1,14 @@
 While not required for Archipack to work, if you want to use the 2d to 3d feature, you'll have to setup shapely.
 
-### Important note:
-Shapely functionnality is offered as is, without support nor warranty.  
-Google, stackexchange and your distro forum may help you, but this project will not focus on distro specific issues because of limited manpower.
-
-
 Setup shapely python module (see below)   
 Setup the plugin as usual
 
 Find it under view3d -> Tools -> Polgons
+
+### Important note:
+Shapely functionnality is offered as is, without support nor warranty.  
+Google, stackexchange and your distro forum may help you, but this project will not focus on distro specific issues because of limited manpower.
+
 
 ## Setup shapely under windows:
 
