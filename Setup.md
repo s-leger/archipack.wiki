@@ -38,19 +38,19 @@ sys.path
 Blender report many path it does use.
 
 ```
-['/opt/blender/2.78/scripts/addons_contrib', '/home/serviteur/.config/blender/2.78/scripts/addons',  
-'/opt/blender/2.78/scripts/addons', '/opt/blender/2.78/scripts/startup', 
-'/opt/blender/2.78/scripts/modules', '/opt/blender/2.78/python/lib/python35.zip',  
-'/opt/blender/2.78/python/lib/python3.5', '/opt/blender/2.78/python/lib/python3.5/plat-linux',  
+['/opt/blender/2.78/scripts/addons_contrib', 
+'/opt/blender/2.78/scripts/addons', 
+'/opt/blender/2.78/scripts/startup', 
+'/opt/blender/2.78/scripts/modules', 
+'/opt/blender/2.78/python/lib/python35.zip',  
+'/opt/blender/2.78/python/lib/python3.5', 
+'/opt/blender/2.78/python/lib/python3.5/plat-linux',  
 ... ]
-
 ```
 
 Find the one ending with /python3.5   
 in this sample blender use a bundled version and it is: 
-```
-/opt/blender/2.78/python/lib/python3.5
-```
+```/opt/blender/2.78/python/lib/python3.5```
 
 [Setup pip with blender  bundled python](https://blender.stackexchange.com/questions/56011/how-to-use-pip-with-blenders-bundled-python)
 
