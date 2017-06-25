@@ -5,6 +5,7 @@ Setup the plugin as usual
 
 Find it under view3d -> Tools -> Polgons
 
+
 ### Important note:
 Shapely functionnality is offered as is, without support nor warranty.  
 Google, stackexchange and your distro forum may help you, but this project will not focus on distro specific issues because of limited manpower.
@@ -30,17 +31,20 @@ To test the installation open Blender Python console and type:
 
 
 ## Setup shapely under ubuntu 
+(tested under 16.10)
 
-Under ubuntu (tested under 16.10) Blender 2.77-2.78 may use either the python 3.5 built on the system or bundled one shipped with blender.
+### Find python Blender does use on your system
+Blender 2.77-2.78-2.79 may use either the python 3.5 built on the system or bundled one shipped with blender.  
+In order to find the right python path:  
 
-Find wich python does Blender use on your system, in blender open a python console and type:
+- in blender open a python console and type:
 ```
 import sys
 sys.path
 
 ```
 
-Blender report many path it does use.
+- Blender report many path it does use.
 
 ```
 ['/opt/blender/2.78/scripts/addons_contrib', 
@@ -53,17 +57,26 @@ Blender report many path it does use.
 ... ]
 ```
 
-Find the one ending with /python3.5   
-in this sample blender use a bundled version and it is:   
+- Find the one ending with /python3.5 in the list
+  
+in the sample blender use a bundled version and it is:   
 ```/opt/blender/2.78/python/lib/python3.5```
 
+
+### Setup pip
+
+- this article may help you to setup pip:  
 [Setup pip with blender  bundled python](https://blender.stackexchange.com/questions/56011/how-to-use-pip-with-blenders-bundled-python)
 
 - ensure you have pip for python 3.x   
 ```sudo apt-get install python3-pip```  
 
-- setup shapely  
-```sudo the_path_to_python_blender_does_report -m pip install shapely```  
-- To test the installation open Blender Python console and type  
-```from shapely import geometry```
+### Setup shapely
+  
+```sudo the_path_to_python_blender_does_report -m pip install shapely```
 
+
+### Test installation  
+- open Blender Python console and type  
+```from shapely import geometry```
+if setup was successfull should not report any error.
