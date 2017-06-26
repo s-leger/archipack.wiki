@@ -13,12 +13,11 @@
 - Posts and subs including user defined ones
 - Preset system to share styles across projects
 
-![stairs](https://github.com/s-leger/images/blob/master/stairs.png)
-
 
 ## User guide
 
 Find stair on the left panel of 3d view, Create->Archipack under regular primitives
+[![Features in depht](https://img.youtube.com/vi/QmohUguadgY/0.jpg)](https://www.youtube.com/watch?v=QmohUguadgY)
 
 
 ## Planned features (to do list for future release)
