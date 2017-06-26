@@ -7,8 +7,6 @@
 - Handles
 - Automatic holes for booleans
 
-![doors](https://github.com/s-leger/images/blob/master/doors.png)
-
 
 ## User guide
 [![User guide](https://img.youtube.com/vi/DcoHM6F49k8/0.jpg)](https://www.youtube.com/watch?v=DcoHM6F49k8)
