@@ -1,6 +1,6 @@
 ## Sharing Styles between projects
 
-Objects supporting this feature have a Presets buttons to allow saving and reloading user defined presets.  
+Objects supporting this feature have presets buttons to allow saving / removing and reloading user defined presets.  
 The preset system does render active camera view using current render on save.   
 
 ![Preset](https://github.com/s-leger/images/blob/master/preset.png)
