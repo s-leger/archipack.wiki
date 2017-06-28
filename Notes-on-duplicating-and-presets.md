@@ -18,3 +18,5 @@ You'll also find a **delete** button taking care of deleting all parts of compou
 
 Objects supporting this feature have a Preset button to allow saving and reloading user defined presets.  
 The preset system does render active camera view using current render on save.   
+
+![Preset](https://github.com/s-leger/images/blob/master/preset.png)
