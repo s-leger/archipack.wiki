@@ -10,7 +10,8 @@
 * [Reference point](/s-leger/archipack/wiki/Archipack-Reference-point)
 * [Auto-Boolean](/s-leger/archipack/wiki/Archipack-Automatic-Boolean)
 * [2d to 3d](/s-leger/archipack/wiki/2d-to-3d) 
-* [Duplicating objects and Preset system](/s-leger/archipack/wiki/Notes-on-duplicating-and-presets)
+* [Duplicating objects](/s-leger/archipack/wiki/Notes-on-duplicating-and-presets)
+* [Presets](/s-leger/archipack/wiki/Archipack-Presets)
 * [Materials](/s-leger/archipack/wiki/Materials)
 
 ### [Setup](/s-leger/archipack/wiki/Setup) 
