@@ -7,3 +7,33 @@ In order to know the name of materials in use for each kind of objects, simply c
 
 Note: Material names are likely to change during developpement stage, 
 but anyway, it's just matter of rename a material.  
+
+
+## Managing materials
+Archipack does provide a material loader taking advantage of libraries of predefined materials.  
+Doing so allow to re-use materials across projects, and quickly set all materials of objects.
+
+
+## Material libraries
+In addon preferences, there is a "material library path", use this to setup a path to a folder with material libraries in .blend files.
+Archipack will load material from those files using material names.
+
+
+## Material sets
+Archipack objects use more than one material so "Material Sets" are predefined groups of materials.  
+In T panel, you'll find "Archipack Material" with a dropdown list and +- button to choose/store/remove predefined material sets.  
+
+### Loading - choose a material set
+Materials are loaded from libraries (if not allready in scene) when you create an object and when you choose a material set.
+  
+### Saving
+When you save a set, current material names are saved, so you have to ensure the materials are stored in your libraries.  
+Material sets store material names only, so you may use different sets of material libraries eg to handle more than one renderer.
+
+### Removing
+Removing a set dosent remove material. This only remove the set definition. 
+
+   
+Matlib vx addon may be a great help here, to manage your libraries.
+
+
