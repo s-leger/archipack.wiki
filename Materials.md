@@ -22,6 +22,7 @@ Archipack will load material from those files using material names.
 ## Material sets
 Archipack objects use more than one material so "Material Sets" are predefined groups of materials.  
 In T panel, you'll find "Archipack Material" with a dropdown list and +- button to choose/store/remove predefined material sets.  
+Materials sets are not materials, only a list of material names for each object's parts.
 
 ### Loading - choose a material set
 Materials are loaded from libraries (if not allready in scene) when you create an object and when you choose a material set.
