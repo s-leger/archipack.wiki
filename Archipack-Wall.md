@@ -24,7 +24,7 @@ Archipack provide 2 kinds of walls
 ![T child](https://github.com/s-leger/images/blob/master/T_child.png)
 
 T childs walls are T walls linked to parent wall.  
-When manipulating parent wall, T child will follow accirding.  
+When manipulating parent wall, T child will follow according.  
 
 ### Setup a T child
 There is 2 way to setup T child: 
