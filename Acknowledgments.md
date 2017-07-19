@@ -1,19 +1,24 @@
-I would like to thank every people making this possible.
+## I would like to thank every people making this possible.
 
-Ton, ideasman42, mont29, and every core developper and contributors for making Blender better every day.  
+Archipack is dedicated to Ana.  
 
-I would also like to thank Antonyoia, for paving the parametric objects way with archimesh.  
+### People wich make Blender better every day.
+Ton, ideasman42, mont29, and every core developper and contributors.  
 
-Special thank to  
+### Special thank to  
+Antonyoia, for paving the parametric objects way with archimesh.  
 BlendingJake, for contribution in Floors (JARCH-viz).  
 Okavango for inspiration with NP station, pushing forward the CAD community on blender.  
 Coders and contributors of addons releasing open code as required by GPL.  
 
-People of #blenderpython, for support, inspiration, testing and help.  
+### People of #blenderpython
+For kindness, support, inspiration, testing, reporting errors and general help.  
 meta-androcto, lijenstina, linda_bliblubli, Tynkatopi, nBurn, bzztploink, mirlip, gidio  
 
-People of Chocofur.com, for interrest and work to provide a dedicated material library.
-
-Hope i don't forget anyone involved in the archipack's effort, if so, don't take offence and drop me a line.
-
-Archipack's is dedicated to Ana.  
+### People of Chocofur.com
+Working to provide a dedicated material library.  
+  
+   
+_Hope i don't forget anyone involved in the archipack's effort, if so, don't take offence and drop me a line._
+  
+  
