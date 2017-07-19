@@ -1,5 +1,5 @@
 ### [Archipack](/s-leger/archipack/wiki)
-
+* [Acknowledgments](/s-leger/archipack/wiki/Acknowledgments)
 * [Window](/s-leger/archipack/wiki/Archipack-Window)
 * [Door](/s-leger/archipack/wiki/Archipack-Door)
 * [Stair](/s-leger/archipack/wiki/Archipack-Stair)
