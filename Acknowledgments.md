@@ -1,8 +1,8 @@
-## I would like to thank every people making this possible.
+## I would like to thank every one making this possible.
 
 Archipack is dedicated to Ana.  
 
-### People wich make Blender better every day.
+### People making Blender better every day.
 Ton, ideasman42, mont29, and every core developper and contributors.  
 
 ### Special thank to  
