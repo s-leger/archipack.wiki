@@ -9,7 +9,7 @@ Ton, ideasman42, mont29, and every core developper and contributors.
 Antonyoia, for paving the parametric objects way with archimesh.  
 BlendingJake, for contribution in Floors (JARCH-viz).  
 Okavango for inspiration with NP station, pushing forward the CAD community on blender.  
-Coders and contributors of addons releasing open code as required by GPL.  
+Coders and contributors of addons releasing public code as required by GPL.  
 
 ### People of #blenderpython
 For kindness, support, inspiration, testing, reporting errors and general help.  
