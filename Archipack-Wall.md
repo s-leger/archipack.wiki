@@ -9,6 +9,8 @@
 - Once auto-boolean done, wall manipulators take care of moving surrounding doors and windows according your changes
 - Auto-align and resize surrounding doors and windows according wall depth
 - Manipulators for easy on screen edition
+- Wall T childs (1.2.7+)
+- Fit to roof (1.2.7+) automatically fit wall to surroundig roof.
 
 ### Important note:
 Archipack provide 2 kinds of walls
@@ -19,7 +21,7 @@ Archipack provide 2 kinds of walls
 ![wall](https://github.com/s-leger/images/blob/master/wall.png)
 
 
-## T childs walls
+## T childs walls (1.2.7+)
 
 ![T child](https://github.com/s-leger/images/blob/master/T_child.png)
 
