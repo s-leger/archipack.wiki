@@ -5,7 +5,7 @@ Archipack is now part of addons so you'll find it in nightly builds of Blender a
 Archipack does use bgl api, and this api is ment to be rewritten for **blender 2.8**, so some features are dropped and this **addon does not work at all until then with 2.8 series**.
 
 ## Archipack video preview
-[![Preview](https://img.youtube.com/vi/OdXweTrZ6VY/0.jpg)](https://www.youtube.com/watch?v=OdXweTrZ6VY)
+[![Preview](https://img.youtube.com/vi/61a-ZaQzeVI/0.jpg)](https://www.youtube.com/watch?v=61a-ZaQzeVI)
 
 ## 2d to 3d video preview
 
