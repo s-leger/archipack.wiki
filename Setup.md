@@ -1,9 +1,23 @@
+
+## Download lastest from github
+In Code tab, use "Clone or download" and choose "Download Zip"  
+save the zip.  
+![Download](https://github.com/s-leger/images/blob/master/download.png)  
+
+## Setup the addon
+In blender open user preference dialog.  
+![Setup 1](https://github.com/s-leger/images/blob/master/setup_user_prefs.png)  
+  
+Choose downloaded zip so blender install the addon  
+![Setup 2](https://github.com/s-leger/images/blob/master/setup_button.png)  
+  
+Activate archipack addon  
+![Setup 3](https://github.com/s-leger/images/blob/master/setup_activate.png)  
+  
+  
+## Shapely python module
+
 While not required for Archipack to work, if you want to use the 2d to 3d feature, you'll have to setup shapely.
-
-Setup shapely python module (see below)   
-Setup the plugin as usual
-
-Find it under view3d -> Tools -> Polgons
 
 
 ### Important note:
