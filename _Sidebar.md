@@ -16,7 +16,7 @@
 
 ### [Setup](/s-leger/archipack/wiki/Setup) 
 
-* [setup shapely, **required only for 2d to 3d**](/s-leger/archipack/wiki/Setup)
+* [setup shapely, **required for 2d to 3d**](/s-leger/archipack/wiki/Setup#shapely-python-module)
 
 ### Extending Archipack
 * [Developper guide](/s-leger/archipack/wiki/Parametric-Objects-developper-guide)
