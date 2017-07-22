@@ -7,7 +7,7 @@
 * [Fence](/s-leger/archipack/wiki/Archipack-Fence)
 * [Slab](/s-leger/archipack/wiki/Archipack-Slab)
 * [Floor](/s-leger/archipack/wiki/Archipack-Floor)
-* [Roof](/s-leger/archipack/wiki/Roof)
+* [Roof](/s-leger/archipack/wiki/Archipack-Roof)
 * [Reference point](/s-leger/archipack/wiki/Archipack-Reference-point)
 * [Auto-Boolean](/s-leger/archipack/wiki/Archipack-Automatic-Boolean)
 * [2d to 3d](/s-leger/archipack/wiki/2d-to-3d) 
