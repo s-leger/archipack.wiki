@@ -1,8 +1,8 @@
 Welcome to the Archipack for Blender wiki!
 
-Archipack is now part of addons-contrib so you'll find it in nightly builds of Blender and in the upcomming 2.79 release.
+Archipack is now part of addons so you'll find it in nightly builds of Blender and in the upcomming 2.79 release.
 
-Archipack does use bgl api, and this api is ment to be rewritten for **blender 2.8**, so some features are dropped and this **addon may not work at all until then with 2.8 series**.
+Archipack does use bgl api, and this api is ment to be rewritten for **blender 2.8**, so some features are dropped and this **addon does not work at all until then with 2.8 series**.
 
 ## Archipack video preview
 [![Preview](https://img.youtube.com/vi/OdXweTrZ6VY/0.jpg)](https://www.youtube.com/watch?v=OdXweTrZ6VY)
