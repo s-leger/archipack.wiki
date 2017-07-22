@@ -1,17 +1,17 @@
 ## Roof features (unstable)
 
-Allow "branched" roofs
-Triangular ends
-Dormer windows
-Roof Cutter to slice parts of wall
-Up to 512 roof parts  
-Generate tiles, hips, rafters, facia, beam, gutters and rakes.
-Many tiles style : Roman, terracota, small rounded, stones, flat, "eternit &trade;", 2 kinds of metallic. 
-Draft mode and quick edit for realtime edit even on complex roofs
-Preset system to share styles across projects
-Overrides for slope / width of each part
-Slope 2d angle constraints for both ends and between parts
-  
+* Allow "branched" roofs
+* Triangular ends
+* Dormer windows
+* Roof Cutter to slice parts of wall
+* Up to 512 roof parts  
+* Generate tiles, hips, rafters, facia, beam, gutters and rakes.
+* Many tiles style : Roman, terracota, small rounded, stones, flat, "eternit &trade;", 2 kinds of metallic. 
+* Draft mode and quick edit for realtime edit even on complex roofs
+* Preset system to share styles across projects
+* Overrides for slope / width of each part
+* Slope 2d angle constraints for both ends and between parts
+
 Branched roofs  
 [![User guide](https://img.youtube.com/vi/dEJPaczEPO0/0.jpg)](https://www.youtube.com/watch?v=dEJPaczEPO0)  
   
