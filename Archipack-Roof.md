@@ -3,10 +3,10 @@
 * Allow "branched" roofs
 * Triangular ends
 * Dormer windows
-* Roof Cutter to slice parts of wall
+* Roof Cutter to slice parts of roofs
 * Up to 512 roof parts  
 * Generate tiles, hips, rafters, facia, beam, gutters and rakes.
-* Many tiles style : Roman, terracota, small rounded, stones, flat, "eternit &trade;", 2 kinds of metallic. 
+* Many tiles style : Roman, 2 kind of terracota, small rounded, stones, flat, "eternit &trade;", 2 kinds of metal. 
 * Draft mode and quick edit for realtime edit even on complex roofs
 * Preset system to share styles across projects
 * Overrides for slope / width of each part
