@@ -17,8 +17,7 @@ Activate archipack addon
   
 ## Shapely python module
 
-While not required for Archipack to work, if you want to use the 2d to 3d feature, you'll have to setup shapely.
-
+While not required for other parts of archipack, parts of polygon detection is done through shapely, witch is an external python module. So you'll have to set it up by your own.
 
 ### Important note:
 Shapely functionnality is offered as is, without support nor warranty.  
