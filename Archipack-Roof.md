@@ -1,4 +1,4 @@
-## Roof features (unstable)
+## Roof features (1.2.7+ unstable)
 
 * Allow "branched" roofs
 * Triangular ends
@@ -17,7 +17,6 @@ Branched roofs
   
 Roof cutter  
 [![User guide](https://img.youtube.com/vi/vNF4nX70BKk/0.jpg)](https://www.youtube.com/watch?v=vNF4nX70BKk)  
-
 
 ## User guide
 Find Roof on the left panel of 3d view, Create->Archipack under regular primitives
