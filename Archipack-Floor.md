@@ -1,3 +1,5 @@
+Archipack's floor is a contribution of Jackob Morris [JARCH-Vis](https://github.com/BlendingJake/JARCH-Vis)  
+
 ## Floor features
 
 Create tiles and wood based floors  
