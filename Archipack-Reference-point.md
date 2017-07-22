@@ -1,4 +1,4 @@
-## Reference point features (beta)
+## Reference point features
 
 * Move from 2d position to 3d position to allow fast editing over blueprint (like paper space and 3d space)
 * Set arbitrary reference location to make alignment easy.
