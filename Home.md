@@ -11,7 +11,7 @@ While not required for main part of archipack, 2d to 3d polygon detection is don
 ## Archipack video preview
 [![Preview](https://img.youtube.com/vi/61a-ZaQzeVI/0.jpg)](https://www.youtube.com/watch?v=61a-ZaQzeVI)
 
-## 2d to 3d video preview
+## 2d to 3d (archipack unofficial 1.2.7+)
 
 ### What does it do ?
 
