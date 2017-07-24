@@ -4,10 +4,6 @@ Archipack 1.2.6 is now part of addons so you'll find it in nightly builds of Ble
 
 Archipack does use bgl api, and this api is ment to be rewritten for **blender 2.8**, so some features are dropped and this **addon does not work at all until then with 2.8 series**.
 
-### Important note
-While not required for main part of archipack, 2d to 3d polygon detection is done through shapely, witch is an external python module. See [Setup shapely](/s-leger/archipack/wiki/Setup#shapely-python-module)
-
-
 ## Archipack video preview
 [![Preview](https://img.youtube.com/vi/61a-ZaQzeVI/0.jpg)](https://www.youtube.com/watch?v=61a-ZaQzeVI)
 
