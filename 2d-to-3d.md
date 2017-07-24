@@ -1,4 +1,4 @@
-# Important note about 2d to 3d
+# Important note about 2d to 3d (archipack unofficial 1.2.7+)
 
 While not required for other parts of archipack, parts of polygon detection is done through shapely, witch is an external python module. So you'll have to set it up by your own.
 
