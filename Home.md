@@ -2,6 +2,8 @@ Welcome to the Archipack for Blender wiki!
 
 Archipack 1.2.6 is now part of addons so you'll find it in nightly builds of Blender and in the upcomming 2.79 release.
 
+Archipack 1.2.7 (unofficial) including Roof beta 1 released.
+
 Archipack does use bgl api, and this api is ment to be rewritten for **blender 2.8**, so some features are dropped and this **addon does not work at all until then with 2.8 series**.
 
 ## Archipack video preview
