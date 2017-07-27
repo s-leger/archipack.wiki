@@ -1,5 +1,5 @@
 ## Roof features (1.2.7+ unstable)
-
+![Roof Cutter](https://github.com/s-leger/images/blob/master/roof_cutter_low.png)  
 * Allow "branched" roofs
 * Triangular ends
 * Dormer windows
@@ -12,7 +12,6 @@
 * Overrides for slope / width of each part
 * Slope 2d angle constraints for both ends and between parts  
 
-![Roof Cutter](https://github.com/s-leger/images/blob/master/roof_cutter_low.png)  
 
 Branched roofs  
 [![User guide](https://img.youtube.com/vi/dEJPaczEPO0/0.jpg)](https://www.youtube.com/watch?v=dEJPaczEPO0)  
