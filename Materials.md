@@ -1,12 +1,8 @@
-# Version 1.2.5 - 1.2.6 official
 By default, archipack set "dumb" materials to objects.    
 You may want to setup your own default material library in a startup file.  
 Archipack will then look at scene and use allready present materials by name.  
 In order to know the name of materials in use for each kind of objects, simply create one.
-Note: Material names are likely to change during developpement stage, 
-but anyway, it's just matter of rename a material.  
 
-# Version 1.2.7 +
 ## Managing materials  
 
 Archipack does provide a material loader taking advantage of libraries of predefined materials.  
@@ -23,7 +19,7 @@ Archipack will load material from those files using material names.
 Archipack objects use more than one material so "Material Sets" are predefined groups of materials.  
 ![Materials](https://github.com/s-leger/images/blob/master/multiple_materials.png)   
   
-In T panel, you'll find "Archipack Material" with a dropdown list and +- button to choose/store/remove predefined material sets.  
+In N panel, you'll find "Archipack Material" with a dropdown list and +- button to choose/store/remove predefined material sets.  
   
 ![Materials](https://github.com/s-leger/images/blob/master/material_set.png)  
 Materials sets are not materials, only a list of material names for each object's parts.
