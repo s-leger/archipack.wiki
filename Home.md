@@ -8,6 +8,13 @@ Archipack does use bgl api, and this api is ment to be rewritten for **blender 2
 ## Archipack video preview
 [![Preview](https://img.youtube.com/vi/61a-ZaQzeVI/0.jpg)](https://www.youtube.com/watch?v=61a-ZaQzeVI)
 
+## Official / Unofficial ?
+Official version of this addon is released with Blender 2.79x    
+In order to provide the same feature set for all users right "out of the box", 2d to 3d feature is not part of official version.  
+
+Unofficial addon is the version found in this repository, and provide and addon-updater to keep the addon in synch with lastest version from github, and 2d to 3d feature requiring shapely python module.  
+
+
 ## 2d to 3d (archipack unofficial 1.2.7+)
 
 ### What does it do ?
