@@ -1,6 +1,7 @@
 Welcome to the Archipack for Blender wiki!
 
 Archipack 1.2.8 is now part of addons so you'll find it in nightly builds of Blender and in the upcomming 2.79 release.
+You may also setup and use this addon in Blender 2.78x 
 
 Archipack does use bgl api, and this api is ment to be rewritten for **blender 2.8**, so some features are dropped and this **addon does not work at all until then with 2.8 series**.
 
