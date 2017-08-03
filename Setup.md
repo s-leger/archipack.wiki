@@ -13,8 +13,16 @@ Choose downloaded zip so blender install the addon
   
 Activate archipack addon  
 ![Setup 3](https://github.com/s-leger/images/blob/master/setup_activate.png)  
-  
-  
+
+Download and setup default material library  
+[Notes about materials](/s-leger/archipack/wiki/Materials)   
+[Download default cycles material library sample](https://github.com/s-leger/images/raw/master/archipack_matlib.blend)  
+    
+Rendering default presets thumbnails  
+[Rendering thumbs](/s-leger/archipack/wiki/Archipack-Presets#rendering-thumbnails)  
+
+
+
 ## Shapely python module
 
 While not required for other parts of archipack, parts of polygon detection is done through shapely, witch is an external python module. So you'll have to set it up by your own.
