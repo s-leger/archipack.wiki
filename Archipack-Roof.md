@@ -1,4 +1,4 @@
-## Roof features (1.2.7+ unstable)
+## Roof features 1.2.7+
 ![Roof Cutter](https://github.com/s-leger/images/blob/master/roof_cutter_low.png)  
 * Allow "branched" roofs
 * Triangular ends
