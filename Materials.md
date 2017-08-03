@@ -10,7 +10,7 @@ Doing so allow to re-use materials across projects, and quickly set all material
 You may also use a startup scene with common and default materials.  
 
 ## Material libraries
-[Download default material library sample](https://github.com/s-leger/images/raw/master/archipack_matlib.blend)  
+[Download default cycles material library sample](https://github.com/s-leger/images/raw/master/archipack_matlib.blend)  
 In addon preferences, there is a "material library path", use this to setup a path to a folder with material libraries in .blend files.
 Archipack will load material from those files using material names.  
 ![Materials](https://github.com/s-leger/images/blob/master/matlib_user_prefs.png)  
