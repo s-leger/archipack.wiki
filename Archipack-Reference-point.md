@@ -2,6 +2,7 @@
 
 * Move from 2d position to 3d position to allow fast editing over blueprint (like paper space and 3d space)
 * Set arbitrary reference location to make alignment easy.
+* Apply holes, see [Export](/s-leger/archipack/wiki/Export)
 
 ![Reference point](https://github.com/s-leger/images/blob/master/reference_point.png)
 
