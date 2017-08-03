@@ -14,6 +14,7 @@
 * [Duplicating objects](/s-leger/archipack/wiki/Notes-on-duplicating-and-presets)
 * [Presets](/s-leger/archipack/wiki/Archipack-Presets)
 * [Materials](/s-leger/archipack/wiki/Materials)
+* [Export](/s-leger/archipack/wiki/Export)
 
 ### [Setup](/s-leger/archipack/wiki/Setup) 
 
