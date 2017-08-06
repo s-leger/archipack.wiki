@@ -2,14 +2,14 @@ There are many ways to handle cuts.
 
 * Compute every "part" intersection with cutters, but this may lead to long processing time.
 
-* Using boolean modifiers (the way walls handle windows and doors) require a complex setup to prevent circular dependancy and allow robust and interactive holes.
+* Using boolean modifiers (the way walls handle windows and doors) require a complex setup to prevent circular dependancy and to handle "robust" and still full interactive holes.
 
 * Take advantage of bmesh bissect on a "degenerate" state of mesh, only selecting faces to be removed when overall shape is concave or when we need to make holes inside a structure.
 Current slab, floor and roofs implementation use this approach.
 
-## Bissect way In depth
-On roofs, each part may use her own cutter, with an offset, so eg rafters may be cut a bit inside of the overall hole so there is a space left for a beam arround hole. Also Tiles are using different cuts than others to be able to go sligthly out of roof boundaries.  
-Bissect operation is done on simple faces aka "degenerate state", before geometry cleanup, solidify and/or bevel and computing uvs, making the cut operation lightweight (select and erase faces), and not having to deal with closing volumes and so on.  
+## Bissect way in depth
+On roofs, each part may use her own cutter, with her own offset, so eg rafters may be cut a bit inside of the overall hole so there is a space left for a beam arround hole. Also Tiles does use different cuts than others to be able to go sligthly out/in of roof boundaries.  
+Bissect operation is done on simple faces aka "degenerate state", before geometry cleanup, solidify and/or bevel and computing uvs, making the cut operation lightweight (select and erase faces), and let bmesh deal with closing volumes and so on.  
 All modelling ops are then done through bmesh, doing so prevent creating temporary mesh data filling orpheans on parameters changes.
 
 ### Performance 
