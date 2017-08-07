@@ -12,7 +12,7 @@ Booleans are done in two steps, first step merge all holes into one object (unio
 The first step may take advantage of carve mode when holes overlap, to avoid common issues with overlapping holes.
 ### Performance
 Deps graph reevaluate each child over 2 boolean ops, so with many holes, moving parent may slow down significantely.   
-As workarround, Reference point is able to apply modifiers and remove holes.  
+As workarround, Reference point is able to apply modifiers.  
 Using auto-boolean restore the whole stack.  
 
 ## Bissect way in depth
