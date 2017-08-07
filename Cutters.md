@@ -7,6 +7,11 @@ There are many ways to handle cuts.
 * Take advantage of bmesh bissect on a "degenerate" state of mesh, only selecting faces to be removed when overall shape is concave or when we need to make holes inside a structure.
 Current slab, floor and roofs implementation use this approach.
 
+## Robust and interactive Boolean, aka "hybrid" mode
+Booleans are done in two steps, first step merge all holes into one object (union), then use result to cut wall into another boolean. This prevent stacking booleans cutters and is much stronger.
+The first step may take advantage of carve mode when holes overlap, to avoid common issues with overlapping holes.
+One drawnback appairs with many holes, as deps graph reevaluate each child over the 2 boolean ops, moving parent may take time. In such cases, Reference point is able to apply modifiers and remove holes. Using auto-boolean restore the whole stack. 
+
 ## Bissect way in depth
 On roofs, each part may use her own cutter, with her own offset, so eg rafters may be cut a bit inside of the overall hole so there is a space left for a beam arround hole. Also Tiles does use different cuts than others to be able to go sligthly out/in of roof boundaries.  
 Bissect operation is done on simple faces aka "degenerate state", before geometry cleanup, solidify and/or bevel and computing uvs, making the cut operation lightweight (select and erase faces), and let bmesh deal with closing volumes and so on.  
