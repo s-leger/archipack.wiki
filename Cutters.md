@@ -1,6 +1,6 @@
 There are many ways to handle cuts.
 
-* Compute every "part" intersection with cutters, but this may lead to long processing time.
+* Compute every "part" intersection with cutters while generating mesh, but this may require complex analysis and lead to long processing time.
 
 * Using boolean modifiers (the way walls handle windows and doors) require a complex setup to prevent circular dependancy and to handle "robust" and still full interactive holes.
 
