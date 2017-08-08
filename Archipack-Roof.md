@@ -19,5 +19,12 @@ Branched roofs
 Roof cutter  
 [![User guide](https://img.youtube.com/vi/vNF4nX70BKk/0.jpg)](https://www.youtube.com/watch?v=vNF4nX70BKk)  
 
+Composite complex roofs   
+[![User guide](https://img.youtube.com/vi/znaQbk07p6U/0.jpg)](https://www.youtube.com/watch?v=znaQbk07p6U)  
+
+Slope constraints  
+[![User guide](https://img.youtube.com/vi/P-WMQGRqu0I/0.jpg)](https://www.youtube.com/watch?v=P-WMQGRqu0I)  
+
+
 ## User guide
 Find Roof on the left panel of 3d view, Create->Archipack under regular primitives
