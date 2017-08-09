@@ -1,6 +1,6 @@
 
 ## Download lastest from github
-[Download from here](/s-leger/archipack/tree/preset_menu)
+[Download page](/s-leger/archipack/tree/preset_menu)  
 In Code tab, use "Clone or download" and choose "Download Zip"  
 save the zip.  
 ![Download](https://github.com/s-leger/images/blob/master/download.png)  
