@@ -295,3 +295,6 @@ Use manipulable datablock .setup(object, datablock) method to create manipulator
 Manipulators handlers do hold references to base object, datablock to modify, take care of drawing
 gl handles on screen, and handle mouse and keyboard inputs.
 
+## Data structure change and manipulators
+Before any data structure changes on manipulable properties, you MUST call .manipulable_disable(context)
+and set .manipulable_refresh = True  failing to do so will result in ACCESS_VIOLATION crash errors.
