@@ -15,7 +15,7 @@ Choose downloaded zip so blender install the addon
 Activate archipack addon  
 ![Setup 3](https://github.com/s-leger/images/blob/master/setup_activate.png)  
 
-Download and setup default material library 
+Download and setup default material library  
 [Setup material library](/s-leger/archipack/wiki/Materials)   
 [Download default cycles material library sample](https://github.com/s-leger/images/raw/master/archipack_matlib.blend)  
     
