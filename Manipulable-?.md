@@ -297,4 +297,5 @@ gl handles on screen, and handle mouse and keyboard inputs.
 
 ## Data structure change and manipulators
 Before any data structure changes on manipulable properties, you MUST call .manipulable_disable(context)
-and set .manipulable_refresh = True  failing to do so will result in ACCESS_VIOLATION crash errors.
+update your data and mesh, and then set .manipulable_refresh = True  
+Failing to do so will result in ACCESS_VIOLATION crash errors.
