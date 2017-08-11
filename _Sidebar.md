@@ -15,6 +15,7 @@
 * [Presets](/s-leger/archipack/wiki/Archipack-Presets)
 * [Materials](/s-leger/archipack/wiki/Materials)
 * [Export](/s-leger/archipack/wiki/Export)
+* [Usefull addons](/s-leger/archipack/wiki/Usefull-tools)
 
 ### [Setup](/s-leger/archipack/wiki/Setup) 
 
