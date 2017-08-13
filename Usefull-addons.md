@@ -5,6 +5,9 @@ Blender addons to make the bridge between Blender and geographic data
 Part of blender 2.79, MeasureIt is an add-on designed for displaying measures in the viewport, making the process of design objects with exact measures, easier.  
 These tools are extremely useful for any job that requires exact measurements, including architectural projects, technical design and 3D printing.  
 
+[NP_Station](https://blenderartists.org/forum/showthread.php?418540-AddOn-NP-Station&highlight=NP+station)  
+A scketchup like workflow  
+
 [Camera matching addon](https://blenderartists.org/forum/showthread.php?243370-Addon-Camera-matching-add-on-for-modeling-based-on-photographs)  
 Blender camera calibration toolkit, that automatically aligns the Blender camera to match photographs based on user defined line segments.  
 
