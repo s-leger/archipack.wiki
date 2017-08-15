@@ -3,7 +3,7 @@
 Archipack is dedicated to Ana.  
 
 ### People making Blender better every day.
-Ton, ideasman42, mont29, hackerman, bzztploink, and every core developper and contributors.  
+Ton, ideasman42, mont29, hackerman, and every core developper and contributors.  
 
 ### Special thank to  
 Antonyoia, for paving the parametric objects way with archimesh.  
