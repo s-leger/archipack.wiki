@@ -1,4 +1,4 @@
-Welcome to the Archipack for Blender wiki!
+**Welcome to the Archipack for Blender wiki!**
 
 Archipack 1.2.8 is now part of addons so you'll find it in nightly builds of Blender and in the upcomming 2.79 release.
 You may also setup and use this addon in Blender 2.78x 
