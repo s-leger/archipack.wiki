@@ -19,7 +19,7 @@ Find window on the left panel of 3d view, Create->Archipack under regular primit
 ## How to ?
 ### Bend window to fit a curved wall ?
 - Add a subdivide modifier in "simple" mode with say 2 or more subdivisions.
-- Add a SimpleDeform modifier in "Bend" mode and set angle according your needs.
+- Add a SimpleDeform modifier in "Bend" mode and set angle according your needs.  
 Do the same on the hole object, and each panels.  
 
 
