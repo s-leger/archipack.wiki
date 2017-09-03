@@ -93,6 +93,8 @@ in the sample blender use a bundled version and it is:
 
 - ensure you have pip for python 3.x   
 ```sudo apt-get install python3-pip```  
+- ensure libgeos is available  
+```sudo apt-get install libgeos-c1v5 libgeos-dev```  
 
 ### Setup shapely
   
