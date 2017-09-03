@@ -20,8 +20,9 @@ Download and setup default material library
 [Download default cycles material library sample](https://github.com/s-leger/images/raw/master/archipack_matlib.blend)  
     
 Rendering default presets thumbnails  
+Thumbs where not allowed in disto to reduce size. You'll have to render them once at setup.  
+![Rendering thumbs](/s-leger/images/blob/master/render_thumbs.png)  
 [Rendering thumbs](/s-leger/archipack/wiki/Archipack-Presets#rendering-thumbnails)  
-
 
 
 ## Shapely python module
