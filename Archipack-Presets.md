@@ -5,6 +5,6 @@ The preset system does render a thumbnail on save - thumbnails are 150 x 100 pix
 
 
 ## Rendering Thumbnails
-In order to create/refresh presets thumbsnails, use "Render preset thumbs" in Tool panel.  
+In order to create/refresh presets thumbnails, use "Render preset thumbs" in Tool panel.  
 This tool does render every preset thumbnail and may take a few minits to do so.  
 ![Rendering thumbs](/s-leger/images/blob/master/render_thumbs.png)  
