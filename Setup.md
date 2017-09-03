@@ -1,25 +1,25 @@
 
-## Download lastest from github
+### Download lastest from github
 [Download page](/s-leger/archipack/)  
 In Code tab, use "Clone or download" and choose "Download Zip"  
 save the zip.  
 ![Download](https://github.com/s-leger/images/blob/master/download.png)  
 
-## Setup the addon
+### Setup the addon
 In blender open user preference dialog.  
 ![Setup 1](https://github.com/s-leger/images/blob/master/setup_user_prefs.png)  
   
 Choose downloaded zip so blender install the addon  
 ![Setup 2](https://github.com/s-leger/images/blob/master/setup_button.png)  
   
-Activate archipack addon  
+### Activate archipack addon  
 ![Setup 3](https://github.com/s-leger/images/blob/master/setup_activate.png)  
 
-Download and setup default material library  
+### Download and setup default material library  
 [Setup material library](/s-leger/archipack/wiki/Materials)   
 [Download default cycles material library sample](https://github.com/s-leger/images/raw/master/archipack_matlib.blend)  
     
-Rendering default presets thumbnails  
+### Rendering default presets thumbnails  
 Thumbs where not allowed in disto to reduce size. You'll have to render them once at setup.  
 ![Rendering thumbs](/s-leger/images/blob/master/render_thumbs.png)  
 [Rendering thumbs](/s-leger/archipack/wiki/Archipack-Presets#rendering-thumbnails)  
@@ -27,7 +27,7 @@ Thumbs where not allowed in disto to reduce size. You'll have to render them onc
 
 ## Shapely python module
 
-While not required for other parts of archipack, parts of polygon detection is done through shapely, witch is an external python module. So you'll have to set it up by your own.
+While not required for other parts of archipack, parts of polygon detection (2d to 3d module) is done through shapely, witch is an external python module. So you'll have to set it up by your own.
 
 ### Important note:
 Shapely functionnality is offered as is, without support nor warranty.  
