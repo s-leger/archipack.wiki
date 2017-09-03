@@ -86,7 +86,7 @@ in the sample blender use a bundled version and it is:
 ```/opt/blender/2.78/python/lib/python3.5```
 
 
-### Setup pip
+### Setup pip and other deps
 
 - this article may help you to setup pip:  
 [Setup pip with blender  bundled python](https://blender.stackexchange.com/questions/56011/how-to-use-pip-with-blenders-bundled-python)
