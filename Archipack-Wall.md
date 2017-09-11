@@ -43,7 +43,9 @@ You may move the child, as long as it's pivot stay close from parent.
 
 In order to translate child along parent, there is a dedicated manipulator with 2 small arrows where T child touch parent wall. This manipulator take care of moving T child windows and doors according.
 
-
+### Textures
+Typical node setup for texture under cycles  
+![Wall texture](/s-leger/images/blob/master/archipack_wall_texturing.png)
 
 ## User guide
 
