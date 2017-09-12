@@ -1,3 +1,4 @@
+[***for 2.79 official version 1.2.8 skip download***](/s-leger/archipack/wiki/Setup#activate-archipack-addon)
 
 ### Download lastest from github
 [Download page](/s-leger/archipack/)  
