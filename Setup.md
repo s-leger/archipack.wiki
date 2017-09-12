@@ -23,7 +23,7 @@ Choose downloaded zip so blender install the addon
 ### Rendering default presets thumbnails  
 Thumbs where not allowed in disto to reduce size. You'll have to render them once at setup.  
 ![Rendering thumbs](/s-leger/images/blob/master/render_thumbs.png)  
-[Rendering thumbs](/s-leger/archipack/wiki/Archipack-Presets#rendering-thumbnails)  
+[See detailled instructions to render thumbs](/s-leger/archipack/wiki/Archipack-Presets#rendering-thumbnails)  
 
 
 ## Shapely python module
