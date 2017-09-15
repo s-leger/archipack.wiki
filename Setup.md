@@ -27,7 +27,7 @@ Thumbs where not allowed in disto to reduce size. You'll have to render them onc
 
 
 ## Shapely python module
-
+***This only apply for 1.3.x unofficial version***   
 While not required for other parts of archipack, parts of polygon detection (2d to 3d module) is done through shapely, witch is an external python module. So you'll have to set it up by your own.
 
 ### Important note:
