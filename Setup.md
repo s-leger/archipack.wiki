@@ -40,7 +40,9 @@ Google, stackexchange and your distro forum may help you, but this project will 
 The most easiest way to install shapely Python Binding is to use the packages available here:  
 * [shapely](http://www.lfd.uci.edu/~gohlke/pythonlibs/#shapely)
 
-Choose the one that match the version of Python bundle with Blender eg: **cp35-cp35m** versions for blender 2.78-2.79.  
+> ### IMPORTANT
+> Shapely version itself is not important as long it is >= than 1.5.17, but the **cp35-cp35m** is an absolute requirement in order to work with python 3.5 bundled with blender 2.78 - 2.79.
+
 You need pip to install *.whl package files. The Python installation bundle with Blender do not include pip but include distutils. 
 
 So it's possible to install pip with a standard console:  
