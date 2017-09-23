@@ -47,6 +47,11 @@ In order to translate child along parent, there is a dedicated manipulator with 
 Typical node setup for texture under cycles  
 ![Wall texture](/s-leger/images/blob/master/archipack_wall_texturing.png)
 
+### Materials
+Currently wall mesh is based on solidify modifier, wich imply some limitations regarding materials.  
+In order to be able to setup different materials to parts, you have to apply the solidify modifier, (labelled "Wall") and then use regular blender modelling on the wall. 
+Any parameter change on the wall will result in loosing changes done this way.
+
 ## User guide
 
 Find wall on the left panel of 3d view, Create->Archipack under regular primitives  
