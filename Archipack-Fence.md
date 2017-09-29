@@ -28,5 +28,5 @@ In order to share parameters between fences on the same curve:
 * set .auto_update = False
 * copy object.data.archipack_fence[0] parameters
 * set .user_defined_spline as the index of current spline in curve 
-* and then call .update_path(context)
+* and then switch back .auto_update = True
 
