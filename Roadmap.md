@@ -18,7 +18,7 @@
 
 - Non linear shapes for Stair strings (following steps along z axis)
 
-- Rework fence to support offset, unser defined post and sub rotation, user defined flexible objects between subs (scaling according available space and with boundary alignement instead of center) 
+- Rework fence to support ~~offset, unser defined post and sub rotation,~~ user defined flexible objects between subs (scaling according available space and with boundary alignement instead of center) 
  
 - Unify pick tools output behaviour (points use keyboard F and alt+F) the other ones output on exit.
 
