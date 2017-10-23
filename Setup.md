@@ -46,7 +46,7 @@ The most easiest way to install shapely Python Binding is to use the packages av
 
 You need pip to install *.whl package files. The Python installation bundle with Blender do not include pip but include distutils. 
 
-So it's possible to install pip with a standard console:  
+So it's possible to install pip with a standard console: (where blender_install_folder\2.7x is the location of blender on your computer) 
 `blender_install_folder\2.7x\python\bin\python.exe -m ensurepip`
 
 And then install the wheel (where xxx is the location of the file on your disk drive):  
