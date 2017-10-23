@@ -46,8 +46,9 @@ The most easiest way to install shapely Python Binding is to use the packages av
 
 You need pip to install *.whl package files. The Python installation bundle with Blender do not include pip but include distutils. 
 
-So it's possible to install pip with a standard console: (where blender_install_folder\2.7x is the location of blender on your computer) 
+So it's possible to install pip with a standard console:  
 `blender_install_folder\2.7x\python\bin\python.exe -m ensurepip`
+> where blender_install_folder\2.7x is the location of blender on your computer. Assuming you run a windows 7/10 x64 it should be "C:\Program Files\Blender Foundation\Blender\2.79" for blender 2.79"
 
 And then install the wheel (where xxx is the location of the file on your disk drive):  
 `blender_install_folder\2.7x\python\bin\python.exe -m pip install xxx/Shapely-1.5.17-cp35-cp35m-win_amd64.whl`
