@@ -1,5 +1,7 @@
 [***for 2.79 official version 1.2.8 skip download***](/s-leger/archipack/wiki/Setup#activate-archipack-addon)
 
+Daniel Pool made [this great video tutorial](https://www.youtube.com/watch?v=QhjOHTw9Y_M&feature=youtu.be) for windows users.
+
 ### Download lastest from github
 [Download page](/s-leger/archipack/)  
 In Code tab, use "Clone or download" and choose "Download Zip"  
