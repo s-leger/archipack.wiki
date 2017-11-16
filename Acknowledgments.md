@@ -3,14 +3,17 @@
 Archipack is dedicated to Ana.  
 
 ### People making Blender better every day.
-Ton, ideasman42, mont29, hackerman, and every core developper and contributors.  
+Ton, ideasman42, mont29, hackerman, dalai, dr_sybren, pablo and every core developper and contributors.  
 
 ### Special thank to  
 Antonyoia, for paving the parametric objects way with archimesh.  
 BlendingJake, for contribution in Floors (JARCH-viz).  
 Okavango for inspiration with NP station, pushing forward the CAD community on blender.  
-Coders and contributors of addons releasing public code as required by GPL.  
-Daniel Pool (dpdp) for contributions in tutorials and help in ba forums.
+Coders and contributors of addons releasing public code.  
+dpdp (Daniel Pool) for contributions in tutorials and help in ba forums.  
+
+### Donators 
+Pushig archipack forward.
 
 ### People of #blenderpython
 For kindness, support, inspiration, testing, reporting errors and general help.  
