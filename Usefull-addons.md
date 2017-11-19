@@ -1,7 +1,7 @@
 [BlenderGIS](https://github.com/domlysz/BlenderGIS)  
 Blender addons to make the bridge between Blender and geographic data  
 
-[Svershok](http://nikitron.cc.ua/sverchok_en.html)
+[Svershok](http://nikitron.cc.ua/sverchok_en.html)  
 Sverchok is a parametric tool for architects and designers. You can use it to program object's shapes without knowing any programming languages.
 Sverchok has been inspired by Grasshopper from Rhino 3D and uses a similar node-based visual programming principle. We are trying to bring this feature set to Blender users.
 
