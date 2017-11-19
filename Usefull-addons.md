@@ -1,6 +1,10 @@
 [BlenderGIS](https://github.com/domlysz/BlenderGIS)  
 Blender addons to make the bridge between Blender and geographic data  
 
+[Svershok](http://nikitron.cc.ua/sverchok_en.html)
+Sverchok is a parametric tool for architects and designers. You can use it to program object's shapes without knowing any programming languages.
+Sverchok has been inspired by Grasshopper from Rhino 3D and uses a similar node-based visual programming principle. We are trying to bring this feature set to Blender users.
+
 [MeasureIt](https://blenderartists.org/forum/showthread.php?371788-Add-on-v1-6-MeasureIt-measurement-tools)  
 Part of blender 2.79, MeasureIt is an add-on designed for displaying measures in the viewport, making the process of design objects with exact measures, easier.  
 These tools are extremely useful for any job that requires exact measurements, including architectural projects, technical design and 3D printing.  
