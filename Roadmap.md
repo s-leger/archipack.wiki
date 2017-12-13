@@ -2,7 +2,7 @@
 
 - Investigate further on interoperability via ifcOpenShell, see [ifcOpenShell tread](https://sourceforge.net/p/ifcopenshell/discussion/1782718/thread/58db289b/?limit=25)
 
-- ~~Find pure python shapely polygonize alternative~~ python port of GEOS polygonizer done
+- ~~Find pure python shapely polygonize alternative~~
 
 - ~~Improve opengl on-screen manipulators~~
 
@@ -20,7 +20,7 @@
 
 - Rework fence to support ~~offset, unser defined post and sub rotation,~~ user defined flexible objects between subs (scaling according available space and with boundary alignement instead of center) 
  
-- Unify pick tools output behaviour (points use keyboard F and alt+F) the other ones output on exit.
+- ~~Unify pick tools output behaviour (points use keyboard F and alt+F) the other ones output on exit.~~
 
 - ~~Create doors and windows maybe based on achitectural tools window generator, but in a more "architectural point of view" (eg: size should be the hole size and not the object boundary, as architects do)~~
 
