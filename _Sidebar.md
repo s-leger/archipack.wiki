@@ -16,6 +16,7 @@
 * [Materials](/s-leger/archipack/wiki/Materials)
 * [Export](/s-leger/archipack/wiki/Export)
 * [Usefull addons](/s-leger/archipack/wiki/Usefull-addons)
+* [Importing dxf](/s-leger/archipack/wiki/Importing-dxf)
 
 ### [Setup](/s-leger/archipack/wiki/Setup) 
 
