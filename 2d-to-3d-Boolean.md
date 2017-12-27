@@ -5,5 +5,5 @@ Boolean is able to take account of the closed state of curves (areas).
 * Union
 * Intersection
 * Differences (selection - active and active - selection)
-* Symetric difference
+* Symmetric difference
 
