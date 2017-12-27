@@ -1,9 +1,9 @@
 ### [Setup](/s-leger/archipack/wiki/Setup) 
 ### 2d to 3d
 * [Detect polygons](/s-leger/archipack/wiki/2d-to-3d-Detect)
-* [Buffer](/s-leger/archipack/wiki/2d-to-3d-Buffer)
-* [Offset](/s-leger/archipack/wiki/2d-to-3d-Offset)
 * [Simplify](/s-leger/archipack/wiki/2d-to-3d-Simplify)
+* [Offset](/s-leger/archipack/wiki/2d-to-3d-Offset)
+* [Buffer](/s-leger/archipack/wiki/2d-to-3d-Buffer)
 * [2d Boolean operations](/s-leger/archipack/wiki/2d-to-3d-Boolean)
 ### [Archipack](/s-leger/archipack/wiki)
 * [Acknowledgments](/s-leger/archipack/wiki/Acknowledgments)
