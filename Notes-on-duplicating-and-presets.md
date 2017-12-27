@@ -1,8 +1,8 @@
 ## How to duplicate objects ?
 
 Window and Door draw tools does provide support to clone objects.  
-Select source object frame, press alt and click on "Draw" tool beside Window or Door, in Add Archipack -> Objects
-Use shift while creating objects to make independant copy, without shift pressed objects are linked.
+Select source object frame, press alt while clicking on "Draw" tool beside Window or Door, in Add Archipack -> Objects
+Press shift while creating objects to make independant copy, without shift pressed objects are linked.
 
 Doors and Windows parameters are sored on the frame.  
 This means if you want duplicate you start by **selecting the frame** and then make your copy.  
