@@ -1,12 +1,13 @@
 ## 2d to 3d Detect (archipack 1.35+)
 This set of tools does compute all intersections of a set of curves and detect polygons.  
-Once detected you may choose between 3 select tools to select lines/polygons and create objects from selection. You are able to change your select tool at any time, detected data remains valid until you reselect another set of curves and repress "Detect".  
+Once detected you may choose between 3 select tools to select lines/polygons and create objects from selection.  
+You are able to use any select tool at any time, detected data remains valid until you reselect another set of curves and repress "Detect".  
 Detect find polygons for ~ 1k segment / second, so it may take some time.
 
 ### Tool options
-Bezier resolution : this tool only work with linear segments, resolution is the number of steps to estimate each bezier curved segment.  
-Extend end: try to extend segments to find intersections, allow to fill small gaps between lines. Typically 1 cm should be enougth, setting too high will require more time.  
-Extend all segs: Extend only work for line ends, when checked the tool will try to extend all segments instead (slowest, but may be safer in some situations).
+* Bezier resolution : this tool only work with linear segments, resolution is the number of steps to estimate each bezier curved segment.  
+* Extend end: try to extend segments to find intersections, allow to fill small gaps between lines. Typically 1 cm should be enougth, setting too high will require more time.  
+* Extend all segs: Extend only work for line ends, when checked the tool will try to extend all segments instead (slowest, but may be safer in some situations).
 
 
 ### Typical (generic) workflow
