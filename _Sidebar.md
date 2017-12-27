@@ -10,13 +10,21 @@
 * [Roof](/s-leger/archipack/wiki/Archipack-Roof)
 * [Reference point](/s-leger/archipack/wiki/Archipack-Reference-point)
 * [Auto-Boolean](/s-leger/archipack/wiki/Archipack-Automatic-Boolean)
-* [2d to 3d](/s-leger/archipack/wiki/2d-to-3d) 
+* [Custom holes and walls](/s-leger/archipack/wiki/Custom-holes-and-walls)
 * [Duplicating objects](/s-leger/archipack/wiki/Notes-on-duplicating-and-presets)
+* [Make objects editable](/s-leger/archipack/wiki/Make-objects-safe-to-edit)
 * [Presets](/s-leger/archipack/wiki/Archipack-Presets)
 * [Materials](/s-leger/archipack/wiki/Materials)
 * [Export](/s-leger/archipack/wiki/Export)
 * [Usefull addons](/s-leger/archipack/wiki/Usefull-addons)
 * [Importing dxf](/s-leger/archipack/wiki/Importing-dxf)
+
+### 2d to 3d
+* [Detect polygons](/s-leger/archipack/wiki/2d-to-3d-Detect)
+* [Buffer](/s-leger/archipack/wiki/2d-to-3d-Buffer)
+* [Offset](/s-leger/archipack/wiki/2d-to-3d-Offset)
+* [Simplify](/s-leger/archipack/wiki/2d-to-3d-Simplify)
+* [2d Boolean operations](/s-leger/archipack/wiki/2d-to-3d-Boolean)
 
 ### [Setup](/s-leger/archipack/wiki/Setup) 
 
