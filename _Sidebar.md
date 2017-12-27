@@ -1,3 +1,10 @@
+### [Setup](/s-leger/archipack/wiki/Setup) 
+### 2d to 3d
+* [Detect polygons](/s-leger/archipack/wiki/2d-to-3d-Detect)
+* [Buffer](/s-leger/archipack/wiki/2d-to-3d-Buffer)
+* [Offset](/s-leger/archipack/wiki/2d-to-3d-Offset)
+* [Simplify](/s-leger/archipack/wiki/2d-to-3d-Simplify)
+* [2d Boolean operations](/s-leger/archipack/wiki/2d-to-3d-Boolean)
 ### [Archipack](/s-leger/archipack/wiki)
 * [Acknowledgments](/s-leger/archipack/wiki/Acknowledgments)
 * [Window](/s-leger/archipack/wiki/Archipack-Window)
@@ -19,16 +26,6 @@
 * [Usefull addons](/s-leger/archipack/wiki/Usefull-addons)
 * [Importing dxf](/s-leger/archipack/wiki/Importing-dxf)
 
-### 2d to 3d
-* [Detect polygons](/s-leger/archipack/wiki/2d-to-3d-Detect)
-* [Buffer](/s-leger/archipack/wiki/2d-to-3d-Buffer)
-* [Offset](/s-leger/archipack/wiki/2d-to-3d-Offset)
-* [Simplify](/s-leger/archipack/wiki/2d-to-3d-Simplify)
-* [2d Boolean operations](/s-leger/archipack/wiki/2d-to-3d-Boolean)
-
-### [Setup](/s-leger/archipack/wiki/Setup) 
-
-* [setup shapely, **required for 2d to 3d**](/s-leger/archipack/wiki/Setup#shapely-python-module)
 
 ### Extending Archipack
 * [Developper guide](/s-leger/archipack/wiki/Parametric-Objects-developper-guide)
