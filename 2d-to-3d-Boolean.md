@@ -7,3 +7,5 @@ Boolean is able to take account of the closed state of curves (areas).
 * Differences (selection - active and active - selection)
 * Symmetric difference
 
+#### Note:
+2d to 3d Detect method can be significantely faster when performing complex operations between many objects.
