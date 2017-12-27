@@ -1,4 +1,4 @@
-## Lines
+## Detect, select Lines tool
 This tool allow to select lines and build curves from selection.  
 
 ### Typical workflow
