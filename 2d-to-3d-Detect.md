@@ -1,4 +1,4 @@
-## 2d to 3d Detect
+## 2d to 3d Detect (archipack 1.35+)
 This set of tools does compute all intersections of a set of curves and detect polygons.  
 Once detected you may choose between 3 select tools to select lines/polygons and create objects from selection. You are able to change your select tool at any time, detected data remains valid until you reselect another set of curves and repress "Detect".  
 Detect find polygons for ~ 1k segment / second, so it may take some time.
