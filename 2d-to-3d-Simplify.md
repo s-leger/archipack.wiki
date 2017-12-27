@@ -4,4 +4,4 @@ Use this tool to clean up your curves from unnecessary points.
 ### Simplify options:
 * Bezier resolution : input bezier curves approximation.
 * Tolerance : Keep points who when removed change the overall shape more than this distance.
-* Preserve Topology : use slower Topology preserving method (prevent self intersecting to occurs)
+* Preserve Topology : use slower Topology preserving method (prevent self intersecting to occur)
