@@ -1,4 +1,4 @@
-## Polygons
+## Detect, select Polygons tool
 This tool allow to select areas and build objects from selection.  
 
 ### Typical workflow
