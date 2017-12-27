@@ -1,4 +1,4 @@
-## Detect Points
+## Detect, select Points tool
 This tool allow to select points and build curves from selection.  
 Intended to fill missing parts of walls, eg when the wall is cut on openings like with doors.
 
