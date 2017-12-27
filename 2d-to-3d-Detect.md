@@ -1,6 +1,13 @@
 ## 2d to 3d Detect
 This set of tools does compute all intersections of a set of curves and detect polygons.  
 Once detected you may choose between 3 select tools to select lines/polygons and create objects from selection. You are able to change your select tool at any time, detected data remains valid until you reselect another set of curves and repress "Detect".  
+Detect find polygons for ~ 1k segment / second, so it may take some time.
+
+### Tool options
+Bezier resolution : this tool only work with linear segments, resolution is the number of steps to estimate each bezier curved segment.  
+Extend end: try to extend segments to find intersections, allow to fill small gaps between lines. Typically 1 cm should be enougth, setting too high will require more time.  
+Extend all segs: Extend only work for line ends, when checked the tool will try to extend all segments instead (slowest, but may be safer in some situations).
+
 
 ### Typical (generic) workflow
 1. Select one or more curves
@@ -38,9 +45,15 @@ This tool allow to select areas and build objects from selection.
 * (u) Union of selection boundary as closed curves
 * (f) 2d Surface using union of boundarys
 * (e) 3d Wall using union of boundarys
-* (w) Window over selection
-* (d) Door over selection
+* (w) start/exit a tool to create Window over selection
+* (d) start/exit a tool to create Door over selection
 * (r) Best fit rectangle of selection as closed curve
+
+#### Creating windows / doors
+This tool create one object at time.  
+With an area selected, pressig either w for a window or d for a door does start a special create tool.
+Press left mouse and drag to set the desired direction of opening, release to create the object.
+Pressing w or d when running the create tool cancel the action and allow to select another polygon.
 
 ### Select Lines
 This tool allow to select lines and build curves from selection.
