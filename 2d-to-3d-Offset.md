@@ -1,4 +1,4 @@
-Offset is a line at a distance from a curve(s) on it right or left side.
+Offset is a line at a distance from a curve(s) on it right or left side.   
 [Demo video](https://www.youtube.com/watch?v=9dZPpFHi-74)
 
 ### Offset options:
