@@ -1,5 +1,6 @@
 Buffer is an approximate representation of all points within a given distance of the input curve(s).
-Use this tool to build eg wall from axis / border, road from axis and so on.
+Use this tool to build eg wall from axis / border, road from axis and so on.   
+[Demo video](https://www.youtube.com/watch?v=dUoEfnXuK50)
 
 ### Buffer options:
 * Bezier resolution : input bezier curves approximation. 
