@@ -4,6 +4,8 @@ Once detected you may choose between 3 select tools to select lines/polygons and
 You are able to use any select tool at any time, detected data remains valid until you reselect another set of curves and repress "Detect".  
 Detect find polygons for ~ 1k segment / second, so it may take some time.
 
+[2d to 3d video tutorial](https://www.youtube.com/watch?v=BvWZI-3DDG4)
+
 ### Tool options
 * Bezier resolution : this tool only work with linear segments, resolution is the number of steps to estimate each bezier curved segment.  
 * Extend end: try to extend segments to find intersections, allow to fill small gaps between lines. Typically 1 cm should be enougth, setting too high will require more time.  
@@ -25,6 +27,7 @@ Detect find polygons for ~ 1k segment / second, so it may take some time.
 1. Use "Polygons" to create openings objects (windows and doors)
 1. Use "Polygons" to create walls / slabs.. 
 1. Use "Lines" to output guide lines for fences
+
 
 ## Select tools
 
@@ -49,6 +52,11 @@ This tool allow to select areas and build objects from selection.
 * (w) start/exit a tool to create Window over selection
 * (d) start/exit a tool to create Door over selection
 * (r) Best fit rectangle of selection as closed curve
+
+#### Creating walls / surfaces
+Those actions are knife project based and so are view dependent !
+Sometimes may fails in top view, so rotate your point of view a bit so you see the model under oblique angle.
+Lines must be all visibles, set view clip start / end according.
 
 #### Creating windows / doors
 This tool create one object at time.  
