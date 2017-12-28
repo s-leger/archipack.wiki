@@ -1,5 +1,6 @@
-Provides 2d boolean operations between curves.
-Boolean is able to take account of the closed state of curves (areas).
+Provides 2d boolean operations between curves.  
+Boolean is able to take account of the closed state of curves (areas).  
+[Demo video](https://www.youtube.com/watch?v=qdg-wDt9fA8)
 
 ### Avaliable boolean operations:
 * Union
