@@ -8,7 +8,7 @@ You may also setup and use this addon in Blender 2.78x
 Archipack does use bgl api, and this api is ment to be rewritten for **blender 2.8**, so some old features are dropped and this **addon does not work at all until then with 2.8 series**.
 
 ## Archipack video preview
-[![Preview](https://img.youtube.com/vi/61a-ZaQzeVI/0.jpg)](https://www.youtube.com/watch?v=61a-ZaQzeVI)
+[![Preview](https://img.youtube.com/vi/VtRJFbxFuFw/0.jpg)](https://www.youtube.com/watch?v=VtRJFbxFuFw)
 
 ## Official / Unofficial ?
 Official version of this addon is released with Blender 2.79x    
