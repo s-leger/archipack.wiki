@@ -1,5 +1,13 @@
 **Welcome to the Archipack for Blender wiki!**
 
+## How to support archipack ?
+Archipack is free and released under GPL3 license.  
+Feel free to make a donation to push this project forward.  
+  
+[![paypal](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=stephen@3dservices.ch&lc=GB&item_name=archipack&currency_code=CHF&bn=PP-DonationsBF:btn_donateCC_LG.gif:NonHosted)  
+
+Incomes are dedicated to archipack devloppment.  
+
 See [Archipack 1.3.5+ new documentation](https://s-leger.github.io/archipack/)
 
 Archipack 1.2.8 is now part of addons so you'll find it in 2.79 release.
@@ -16,14 +24,6 @@ In order to provide the same feature set for all users right "out of the box", 2
   
 Unofficial addon is the version you may download from this repository. 
 It does provide and addon-updater to keep the addon in synch with lastest version from github, and 2d to 3d feature requiring shapely python module.  
-
-## How to support archipack ?
-Archipack is free and released under GPL3 license.  
-Feel free to make a donation to push this project forward.  
-  
-[![paypal](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=stephen@3dservices.ch&lc=GB&item_name=archipack&currency_code=CHF&bn=PP-DonationsBF:btn_donateCC_LG.gif:NonHosted)  
-
-Incomes are dedicated to archipack devloppment.  
 
 
 
