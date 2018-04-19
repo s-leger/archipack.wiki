@@ -4,8 +4,9 @@ See [Archipack official website](http://blender-archipack.org/)
 
 ## How to support archipack ?
 Archipack is free and released under GPL3 license.  
+[Become a Blender-Archipack patron](https://www.patreon.com/bePatron?u=9503638)  
+
 Feel free to make a donation to push this project forward.  
-  
 [![paypal](https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=stephen@3dservices.ch&lc=GB&item_name=archipack&currency_code=CHF&bn=PP-DonationsBF:btn_donateCC_LG.gif:NonHosted)  
 
 Incomes are dedicated to archipack devloppment.  
