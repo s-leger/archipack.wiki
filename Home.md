@@ -7,7 +7,7 @@
 [General feedback on Blender artist forum tread](https://blenderartists.org/forum/showthread.php?417856-Addon-Archipack)  
 [Report errors](https://github.com/s-leger/archipack/issues)  
 
-[Buy now and get free update of archipack for blender 2.8](https://gum.co/ZRMyP)
+[Buy now and get upcoming archipack 2.0 for blender 2.8 for free](https://gum.co/ZRMyP)
 
 ## Support archipack devlopment
 Blender-Archipack for blender 2.79 is free and released under GPL3 license.  
