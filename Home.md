@@ -3,7 +3,7 @@
 **Welcome to the Archipack for Blender wiki!**
 
 [Blender-Archipack official website](http://blender-archipack.org/)  
-[Blender-Archipack documentation](https://s-leger.github.io/archipack/)  
+[Blender-Archipack 1.3.5+ documentation (dosen't apply to archipack 1.2.81 for blender 2.8)](https://s-leger.github.io/archipack/)  
 [General feedback on Blender artist forum tread](https://blenderartists.org/forum/showthread.php?417856-Addon-Archipack)  
 [Report errors](https://github.com/s-leger/archipack/issues)  
 
