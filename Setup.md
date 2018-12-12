@@ -1,4 +1,4 @@
-[***for 2.79 official version 1.2.8 skip download***](/s-leger/archipack/wiki/Setup#activate-archipack-addon)
+[***for 2.79 official version 1.2.8, 2.8 official 1.2.81 version skip download***](/s-leger/archipack/wiki/Setup#activate-archipack-addon)
 
 ### Download lastest from github
 [Download page](/s-leger/archipack/)  
@@ -27,6 +27,9 @@ Addons folders are not writeable by default, so this tool does move presets on u
 #### Archipack 1.3.5+
 Use "Render preset thumbs" in file -> user preferences -> Add-ons -> archipack -> Setup actions
 
-#### Archipack official 1.2.8
+#### Archipack official 1.2.8 for blender 2.79
 ![Rendering thumbs](/s-leger/images/blob/master/render_thumbs.png)  
 [See detailled instructions to render thumbs](/s-leger/archipack/wiki/Archipack-Presets#rendering-thumbnails)  
+
+#### Archipack official 1.2.81 for blender 2.8
+Use "Render preset thumbs" in file -> user preferences -> Add-ons -> archipack -> Setup actions
