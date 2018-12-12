@@ -9,7 +9,7 @@ The preset system does render a thumbnail on save - thumbnails are 150 x 100 pix
 In order to create/refresh presets thumbnails, use "Render preset thumbs" in Tool panel.  
 This tool does render every preset thumbnail and may take a few minits to do so.  
 
-***Blender must be run with admin privilege in order to be able to save default thumbs.***
+***With Archipack 1.28 for blender 2.79 Blender must be run with admin privilege in order to be able to save default thumbs.***
 
 ### Windows  
 * type "blender" in search
