@@ -13,6 +13,6 @@ Blender-Archipack 1.2.8x series for blender 2.79/2.8 is free and released under 
 Blender-Archipack "official" version 1.2.81 is shipped with blender 2.8
 
 
-## Archipack video preview
-[![Preview](https://img.youtube.com/vi/VtRJFbxFuFw/0.jpg)](https://www.youtube.com/watch?v=VtRJFbxFuFw)
+## Archipack 2.0 demo
+[![Preview](https://img.youtube.com/vi/mNZGM2XAGw8/0.jpg)](https://www.youtube.com/watch?v=mNZGM2XAGw8)
 
