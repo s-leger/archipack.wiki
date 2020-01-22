@@ -26,6 +26,7 @@ Addons folders are not writeable by default, so this tool does move presets on u
 
 #### Archipack 1.3.5+ / Archipack official 1.2.81 for blender 2.8
 Use "Render preset thumbs" in file -> user preferences -> Add-ons -> archipack -> Setup actions
+![Render thumbs](https://s-leger.github.io/archipack/_images/setup_activate.png)
 
 #### Archipack official 1.2.8 for blender 2.79
 ![Rendering thumbs](/s-leger/images/blob/master/render_thumbs.png)  
