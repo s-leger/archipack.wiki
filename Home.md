@@ -13,6 +13,7 @@ Blender-Archipack 1.2.8x series for blender 2.79/2.8 is free and released under 
 Blender-Archipack "official" version 1.2.8x is shipped with blender 2.8
 
 ### Setup 1.2.8x for blender 2.8
+Use "Render preset thumbs" in file -> user preferences -> Add-ons -> archipack -> Setup actions, then restart blender.
 ![Setup 1.2.8x for blender 2.8](https://s-leger.github.io/archipack/_images/setup_activate.png)
 
 ## Archipack 2.0 demo
