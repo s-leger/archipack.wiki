@@ -12,7 +12,7 @@
 Blender-Archipack 1.2.8x series for blender 2.79/2.8 is free and released under GPL3 license.  
 Blender-Archipack "official" version 1.2.8x is shipped with blender 2.8
 
-[Setup 1.2.8x for blender 2.8](https://s-leger.github.io/archipack/_images/setup_activate.png)
+![Setup 1.2.8x for blender 2.8](https://s-leger.github.io/archipack/_images/setup_activate.png)
 
 ## Archipack 2.0 demo
 [![Preview](https://img.youtube.com/vi/mNZGM2XAGw8/0.jpg)](https://www.youtube.com/watch?v=mNZGM2XAGw8)
