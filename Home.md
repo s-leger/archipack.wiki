@@ -1,6 +1,6 @@
 ![Preview](https://github.com/s-leger/images/blob/master/archipack_banner_patreon.png)
 
-**Welcome to the Archipack for Blender wiki!**
+**Welcome to the Archipack for Blender 2.79 wiki!**
 
 [Order archipack 2.0 for blender 2.8 now](https://gum.co/ZRMyP)
 
