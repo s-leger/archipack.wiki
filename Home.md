@@ -1,6 +1,6 @@
 ![Preview](https://github.com/s-leger/images/blob/master/archipack_banner_patreon.png)
 
-**Welcome to the Archipack for Blender 2.79 wiki!**
+**Welcome to the Archipack for Blender 2.79 / 2.8 / 2.9 wiki!**
 
 
 Sadly, Blender-Archipack "official" version 1.2.8x was removed from blender 3.x series
